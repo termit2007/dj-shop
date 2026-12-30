@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Audio-Technica AT-LP140XP">
+  <defs>
+    <linearGradient id="t8a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="t8b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="t8body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.018"/>
+    </linearGradient>
+    <linearGradient id="t8knob" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2a"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="t8scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="t8plat" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.05"/>
+    </radialGradient>
+    <radialGradient id="t8beam" cx="0.5" cy="0" r="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- chassis -->
+  <rect x="8" y="14" width="384" height="274" rx="12" fill="url(#t8body)" stroke="url(#t8a)" stroke-width="2"/>
+  <rect x="13" y="19" width="374" height="264" rx="9" stroke="url(#t8b)" stroke-width="0.8" stroke-opacity="0.5"/>
+  <g fill="#1b1b2a" stroke="url(#t8b)" stroke-width="0.7">
+    <circle cx="20" cy="26" r="2.4"/><circle cx="380" cy="26" r="2.4"/>
+    <circle cx="20" cy="276" r="2.4"/><circle cx="380" cy="276" r="2.4"/>
+  </g>
+  <text x="200" y="12" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.8" text-anchor="middle">AT-LP140XP / AT-XP3</text>
+
+  <!-- rear connector panel -->
+  <rect x="18" y="22" width="364" height="26" rx="4" fill="#09090f" stroke="url(#t8a)" stroke-width="1.1"/>
+  <g>
+    <circle cx="34" cy="35" r="3.1" fill="none" stroke="#8b5cf6" stroke-width="1"/>
+    <circle cx="34" cy="35" r="0.9" fill="#8b5cf6"/>
+    <circle cx="48" cy="35" r="3.1" fill="none" stroke="#06b6d4" stroke-width="1"/>
+    <circle cx="48" cy="35" r="0.9" fill="#06b6d4"/>
+  </g>
+  <text x="59" y="33" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6">PHONO OUT</text>
+  <text x="59" y="40" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">L / R  RCA</text>
+  <circle cx="112" cy="35" r="4" fill="#0a0a12" stroke="url(#t8b)" stroke-width="1"/>
+  <path d="M109 38l6-6" stroke="url(#t8a)" stroke-width="1"/>
+  <text x="120" y="37" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6">GND</text>
+  <rect x="150" y="27" width="104" height="14" rx="3" fill="url(#t8scr)" stroke="url(#t8b)" stroke-width="0.9"/>
+  <text x="202" y="36" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" text-anchor="middle">NO PHONO STAGE / TO MIXER</text>
+  <rect x="300" y="28" width="20" height="14" rx="2" fill="#0a0a12" stroke="url(#t8a)" stroke-width="1"/>
+  <g stroke="url(#t8b)" stroke-width="1.1">
+    <path d="M305 32v6"/><path d="M310 32v6"/><path d="M315 32v6"/>
+  </g>
+  <text x="324" y="37" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6">AC IN</text>
+  <rect x="356" y="28" width="20" height="14" rx="7" fill="#0a0a12" stroke="url(#t8a)" stroke-width="1"/>
+  <circle cx="370" cy="35" r="4.2" fill="url(#t8b)"/>
+
+  <!-- PLATTER -->
+  <circle cx="128" cy="170" r="82" fill="#09090f" stroke="url(#t8a)" stroke-width="1.6"/>
+  <circle cx="128" cy="170" r="78" fill="url(#t8plat)" stroke="url(#t8b)" stroke-width="1"/>
+  <g fill="#8b5cf6" opacity="0.65">
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(15 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(30 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(45 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(60 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(75 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(90 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(105 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(120 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(135 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(150 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(165 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(180 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(195 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(210 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(225 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(240 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(255 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(270 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(285 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(300 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(315 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(330 128 170)"/>
+    <rect x="126.5" y="90" width="3" height="6" rx="1.5" transform="rotate(345 128 170)"/>
+  </g>
+  <g stroke="#06b6d4" stroke-width="0.5" stroke-opacity="0.3">
+    <circle cx="128" cy="170" r="68"/><circle cx="128" cy="170" r="59"/>
+    <circle cx="128" cy="170" r="49"/><circle cx="128" cy="170" r="39"/>
+    <circle cx="128" cy="170" r="30"/>
+  </g>
+  <circle cx="128" cy="170" r="72" stroke="url(#t8a)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <circle cx="128" cy="170" r="22" fill="#0a0a12" stroke="url(#t8a)" stroke-width="1.3"/>
+  <text x="128" y="164" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.5" letter-spacing="0.9" text-anchor="middle">AT-XP3</text>
+  <text x="128" y="173" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.8" text-anchor="middle">33 / 45 / 78</text>
+  <text x="128" y="181" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.5" letter-spacing="0.6" text-anchor="middle" opacity="0.8">INCLUDED</text>
+  <circle cx="128" cy="170" r="4" fill="#1b1b2a" stroke="url(#t8b)" stroke-width="1"/>
+  <circle cx="128" cy="170" r="1.4" fill="url(#t8a)"/>
+
+  <!-- POP-UP STYLUS LIGHT (signature) -->
+  <rect x="216" y="92" width="14" height="30" rx="4" fill="#0d0d16" stroke="url(#t8a)" stroke-width="1.2"/>
+  <g stroke="url(#t8b)" stroke-width="0.8" stroke-opacity="0.5">
+    <path d="M218 100h10"/><path d="M218 106h10"/><path d="M218 112h10"/>
+  </g>
+  <rect x="218" y="86" width="10" height="8" rx="3" fill="url(#t8knob)" stroke="url(#t8a)" stroke-width="1.1"/>
+  <circle cx="223" cy="90" r="2.4" fill="url(#t8b)"/>
+  <path d="M223 80v-8" stroke="url(#t8a)" stroke-width="1" stroke-linecap="round" stroke-opacity="0.6"/>
+  <path d="M219 80h8" stroke="url(#t8a)" stroke-width="1" stroke-linecap="round" stroke-opacity="0.6"/>
+  <text x="236" y="86" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6">POP-UP STYLUS LIGHT</text>
+  <text x="236" y="94" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">RETRACTS INTO BODY</text>
+  <!-- beam toward the stylus -->
+  <path d="M223 122l-14 30h28z" fill="url(#t8beam)"/>
+  <g stroke="#06b6d4" stroke-width="0.7" stroke-opacity="0.45">
+    <path d="M223 122l-13 28"/><path d="M223 122l13 28"/>
+  </g>
+  <text x="236" y="112" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">LIGHTS THE GROOVE</text>
+  <text x="236" y="120" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">DARK BOOTH</text>
+
+  <!-- speed buttons 33 / 45 / 78 -->
+  <g font-family="ui-monospace,monospace" font-size="5.5" letter-spacing="0.8">
+    <rect x="18" y="98" width="28" height="16" rx="4" fill="url(#t8scr)" stroke="url(#t8a)" stroke-width="1.1"/>
+    <text x="32" y="109.5" fill="#06b6d4" text-anchor="middle">33</text>
+    <rect x="18" y="118" width="28" height="16" rx="4" fill="#0a0a12" stroke="url(#t8b)" stroke-width="0.9"/>
+    <text x="32" y="129.5" fill="#8b5cf6" text-anchor="middle" opacity="0.75">45</text>
+    <rect x="18" y="138" width="28" height="16" rx="4" fill="#0a0a12" stroke="url(#t8b)" stroke-width="0.9"/>
+    <text x="32" y="149.5" fill="#8b5cf6" text-anchor="middle" opacity="0.75">78</text>
+  </g>
+  <text x="32" y="94" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="middle">RPM</text>
+  <rect x="18" y="162" width="28" height="14" rx="4" fill="#0a0a12" stroke="url(#t8b)" stroke-width="0.9"/>
+  <text x="32" y="172" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">REV</text>
+  <text x="32" y="183" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.65">REVERSE PLAY</text>
+
+  <!-- START / STOP -->
+  <circle cx="34" cy="212" r="14" fill="url(#t8knob)" stroke="url(#t8a)" stroke-width="1.6"/>
+  <circle cx="34" cy="212" r="8.4" fill="url(#t8scr)" stroke="url(#t8b)" stroke-width="1"/>
+  <circle cx="34" cy="212" r="3.4" fill="url(#t8a)"/>
+  <text x="34" y="233" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" text-anchor="middle">START</text>
+  <text x="34" y="240" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" text-anchor="middle" opacity="0.8">STOP</text>
+
+  <!-- TONEARM: S-shaped, full adjustment -->
+  <rect x="330" y="92" width="34" height="16" rx="7" fill="url(#t8knob)" stroke="url(#t8a)" stroke-width="1.2"/>
+  <g stroke="#8b5cf6" stroke-width="0.7" stroke-opacity="0.5">
+    <path d="M338 92v16"/><path d="M346 92v16"/><path d="M354 92v16"/>
+  </g>
+  <text x="347" y="88" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">TRACKING FORCE</text>
+  <path d="M330 100h-8" stroke="url(#t8a)" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="310" cy="100" r="13" fill="#0d0d16" stroke="url(#t8a)" stroke-width="1.4"/>
+  <circle cx="310" cy="100" r="8" fill="#1b1b2a" stroke="url(#t8b)" stroke-width="1"/>
+  <circle cx="310" cy="100" r="2.4" fill="url(#t8a)"/>
+  <g stroke="#8b5cf6" stroke-width="0.8" stroke-opacity="0.55">
+    <path d="M310 87v-3"/><path d="M323 100h3"/><path d="M310 113v3"/><path d="M297 100h-3"/>
+  </g>
+  <circle cx="310" cy="100" r="17" stroke="url(#t8b)" stroke-width="0.8" stroke-dasharray="2 2.5" stroke-opacity="0.5"/>
+  <text x="310" y="74" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">VTA HEIGHT</text>
+  <text x="310" y="124" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">PIVOT</text>
+  <path d="M299 98c-20-2-40 6-56 18s-24 26-38 34" stroke="url(#t8a)" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M299 98c-20-2-40 6-56 18s-24 26-38 34" stroke="url(#t8b)" stroke-width="1" stroke-opacity="0.6"/>
+  <text x="264" y="140" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" text-anchor="middle">S-SHAPED ARM</text>
+  <!-- AT-HS6 headshell + AT-XP3 cartridge installed -->
+  <g transform="rotate(26 198 154)">
+    <rect x="182" y="146" width="30" height="15" rx="3" fill="url(#t8knob)" stroke="url(#t8a)" stroke-width="1.2"/>
+    <rect x="185" y="149" width="13" height="9" rx="2" fill="url(#t8a)" opacity="0.5"/>
+    <rect x="185" y="149" width="13" height="9" rx="2" fill="none" stroke="url(#t8b)" stroke-width="0.8"/>
+    <path d="M184 161v5" stroke="url(#t8b)" stroke-width="1.8" stroke-linecap="round"/>
+    <g stroke="#8b5cf6" stroke-width="0.7" stroke-opacity="0.6">
+      <path d="M203 146v15"/><path d="M208 146v15"/>
+    </g>
+  </g>
+  <text x="196" y="186" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">AT-HS6 HEADSHELL</text>
+  <text x="196" y="193" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">AT-XP3 SCRATCH MM</text>
+  <text x="196" y="200" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.8">PRE-MOUNTED</text>
+  <!-- anti-skate -->
+  <circle cx="278" cy="84" r="8" fill="url(#t8knob)" stroke="url(#t8a)" stroke-width="1.1"/>
+  <path d="M278 78v-4" stroke="url(#t8b)" stroke-width="1.4" stroke-linecap="round" transform="rotate(-25 278 84)"/>
+  <g stroke="#8b5cf6" stroke-width="0.7" stroke-opacity="0.5">
+    <path d="M278 74v-2.5" transform="rotate(-60 278 84)"/>
+    <path d="M278 74v-2.5" transform="rotate(-20 278 84)"/>
+    <path d="M278 74v-2.5" transform="rotate(20 278 84)"/>
+    <path d="M278 74v-2.5" transform="rotate(60 278 84)"/>
+  </g>
+  <text x="278" y="102" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">ANTI-SKATE</text>
+  <!-- lift + rest -->
+  <rect x="286" y="128" width="20" height="8" rx="4" fill="#0a0a12" stroke="url(#t8b)" stroke-width="1"/>
+  <circle cx="291" cy="132" r="2.6" fill="url(#t8a)"/>
+  <text x="310" y="135" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">LIFT</text>
+  <rect x="334" y="140" width="14" height="22" rx="4" fill="#0a0a12" stroke="url(#t8a)" stroke-width="1.1"/>
+  <path d="M338 146h6" stroke="url(#t8b)" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="341" y="170" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">REST</text>
+
+  <!-- strobe lamp -->
+  <rect x="216" y="130" width="10" height="12" rx="3" fill="#0a0a12" stroke="url(#t8a)" stroke-width="1"/>
+  <circle cx="221" cy="136" r="2.6" fill="url(#t8b)"/>
+  <text x="230" y="134" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.4">STROBE</text>
+  <text x="230" y="141" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.4" opacity="0.8">SPEED LOCK</text>
+
+  <!-- PITCH FADER with 8 / 16 / 24 -->
+  <rect x="212" y="206" width="86" height="74" rx="5" fill="#09090f" stroke="url(#t8a)" stroke-width="1.2"/>
+  <text x="255" y="215" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.7" text-anchor="middle">PITCH CONTROL</text>
+  <rect x="218" y="224" width="74" height="7" rx="3.5" fill="#0a0a12" stroke="url(#t8b)" stroke-width="0.8"/>
+  <g stroke="#8b5cf6" stroke-width="0.7" stroke-opacity="0.5">
+    <path d="M222 219v3"/><path d="M238 219v3"/><path d="M255 218v4"/><path d="M272 219v3"/><path d="M288 219v3"/>
+  </g>
+  <rect x="249" y="221" width="12" height="13" rx="3" fill="url(#t8knob)" stroke="url(#t8a)" stroke-width="1.1"/>
+  <path d="M255 223v9" stroke="url(#t8b)" stroke-width="1" stroke-opacity="0.7"/>
+  <g fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">
+    <text x="218" y="240">-</text>
+    <text x="255" y="240" text-anchor="middle">0.0 %</text>
+    <text x="292" y="240" text-anchor="end">+</text>
+  </g>
+  <g font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">
+    <rect x="218" y="246" width="23" height="12" rx="3" fill="url(#t8scr)" stroke="url(#t8a)" stroke-width="1"/>
+    <text x="229.5" y="254.5" fill="#06b6d4" text-anchor="middle">+/-8</text>
+    <rect x="244" y="246" width="23" height="12" rx="3" fill="#0a0a12" stroke="url(#t8b)" stroke-width="0.9"/>
+    <text x="255.5" y="254.5" fill="#8b5cf6" text-anchor="middle" opacity="0.75">+/-16</text>
+    <rect x="270" y="246" width="23" height="12" rx="3" fill="#0a0a12" stroke="url(#t8b)" stroke-width="0.9"/>
+    <text x="281.5" y="254.5" fill="#8b5cf6" text-anchor="middle" opacity="0.75">+/-24</text>
+  </g>
+  <text x="255" y="266" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">SELECTABLE RANGE</text>
+  <text x="255" y="275" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.8">QUARTZ LOCK AT 0</text>
+
+  <!-- spec plate -->
+  <rect x="304" y="206" width="78" height="74" rx="4" fill="#0a0a12" stroke="url(#t8b)" stroke-width="1"/>
+  <text x="308" y="215" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6">DIRECT DRIVE</text>
+  <text x="308" y="223" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">HIGH TORQUE</text>
+  <text x="308" y="231" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">S-SHAPED TONEARM</text>
+  <text x="308" y="239" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">AT-XP3 INCLUDED</text>
+  <text x="308" y="247" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">STYLUS LIGHT</text>
+  <path d="M308 252h70" stroke="url(#t8b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <text x="308" y="261" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">NEEDS PHONO INPUT</text>
+  <text x="308" y="269" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">CLUB / SCRATCH</text>
+  <text x="308" y="277" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">AUDIO-TECHNICA / JP</text>
+
+  <!-- 45 adapter -->
+  <circle cx="178" cy="248" r="8" fill="#0a0a12" stroke="url(#t8b)" stroke-width="1"/>
+  <circle cx="178" cy="248" r="3.4" fill="#09090f" stroke="url(#t8a)" stroke-width="0.9"/>
+  <text x="178" y="263" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">45 ADAPTER</text>
+  <text x="178" y="270" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.8">+ SLIPMAT</text>
+
+  <!-- feet -->
+  <g fill="#0a0a12" stroke="url(#t8b)" stroke-width="0.8">
+    <circle cx="86" cy="266" r="4.6"/><circle cx="122" cy="266" r="4.6"/>
+  </g>
+  <text x="104" y="279" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">DAMPED FEET</text>
+</svg>

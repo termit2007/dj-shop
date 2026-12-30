@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Magma Headphone Case">
+  <defs>
+    <linearGradient id="a7a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="a7b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="a7eva" cx="0.38" cy="0.32" r="0.78">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.025"/>
+    </radialGradient>
+    <linearGradient id="a7fleece" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="a7zip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="a7mesh" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="a7cup" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="a7clip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <text x="200" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6.4" letter-spacing="1.8" text-anchor="middle">HEADPHONE CASE / MOULDED EVA / CLAMSHELL</text>
+
+  <!-- CARABINER -->
+  <path d="M112 30a9 9 0 1112 0" stroke="url(#a7a)" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M112 30a9 9 0 1112 0" stroke="url(#a7b)" stroke-width="0.9" fill="none" stroke-linecap="round"/>
+  <path d="M118 36v8" stroke="url(#a7a)" stroke-width="2" stroke-linecap="round"/>
+  <rect x="112" y="42" width="12" height="7" rx="2" fill="url(#a7clip)" stroke="url(#a7a)" stroke-width="1.1"/>
+  <text x="136" y="32" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">CLIP ON</text>
+  <text x="136" y="41" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.85">A BAG OR CASE</text>
+
+  <!-- OPEN CLAMSHELL: BACK HALF -->
+  <path d="M118 52a66 66 0 00-66 66 66 66 0 0066 66h4V52z" fill="url(#a7eva)" stroke="url(#a7a)" stroke-width="2"/>
+  <path d="M118 60a58 58 0 00-58 58 58 58 0 0058 58" stroke="url(#a7b)" stroke-width="0.8" fill="none" stroke-opacity="0.5"/>
+  <!-- moulded EVA ribs -->
+  <g stroke="#8b5cf6" stroke-width="0.4" stroke-opacity="0.26" fill="none">
+    <path d="M118 68a50 50 0 00-50 50 50 50 0 0050 50"/>
+    <path d="M118 78a40 40 0 00-40 40 40 40 0 0040 40"/>
+  </g>
+  <!-- fleece lining of the back half -->
+  <path d="M118 88a30 30 0 00-30 30 30 30 0 0030 30z" fill="url(#a7fleece)" stroke="url(#a7b)" stroke-width="0.7" stroke-opacity="0.6"/>
+
+  <!-- FOLDED HEADPHONES INSIDE -->
+  <!-- headband arc -->
+  <path d="M96 100a26 26 0 0144 14" stroke="url(#a7a)" stroke-width="4" fill="none" stroke-linecap="round" stroke-opacity="0.7"/>
+  <path d="M96 100a26 26 0 0144 14" stroke="url(#a7b)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <!-- folded cups -->
+  <circle cx="100" cy="124" r="16" fill="#0d0d16" stroke="url(#a7a)" stroke-width="1.4"/>
+  <circle cx="100" cy="124" r="11" fill="url(#a7cup)" stroke="url(#a7b)" stroke-width="0.8"/>
+  <circle cx="100" cy="124" r="4.5" fill="none" stroke="url(#a7b)" stroke-width="0.6" stroke-opacity="0.7"/>
+  <circle cx="132" cy="138" r="16" fill="#0d0d16" stroke="url(#a7a)" stroke-width="1.4"/>
+  <circle cx="132" cy="138" r="11" fill="url(#a7cup)" stroke="url(#a7b)" stroke-width="0.8"/>
+  <circle cx="132" cy="138" r="4.5" fill="none" stroke="url(#a7b)" stroke-width="0.6" stroke-opacity="0.7"/>
+  <!-- fold hinges -->
+  <g fill="#0a0a12" stroke="url(#a7b)" stroke-width="0.7">
+    <rect x="96" y="104" width="8" height="5" rx="1.5"/>
+    <rect x="130" y="119" width="8" height="5" rx="1.5"/>
+  </g>
+  <text x="76" y="162" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">FOLDED FLAT</text>
+  <text x="76" y="171" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">FLEECE WON'T MARK THE PADS</text>
+
+  <!-- ARC ZIP DOWN THE MIDDLE -->
+  <path d="M118 52a66 66 0 010 132" stroke="url(#a7zip)" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <g stroke="#06b6d4" stroke-width="0.7" stroke-opacity="0.75">
+    <path d="M160 70l5-3"/><path d="M172 84l6-2"/><path d="M178 100l6-1"/>
+    <path d="M180 118h6"/><path d="M178 136l6 1"/><path d="M172 152l6 2"/><path d="M160 166l5 3"/>
+  </g>
+  <!-- zip puller -->
+  <rect x="178" y="92" width="10" height="10" rx="2" fill="#0a0a12" stroke="url(#a7a)" stroke-width="1.1"/>
+  <circle cx="183" cy="97" r="2" fill="url(#a7a)"/>
+  <path d="M183 102v10" stroke="url(#a7b)" stroke-width="1.2" stroke-linecap="round"/>
+  <text x="196" y="88" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">ZIP ON AN ARC</text>
+  <text x="196" y="97" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.85">OPENS IN TWO HALVES</text>
+
+  <!-- FRONT HALF SWUNG OPEN (ghosted outline) -->
+  <path d="M118 52a66 66 0 0166 66 66 66 0 01-66 66" stroke="url(#a7b)" stroke-width="1" fill="none" stroke-dasharray="5 3" stroke-opacity="0.45"/>
+
+  <!-- MESH POCKET IN THE FRONT HALF -->
+  <rect x="212" y="106" width="86" height="62" rx="6" fill="url(#a7mesh)" stroke="url(#a7a)" stroke-width="1.5"/>
+  <g stroke="#06b6d4" stroke-width="0.4" stroke-opacity="0.4">
+    <path d="M212 118h86"/><path d="M212 130h86"/><path d="M212 142h86"/><path d="M212 154h86"/>
+    <path d="M224 106v62"/><path d="M236 106v62"/><path d="M248 106v62"/>
+    <path d="M260 106v62"/><path d="M272 106v62"/><path d="M284 106v62"/>
+  </g>
+  <rect x="212" y="106" width="86" height="62" rx="6" fill="none" stroke="url(#a7a)" stroke-width="1.5"/>
+  <!-- elastic top edge -->
+  <path d="M214 112h82" stroke="url(#a7a)" stroke-width="2" stroke-linecap="round" stroke-opacity="0.7"/>
+  <text x="255" y="100" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.7" text-anchor="middle">MESH POCKET</text>
+
+  <!-- COILED CABLE IN THE POCKET -->
+  <g stroke="url(#a7a)" stroke-width="1.6" fill="none" stroke-opacity="0.75">
+    <path d="M226 136a12 12 0 0124 0 12 12 0 01-24 0"/>
+    <path d="M230 136a8 8 0 0116 0 8 8 0 01-16 0"/>
+  </g>
+  <g stroke="url(#a7b)" stroke-width="0.7" stroke-opacity="0.8">
+    <path d="M232 125v-4"/><path d="M237 124v-4"/><path d="M242 125v-4"/>
+  </g>
+  <text x="238" y="156" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">COILED CABLE</text>
+
+  <!-- 6.3 mm ADAPTER -->
+  <rect x="264" y="124" width="12" height="16" rx="3" fill="#0a0a12" stroke="url(#a7a)" stroke-width="1.1"/>
+  <path d="M270 140v8" stroke="url(#a7b)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M268 145h4" stroke="#0a0a12" stroke-width="0.8"/>
+  <text x="270" y="158" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">6.3 mm</text>
+  <!-- SPARE EAR PADS -->
+  <circle cx="288" cy="132" r="7" fill="none" stroke="url(#a7b)" stroke-width="1" stroke-opacity="0.8"/>
+  <circle cx="288" cy="132" r="3" fill="url(#a7cup)" stroke="url(#a7b)" stroke-width="0.6"/>
+  <text x="292" y="158" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">PADS</text>
+
+  <!-- EVA SHELL SECTION -->
+  <rect x="308" y="106" width="78" height="62" rx="5" fill="#0a0a12" stroke="url(#a7b)" stroke-width="1"/>
+  <text x="314" y="118" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">SHELL</text>
+  <!-- outer EVA -->
+  <rect x="316" y="124" width="62" height="9" rx="2" fill="url(#a7eva)" stroke="url(#a7a)" stroke-width="1.2"/>
+  <text x="316" y="140" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.9">MOULDED EVA</text>
+  <!-- fleece inner -->
+  <rect x="316" y="144" width="62" height="6" rx="2" fill="url(#a7fleece)" stroke="url(#a7b)" stroke-width="0.8"/>
+  <text x="316" y="158" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">SOFT FLEECE</text>
+  <text x="316" y="165" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">HOLDS ITS SHAPE</text>
+
+  <!-- CRUSH TEST: BAG STACKED ON TOP -->
+  <rect x="212" y="30" width="174" height="66" rx="5" fill="#0a0a12" stroke="url(#a7b)" stroke-width="1"/>
+  <text x="218" y="42" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">TAKES A BAG ON TOP</text>
+  <!-- bag -->
+  <rect x="246" y="50" width="54" height="20" rx="3" fill="url(#a7mesh)" stroke="url(#a7a)" stroke-width="1.2"/>
+  <path d="M262 50v-5h22v5" stroke="url(#a7a)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <!-- load arrows -->
+  <g stroke="url(#a7a)" stroke-width="1" stroke-linecap="round" stroke-opacity="0.8">
+    <path d="M258 72v6"/><path d="M273 72v6"/><path d="M288 72v6"/>
+  </g>
+  <g fill="url(#a7a)" opacity="0.85">
+    <path d="M255 76l3 5 3-5z"/><path d="M270 76l3 5 3-5z"/><path d="M285 76l3 5 3-5z"/>
+  </g>
+  <!-- case under it, not deformed -->
+  <path d="M246 86a14 14 0 0128 0z" fill="url(#a7eva)" stroke="url(#a7a)" stroke-width="1.3"/>
+  <text x="310" y="60" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">SHELL DOESN'T</text>
+  <text x="310" y="69" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">COLLAPSE</text>
+  <text x="310" y="86" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">PACK IT ANYWHERE</text>
+
+  <!-- DIMENSIONS -->
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.45">
+    <path d="M52 196h132"/><path d="M52 193v6"/><path d="M184 193v6"/>
+  </g>
+  <text x="118" y="206" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.7" text-anchor="middle">24 cm ACROSS</text>
+  <!-- thickness side view -->
+  <rect x="38" y="214" width="160" height="30" rx="4" fill="#0a0a12" stroke="url(#a7b)" stroke-width="1"/>
+  <path d="M60 236a8 8 0 010-16h76a8 8 0 010 16z" fill="url(#a7eva)" stroke="url(#a7a)" stroke-width="1.3"/>
+  <path d="M98 220v16" stroke="url(#a7zip)" stroke-width="1.6"/>
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.45">
+    <path d="M152 220h26"/><path d="M152 236h26"/><path d="M166 220v16"/>
+  </g>
+  <text x="178" y="230" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">10 cm</text>
+  <text x="76" y="230" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.75">SIDE VIEW</text>
+
+  <!-- COMPATIBILITY -->
+  <rect x="212" y="176" width="174" height="44" rx="5" fill="#0a0a12" stroke="url(#a7b)" stroke-width="1"/>
+  <text x="218" y="188" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">FITS</text>
+  <g font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" fill="#8b5cf6" opacity="0.88">
+    <text x="218" y="199">HDJ-X SERIES</text>
+    <text x="218" y="208">SENNHEISER HD 25</text>
+    <text x="218" y="217">ATH-M50x</text>
+  </g>
+  <g fill="url(#a7a)" opacity="0.8">
+    <circle cx="300" cy="196" r="1.8"/><circle cx="300" cy="205" r="1.8"/><circle cx="300" cy="214" r="1.8"/>
+  </g>
+  <text x="380" y="199" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end" opacity="0.8">AND MOST</text>
+  <text x="380" y="208" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end" opacity="0.8">FOLDING</text>
+  <text x="380" y="217" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end" opacity="0.7">MODELS</text>
+
+  <!-- SPEC PLATE -->
+  <rect x="14" y="252" width="372" height="38" rx="5" fill="#0a0a12" stroke="url(#a7b)" stroke-width="1"/>
+  <text x="20" y="266" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.6" letter-spacing="0.9">24 cm DIAMETER / 10 cm THICK</text>
+  <text x="20" y="277" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" opacity="0.8">MOULDED EVA SHELL / FLEECE LINING / ARC ZIP</text>
+  <text x="20" y="286" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.7">MESH POCKET / CARABINER</text>
+  <text x="380" y="266" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.1" text-anchor="end">MAGMA</text>
+  <text x="380" y="278" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="end" opacity="0.8">HEADPHONE CASE / DE</text>
+  <text x="380" y="287" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="end" opacity="0.7">3 500 RUB</text>
+</svg>

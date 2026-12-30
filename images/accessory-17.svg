@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Magma Cable Bag">
+  <defs>
+    <linearGradient id="a17a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="a17b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="a17nyl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.025"/>
+    </linearGradient>
+    <linearGradient id="a17pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="a17zip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="a17elast" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="a17cab" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="a17strap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <text x="200" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6.4" letter-spacing="1.8" text-anchor="middle">CABLE BAG / 5 COMPARTMENTS / 42 x 28 x 12 cm</text>
+
+  <!-- OPENED FLAT: LEFT HALF -->
+  <path d="M22 44h112v160H28a6 6 0 01-6-6z" fill="url(#a17nyl)" stroke="url(#a17a)" stroke-width="2"/>
+  <!-- RIGHT HALF -->
+  <path d="M138 44h108a6 6 0 016 6v148a6 6 0 01-6 6H138z" fill="url(#a17nyl)" stroke="url(#a17a)" stroke-width="2"/>
+  <!-- hinge between the halves -->
+  <path d="M136 44v160" stroke="url(#a17b)" stroke-width="1.6" stroke-opacity="0.6" stroke-dasharray="4 3"/>
+  <text x="136" y="38" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">OPENS FLAT IN TWO HALVES</text>
+  <!-- 600D weave -->
+  <g stroke="#8b5cf6" stroke-width="0.35" stroke-opacity="0.2">
+    <path d="M22 60h230"/><path d="M22 190h230"/>
+    <path d="M60 44v160"/><path d="M212 44v160"/>
+  </g>
+
+  <!-- THREE UPPER CELLS: COILED XLR AND RCA -->
+  <!-- cell 1 -->
+  <rect x="30" y="54" width="98" height="44" rx="3" fill="url(#a17pad)" stroke="url(#a17a)" stroke-width="1.3"/>
+  <g stroke="url(#a17cab)" stroke-width="5" fill="none">
+    <path d="M58 76a20 14 0 0140 0 20 14 0 01-40 0"/>
+  </g>
+  <g stroke="url(#a17b)" stroke-width="0.9" fill="none" stroke-opacity="0.7">
+    <path d="M58 76a20 14 0 0140 0 20 14 0 01-40 0"/>
+    <path d="M64 76a14 9 0 0128 0 14 9 0 01-28 0"/>
+  </g>
+  <!-- XLR connectors poking out of the cell -->
+  <rect x="34" y="66" width="16" height="10" rx="2" fill="#0a0a12" stroke="url(#a17a)" stroke-width="1.1"/>
+  <g fill="url(#a17b)">
+    <circle cx="40" cy="70" r="1.1"/><circle cx="45" cy="70" r="1.1"/><circle cx="42.5" cy="73.5" r="1.1"/>
+  </g>
+  <rect x="34" y="80" width="16" height="10" rx="2" fill="#0a0a12" stroke="url(#a17a)" stroke-width="1.1"/>
+  <circle cx="42" cy="85" r="3.2" fill="none" stroke="url(#a17b)" stroke-width="0.8"/>
+  <!-- elastic retainer -->
+  <path d="M30 88h98" stroke="url(#a17elast)" stroke-width="3" stroke-linecap="round"/>
+  <text x="104" y="62" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end" opacity="0.85">1 / XLR</text>
+
+  <!-- cell 2 -->
+  <rect x="30" y="102" width="98" height="44" rx="3" fill="url(#a17pad)" stroke="url(#a17a)" stroke-width="1.3"/>
+  <g stroke="url(#a17cab)" stroke-width="5" fill="none">
+    <path d="M58 124a20 14 0 0140 0 20 14 0 01-40 0"/>
+  </g>
+  <g stroke="url(#a17b)" stroke-width="0.9" fill="none" stroke-opacity="0.7">
+    <path d="M58 124a20 14 0 0140 0 20 14 0 01-40 0"/>
+    <path d="M64 124a14 9 0 0128 0 14 9 0 01-28 0"/>
+  </g>
+  <!-- RCA pair poking out -->
+  <g>
+    <rect x="34" y="114" width="14" height="7" rx="2" fill="#0a0a12" stroke="url(#a17a)" stroke-width="1"/>
+    <path d="M48 116h6v3h-6z" fill="url(#a17b)"/>
+    <rect x="34" y="126" width="14" height="7" rx="2" fill="#0a0a12" stroke="url(#a17a)" stroke-width="1"/>
+    <path d="M48 128h6v3h-6z" fill="url(#a17b)"/>
+  </g>
+  <path d="M30 136h98" stroke="url(#a17elast)" stroke-width="3" stroke-linecap="round"/>
+  <text x="104" y="110" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end" opacity="0.85">2 / RCA</text>
+
+  <!-- cell 3 -->
+  <rect x="30" y="150" width="98" height="44" rx="3" fill="url(#a17pad)" stroke="url(#a17a)" stroke-width="1.3"/>
+  <g stroke="url(#a17cab)" stroke-width="5" fill="none">
+    <path d="M58 172a20 14 0 0140 0 20 14 0 01-40 0"/>
+  </g>
+  <g stroke="url(#a17b)" stroke-width="0.9" fill="none" stroke-opacity="0.7">
+    <path d="M58 172a20 14 0 0140 0 20 14 0 01-40 0"/>
+    <path d="M64 172a14 9 0 0128 0 14 9 0 01-28 0"/>
+  </g>
+  <!-- jack ends poking out -->
+  <g>
+    <path d="M34 168h10v6H34z" fill="url(#a17cab)" stroke="url(#a17a)" stroke-width="0.9"/>
+    <path d="M44 169h6v4h-6z" fill="#0a0a12" stroke="url(#a17b)" stroke-width="0.6"/>
+    <path d="M34 178h10v6H34z" fill="url(#a17cab)" stroke="url(#a17a)" stroke-width="0.9"/>
+    <path d="M44 179h6v4h-6z" fill="#0a0a12" stroke="url(#a17b)" stroke-width="0.6"/>
+  </g>
+  <path d="M30 184h98" stroke="url(#a17elast)" stroke-width="3" stroke-linecap="round"/>
+  <text x="104" y="158" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end" opacity="0.85">3 / JACK</text>
+  <text x="76" y="202" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">THREE FOR COILED LEADS</text>
+
+  <!-- TWO LOWER CELLS: PATCHES, USB, ADAPTERS -->
+  <rect x="146" y="54" width="98" height="68" rx="3" fill="url(#a17pad)" stroke="url(#a17a)" stroke-width="1.3"/>
+  <!-- short patch cables -->
+  <g stroke="url(#a17cab)" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M156 68h30"/><path d="M156 80h30"/><path d="M156 92h30"/>
+  </g>
+  <g stroke="url(#a17b)" stroke-width="0.8" stroke-opacity="0.7" stroke-linecap="round">
+    <path d="M156 68h30"/><path d="M156 80h30"/><path d="M156 92h30"/>
+  </g>
+  <g fill="url(#a17cab)" stroke="url(#a17a)" stroke-width="0.8">
+    <rect x="150" y="65" width="7" height="6" rx="1.5"/><rect x="185" y="65" width="7" height="6" rx="1.5"/>
+    <rect x="150" y="77" width="7" height="6" rx="1.5"/><rect x="185" y="77" width="7" height="6" rx="1.5"/>
+    <rect x="150" y="89" width="7" height="6" rx="1.5"/><rect x="185" y="89" width="7" height="6" rx="1.5"/>
+  </g>
+  <!-- USB leads -->
+  <g stroke="url(#a17b)" stroke-width="1" fill="none" stroke-opacity="0.75">
+    <path d="M204 66c10 0 10 10 20 10"/>
+    <path d="M204 86c10 0 10-8 20-8"/>
+  </g>
+  <g fill="#0a0a12" stroke="url(#a17a)" stroke-width="0.9">
+    <rect x="198" y="62" width="12" height="7" rx="1.5"/>
+    <rect x="198" y="82" width="12" height="7" rx="1.5"/>
+  </g>
+  <path d="M146 112h98" stroke="url(#a17elast)" stroke-width="3" stroke-linecap="round"/>
+  <text x="238" y="62" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end" opacity="0.85">4 / PATCH + USB</text>
+
+  <rect x="146" y="126" width="98" height="68" rx="3" fill="url(#a17pad)" stroke="url(#a17a)" stroke-width="1.3"/>
+  <!-- adapters and converters -->
+  <g fill="url(#a17cab)" stroke="url(#a17a)" stroke-width="0.9">
+    <rect x="154" y="136" width="14" height="16" rx="2"/>
+    <rect x="174" y="136" width="14" height="16" rx="2"/>
+    <rect x="194" y="136" width="14" height="16" rx="2"/>
+    <rect x="214" y="136" width="14" height="16" rx="2"/>
+  </g>
+  <g stroke="url(#a17b)" stroke-width="1.6" stroke-linecap="round">
+    <path d="M161 152v6"/><path d="M181 152v6"/><path d="M201 152v6"/><path d="M221 152v6"/>
+  </g>
+  <!-- small power brick -->
+  <rect x="158" y="166" width="24" height="18" rx="2" fill="url(#a17cab)" stroke="url(#a17a)" stroke-width="1"/>
+  <g stroke="url(#a17b)" stroke-width="0.6" stroke-opacity="0.6">
+    <path d="M162 171h16"/><path d="M162 177h16"/>
+  </g>
+  <!-- cable ties -->
+  <g stroke="url(#a17elast)" stroke-width="2" stroke-linecap="round">
+    <path d="M194 170h34"/><path d="M194 178h34"/>
+  </g>
+  <path d="M146 184h98" stroke="url(#a17elast)" stroke-width="3" stroke-linecap="round"/>
+  <text x="238" y="134" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end" opacity="0.85">5 / ADAPTERS</text>
+  <text x="195" y="202" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">TWO FOR SMALL PARTS</text>
+
+  <!-- PERIMETER ZIP WITH TWO SLIDERS -->
+  <path d="M22 210h230" stroke="url(#a17zip)" stroke-width="2.6" stroke-linecap="round"/>
+  <g stroke="#06b6d4" stroke-width="0.6" stroke-opacity="0.75">
+    <path d="M34 207v6"/><path d="M50 207v6"/><path d="M66 207v6"/><path d="M82 207v6"/>
+    <path d="M98 207v6"/><path d="M114 207v6"/><path d="M130 207v6"/><path d="M146 207v6"/>
+    <path d="M162 207v6"/><path d="M178 207v6"/><path d="M194 207v6"/><path d="M210 207v6"/><path d="M226 207v6"/>
+  </g>
+  <g fill="#0a0a12" stroke="url(#a17a)" stroke-width="1.1">
+    <rect x="88" y="205" width="9" height="9" rx="2"/>
+    <rect x="168" y="205" width="9" height="9" rx="2"/>
+  </g>
+  <g stroke="url(#a17b)" stroke-width="1.1" stroke-linecap="round">
+    <path d="M92 214v7"/><path d="M172 214v7"/>
+  </g>
+  <text x="130" y="230" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6" text-anchor="middle">REINFORCED ZIP / TWO SLIDERS</text>
+
+  <!-- CARRY: HANDLE AND DETACHABLE STRAP -->
+  <rect x="14" y="238" width="174" height="52" rx="5" fill="#0a0a12" stroke="url(#a17b)" stroke-width="1"/>
+  <text x="20" y="250" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">CARRY</text>
+  <!-- handle -->
+  <path d="M30 274v-10h24v10" stroke="url(#a17a)" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="36" y="262" width="12" height="4" rx="2" fill="url(#a17strap)" stroke="url(#a17b)" stroke-width="0.7"/>
+  <rect x="24" y="274" width="36" height="12" rx="2" fill="url(#a17nyl)" stroke="url(#a17a)" stroke-width="1.1"/>
+  <text x="42" y="258" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">HANDLE</text>
+  <!-- detachable strap -->
+  <path d="M82 282c0-16 10-24 26-24" stroke="url(#a17strap)" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M82 282c0-16 10-24 26-24" stroke="url(#a17a)" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-opacity="0.8"/>
+  <rect x="108" y="254" width="24" height="7" rx="3" fill="url(#a17strap)" stroke="url(#a17a)" stroke-width="1.1"/>
+  <g stroke="url(#a17b)" stroke-width="0.5" stroke-opacity="0.5">
+    <path d="M114 255v5"/><path d="M120 255v5"/><path d="M126 255v5"/>
+  </g>
+  <rect x="78" y="280" width="9" height="7" rx="2" fill="#0a0a12" stroke="url(#a17a)" stroke-width="1"/>
+  <text x="150" y="266" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">DETACHABLE</text>
+  <text x="150" y="274" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">SHOULDER STRAP</text>
+  <text x="150" y="284" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">PADDED SECTION</text>
+
+  <!-- NO MORE TANGLE -->
+  <rect x="262" y="22" width="124" height="80" rx="5" fill="#0a0a12" stroke="url(#a17b)" stroke-width="1"/>
+  <text x="268" y="34" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">NO MORE TANGLE</text>
+  <!-- tangled heap, struck out -->
+  <g opacity="0.3" stroke="#8b5cf6" stroke-width="1.2" fill="none">
+    <path d="M272 56c10-10 20 10 30 0s14 12 24 2"/>
+    <path d="M274 68c12 8 18-10 28-2s16 8 24-4"/>
+    <path d="M278 48c8 14 24 2 30 14"/>
+  </g>
+  <g stroke="url(#a17a)" stroke-width="1.3" stroke-opacity="0.85" stroke-linecap="round">
+    <path d="M274 44l50 30"/><path d="M324 44l-50 30"/>
+  </g>
+  <text x="299" y="84" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">HEAP AT THE BOTTOM</text>
+  <!-- sorted stack -->
+  <g stroke="url(#a17cab)" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M340 48h34"/><path d="M340 58h34"/><path d="M340 68h34"/>
+  </g>
+  <g stroke="url(#a17b)" stroke-width="0.8" stroke-opacity="0.75" stroke-linecap="round">
+    <path d="M340 48h34"/><path d="M340 58h34"/><path d="M340 68h34"/>
+  </g>
+  <g stroke="url(#a17elast)" stroke-width="2" stroke-linecap="round">
+    <path d="M352 44v30"/>
+  </g>
+  <text x="357" y="84" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle">SORTED</text>
+  <text x="324" y="96" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">CONNECTORS NEVER RUB TOGETHER</text>
+
+  <!-- DIMENSIONS -->
+  <rect x="262" y="110" width="124" height="80" rx="5" fill="#0a0a12" stroke="url(#a17b)" stroke-width="1"/>
+  <text x="268" y="122" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">CLOSED</text>
+  <rect x="274" y="132" width="76" height="40" rx="3" fill="url(#a17nyl)" stroke="url(#a17a)" stroke-width="1.4"/>
+  <path d="M274 152h76" stroke="url(#a17zip)" stroke-width="1.8"/>
+  <g stroke="#06b6d4" stroke-width="0.5" stroke-opacity="0.65">
+    <path d="M284 149v6"/><path d="M298 149v6"/><path d="M312 149v6"/><path d="M326 149v6"/><path d="M340 149v6"/>
+  </g>
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.5">
+    <path d="M274 180h76"/><path d="M274 177v6"/><path d="M350 177v6"/>
+    <path d="M358 132v40"/><path d="M355 132h6"/><path d="M355 172h6"/>
+  </g>
+  <text x="312" y="188" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.7" text-anchor="middle">42 cm</text>
+  <text x="366" y="154" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">28 cm</text>
+  <text x="366" y="164" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">12 cm</text>
+  <text x="366" y="172" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">DEEP</text>
+
+  <!-- WHO USES IT -->
+  <rect x="196" y="238" width="190" height="52" rx="5" fill="#0a0a12" stroke="url(#a17b)" stroke-width="1"/>
+  <text x="202" y="250" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">FOR</text>
+  <g font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" fill="#8b5cf6" opacity="0.88">
+    <text x="228" y="250">TOURING DJS</text>
+    <text x="228" y="260">SOUND ENGINEERS</text>
+    <text x="228" y="270">CLUB MACHINE ROOM</text>
+  </g>
+  <g fill="url(#a17a)" opacity="0.8">
+    <circle cx="320" cy="247" r="1.8"/><circle cx="320" cy="257" r="1.8"/><circle cx="320" cy="267" r="1.8"/>
+  </g>
+  <text x="202" y="282" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">600D NYLON / PADDED / 5 CELLS</text>
+  <text x="380" y="282" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="0.9" text-anchor="end">MAGMA / DE / 2 000 RUB</text>
+</svg>

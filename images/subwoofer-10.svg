@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="RCF SUB 905-AS II">
+  <defs>
+    <linearGradient id="b10a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="b10b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="b10body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.025"/>
+    </linearGradient>
+    <linearGradient id="b10knob" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2a"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="b10scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="b10cone" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.05"/>
+    </radialGradient>
+    <radialGradient id="b10port" cx="0.5" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.06"/>
+    </radialGradient>
+    <linearGradient id="b10coil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.5"/>
+      <stop offset="0.5" stop-color="#06b6d4" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="b10grip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <text x="100" y="13" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.6" text-anchor="middle">SUB 905-AS II / COMPACT 15"</text>
+
+  <!-- M20 POLE THREAD -->
+  <rect x="90" y="20" width="20" height="9" rx="2" fill="#0a0a12" stroke="url(#b10a)" stroke-width="1.2"/>
+  <g stroke="url(#b10b)" stroke-width="0.6" stroke-opacity="0.6">
+    <path d="M92 23h16"/><path d="M92 26h16"/>
+  </g>
+  <text x="116" y="27" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">M20</text>
+
+  <!-- COMPACT PLYWOOD CABINET -->
+  <rect x="32" y="34" width="136" height="150" rx="4" fill="url(#b10body)" stroke="url(#b10a)" stroke-width="2"/>
+  <rect x="38" y="40" width="124" height="138" rx="3" stroke="url(#b10b)" stroke-width="0.8" stroke-opacity="0.5"/>
+  <g stroke="url(#b10b)" stroke-width="0.4" stroke-opacity="0.3">
+    <path d="M32 38h136"/><path d="M32 180h136"/>
+  </g>
+  <!-- dimension marks: compact -->
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.45">
+    <path d="M32 194h136"/>
+    <path d="M32 191v6"/><path d="M168 191v6"/>
+  </g>
+  <text x="100" y="202" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">COMPACT BOX / 28 kg</text>
+
+  <!-- 15" RCF WOOFER -->
+  <circle cx="100" cy="94" r="42" fill="#09090f" stroke="url(#b10a)" stroke-width="1.6"/>
+  <circle cx="100" cy="94" r="38" stroke="url(#b10b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <g fill="#1b1b2a" stroke="url(#b10b)" stroke-width="0.6">
+    <circle cx="100" cy="57" r="2"/><circle cx="127" cy="67" r="2"/>
+    <circle cx="137" cy="94" r="2"/><circle cx="127" cy="121" r="2"/>
+    <circle cx="100" cy="131" r="2"/><circle cx="73" cy="121" r="2"/>
+    <circle cx="63" cy="94" r="2"/><circle cx="73" cy="67" r="2"/>
+  </g>
+  <circle cx="100" cy="94" r="33" fill="none" stroke="url(#b10a)" stroke-width="5.5" stroke-opacity="0.35"/>
+  <circle cx="100" cy="94" r="33" fill="none" stroke="url(#b10b)" stroke-width="1" stroke-opacity="0.7"/>
+  <circle cx="100" cy="94" r="30" fill="url(#b10cone)" stroke="url(#b10b)" stroke-width="0.8"/>
+  <g stroke="#06b6d4" stroke-width="0.5" stroke-opacity="0.26">
+    <path d="M100 64v60"/><path d="M70 94h60"/>
+    <path d="M79 73l42 42"/><path d="M121 73l-42 42"/>
+  </g>
+  <circle cx="100" cy="94" r="22" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <!-- 3 inch coil former -->
+  <circle cx="100" cy="94" r="15" fill="none" stroke="url(#b10coil)" stroke-width="2.4"/>
+  <circle cx="100" cy="94" r="15" fill="none" stroke="url(#b10b)" stroke-width="0.6" stroke-opacity="0.7"/>
+  <circle cx="100" cy="94" r="10.5" fill="#0d0d16" stroke="url(#b10a)" stroke-width="1.3"/>
+  <circle cx="100" cy="94" r="6.4" fill="url(#b10scr)" stroke="url(#b10b)" stroke-width="0.8"/>
+  <circle cx="100" cy="94" r="2.4" fill="url(#b10a)"/>
+  <path d="M112 84l16-12" stroke="url(#b10b)" stroke-width="0.7" stroke-dasharray="2 2" stroke-opacity="0.7"/>
+  <text x="126" y="68" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">3" COIL</text>
+  <text x="100" y="146" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="0.8" text-anchor="middle">15" RCF LF DRIVER</text>
+  <text x="100" y="155" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">131 dB MAX SPL</text>
+
+  <!-- ONE CENTRAL FRONT PORT (signature) -->
+  <circle cx="100" cy="166" r="11" fill="url(#b10port)" stroke="url(#b10a)" stroke-width="1.4"/>
+  <circle cx="100" cy="166" r="7" fill="none" stroke="url(#b10b)" stroke-width="0.7" stroke-opacity="0.6"/>
+  <g stroke="#06b6d4" stroke-width="0.7" stroke-opacity="0.5" stroke-linecap="round">
+    <path d="M100 178v8"/>
+  </g>
+  <g fill="url(#b10a)" opacity="0.7">
+    <path d="M97 184l3 5 3-5z"/>
+  </g>
+  <text x="124" y="168" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">ONE CENTRE PORT</text>
+  <path d="M113 166h8" stroke="url(#b10b)" stroke-width="0.6" stroke-dasharray="2 2" stroke-opacity="0.6"/>
+
+  <!-- RECESSED HANDLES (signature) -->
+  <g fill="url(#b10grip)" stroke="url(#b10a)" stroke-width="1.2">
+    <rect x="34" y="78" width="12" height="32" rx="3"/>
+    <rect x="154" y="78" width="12" height="32" rx="3"/>
+  </g>
+  <g stroke="url(#b10b)" stroke-width="0.7" stroke-opacity="0.6">
+    <path d="M37 86h6"/><path d="M37 94h6"/><path d="M37 102h6"/>
+    <path d="M157 86h6"/><path d="M157 94h6"/><path d="M157 102h6"/>
+  </g>
+  <path d="M26 94h6" stroke="url(#b10b)" stroke-width="0.7" stroke-dasharray="2 2" stroke-opacity="0.6"/>
+  <path d="M168 94h6" stroke="url(#b10b)" stroke-width="0.7" stroke-dasharray="2 2" stroke-opacity="0.6"/>
+  <text x="24" y="118" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">FLUSH</text>
+  <text x="176" y="118" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">GRIP</text>
+
+  <!-- SATELLITE STACK DIAGRAM -->
+  <rect x="26" y="214" width="148" height="78" rx="4" fill="#0a0a12" stroke="url(#b10b)" stroke-width="1"/>
+  <text x="32" y="225" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">SUB + TOP ON M20</text>
+  <!-- top box -->
+  <rect x="78" y="232" width="22" height="18" rx="2" fill="none" stroke="url(#b10a)" stroke-width="1"/>
+  <circle cx="89" cy="241" r="5" fill="url(#b10cone)" stroke="url(#b10b)" stroke-width="0.6"/>
+  <!-- pole -->
+  <path d="M89 250v16" stroke="url(#b10a)" stroke-width="2" stroke-opacity="0.7" stroke-linecap="round"/>
+  <!-- sub box -->
+  <rect x="72" y="266" width="34" height="20" rx="2" fill="none" stroke="url(#b10a)" stroke-width="1.1"/>
+  <circle cx="89" cy="275" r="6.5" fill="url(#b10cone)" stroke="url(#b10b)" stroke-width="0.7"/>
+  <circle cx="89" cy="282" r="2.4" fill="url(#b10port)" stroke="url(#b10b)" stroke-width="0.5"/>
+  <!-- compact footprint marks -->
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.4">
+    <path d="M66 290h46"/><path d="M66 287v6"/><path d="M112 287v6"/>
+  </g>
+  <text x="38" y="248" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.85">ONE PERSON</text>
+  <text x="38" y="256" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">CARRIES IT</text>
+  <text x="122" y="248" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3">SMALL</text>
+  <text x="122" y="256" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.75">FOOTPRINT</text>
+  <text x="122" y="276" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">CLUB AND</text>
+  <text x="122" y="284" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">BAR RIGS</text>
+
+  <!-- REAR PANEL -->
+  <rect x="190" y="20" width="192" height="190" rx="6" fill="#09090f" stroke="url(#b10a)" stroke-width="1.4"/>
+  <text x="286" y="13" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="1" text-anchor="middle">REAR PANEL / AMP MODULE</text>
+
+  <!-- combo XLR/TRS inputs -->
+  <circle cx="212" cy="48" r="12" fill="#0a0a12" stroke="url(#b10a)" stroke-width="1.3"/>
+  <circle cx="212" cy="48" r="7.6" fill="none" stroke="url(#b10b)" stroke-width="0.9"/>
+  <circle cx="212" cy="48" r="3.2" fill="none" stroke="url(#b10b)" stroke-width="0.6" stroke-opacity="0.7"/>
+  <g fill="#8b5cf6">
+    <circle cx="209" cy="46" r="1.2"/><circle cx="215" cy="46" r="1.2"/><circle cx="212" cy="51" r="1.2"/>
+  </g>
+  <circle cx="240" cy="48" r="12" fill="#0a0a12" stroke="url(#b10a)" stroke-width="1.3"/>
+  <circle cx="240" cy="48" r="7.6" fill="none" stroke="url(#b10b)" stroke-width="0.9"/>
+  <circle cx="240" cy="48" r="3.2" fill="none" stroke="url(#b10b)" stroke-width="0.6" stroke-opacity="0.7"/>
+  <g fill="#06b6d4">
+    <circle cx="237" cy="46" r="1.2"/><circle cx="243" cy="46" r="1.2"/><circle cx="240" cy="51" r="1.2"/>
+  </g>
+  <text x="226" y="68" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">COMBO IN L / R</text>
+  <text x="226" y="76" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">XLR / TRS</text>
+  <!-- single XLR thru -->
+  <circle cx="276" cy="48" r="11" fill="#0a0a12" stroke="url(#b10b)" stroke-width="1.2"/>
+  <circle cx="276" cy="48" r="7" fill="none" stroke="url(#b10b)" stroke-width="0.8"/>
+  <g fill="#06b6d4" opacity="0.85">
+    <circle cx="273" cy="46" r="1.1"/><circle cx="279" cy="46" r="1.1"/><circle cx="276" cy="51" r="1.1"/>
+  </g>
+  <text x="276" y="68" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">XLR THRU</text>
+  <text x="276" y="76" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">TO THE TOP</text>
+  <path d="M254 48h8" stroke="url(#b10b)" stroke-width="0.8" stroke-opacity="0.7"/>
+  <path d="M260 45l4 3-4 3z" fill="url(#b10a)" opacity="0.8"/>
+
+  <!-- gain knob -->
+  <circle cx="318" cy="48" r="15" fill="url(#b10knob)" stroke="url(#b10a)" stroke-width="1.5"/>
+  <circle cx="318" cy="48" r="9.4" fill="url(#b10scr)" stroke="url(#b10b)" stroke-width="1"/>
+  <path d="M318 37v-5" stroke="url(#b10b)" stroke-width="1.5" stroke-linecap="round" transform="rotate(26 318 48)"/>
+  <circle cx="318" cy="48" r="2.8" fill="url(#b10a)"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.5">
+    <path d="M318 31v-3" transform="rotate(-55 318 48)"/>
+    <path d="M318 31v-3"/>
+    <path d="M318 31v-3" transform="rotate(55 318 48)"/>
+  </g>
+  <text x="318" y="72" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">GAIN</text>
+
+  <!-- SIGNAL AND LIMITER LEDS -->
+  <rect x="340" y="34" width="34" height="40" rx="3" fill="#0a0a12" stroke="url(#b10b)" stroke-width="0.9"/>
+  <circle cx="350" cy="44" r="3.2" fill="url(#b10a)"/>
+  <text x="357" y="46" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3">SIG</text>
+  <circle cx="350" cy="56" r="3.2" fill="#8b5cf6" opacity="0.45"/>
+  <text x="357" y="58" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">LIM</text>
+  <circle cx="350" cy="68" r="3.2" fill="#06b6d4" opacity="0.35"/>
+  <text x="357" y="70" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">PWR</text>
+
+  <!-- CROSSOVER FREQUENCY SWITCH -->
+  <rect x="198" y="90" width="110" height="18" rx="9" fill="#09090f" stroke="url(#b10b)" stroke-width="0.9"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.5">
+    <path d="M234 90v18"/><path d="M271 90v18"/>
+  </g>
+  <rect x="236" y="92" width="33" height="14" rx="7" fill="url(#b10a)" opacity="0.65"/>
+  <circle cx="252" cy="99" r="3.4" fill="url(#b10b)"/>
+  <g font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3">
+    <text x="200" y="116" fill="#8b5cf6" opacity="0.8">80 Hz</text>
+    <text x="252" y="116" fill="#06b6d4" text-anchor="middle">100 Hz</text>
+    <text x="306" y="116" fill="#8b5cf6" text-anchor="end" opacity="0.8">120 Hz</text>
+  </g>
+  <text x="253" y="126" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">CROSSOVER FREQUENCY</text>
+
+  <!-- POLARITY SWITCH -->
+  <rect x="318" y="90" width="56" height="18" rx="9" fill="#09090f" stroke="url(#b10b)" stroke-width="0.9"/>
+  <rect x="320" y="92" width="26" height="14" rx="7" fill="url(#b10scr)" stroke="url(#b10b)" stroke-width="0.7"/>
+  <circle cx="333" cy="99" r="3.4" fill="url(#b10a)"/>
+  <g font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3">
+    <text x="320" y="116" fill="#06b6d4">0</text>
+    <text x="372" y="116" fill="#8b5cf6" text-anchor="end" opacity="0.8">180</text>
+  </g>
+  <text x="346" y="126" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle" opacity="0.85">POLARITY</text>
+
+  <!-- crossover response curve -->
+  <rect x="198" y="134" width="176" height="36" rx="4" fill="#0a0a12" stroke="url(#b10b)" stroke-width="0.9"/>
+  <path d="M204 162c18 0 30-2 42-8s22-14 40-14 48 2 82 2" stroke="url(#b10b)" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M204 162h164" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <g stroke="#8b5cf6" stroke-width="0.4" stroke-opacity="0.25">
+    <path d="M250 140v26"/><path d="M296 140v26"/>
+  </g>
+  <text x="204" y="144" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">38 Hz</text>
+  <text x="368" y="144" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end" opacity="0.8">120 Hz</text>
+  <text x="286" y="144" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle">LF RESPONSE</text>
+
+  <!-- IEC + power -->
+  <rect x="198" y="178" width="24" height="16" rx="2" fill="#0a0a12" stroke="url(#b10a)" stroke-width="1.1"/>
+  <g stroke="url(#b10b)" stroke-width="1.1">
+    <path d="M204 182v8"/><path d="M210 182v8"/><path d="M216 182v8"/>
+  </g>
+  <rect x="232" y="178" width="22" height="16" rx="8" fill="#0a0a12" stroke="url(#b10a)" stroke-width="1.1"/>
+  <circle cx="247" cy="186" r="4.6" fill="url(#b10b)"/>
+  <text x="262" y="188" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">IEC AC IN / POWER</text>
+  <text x="374" y="188" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="end" opacity="0.8">CLASS D 1000 W</text>
+  <text x="198" y="205" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">RCF / REGGIO EMILIA / ITALY</text>
+
+  <!-- spec plate -->
+  <rect x="190" y="218" width="192" height="70" rx="5" fill="#0a0a12" stroke="url(#b10b)" stroke-width="1"/>
+  <text x="196" y="231" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.1">1000 W PEAK</text>
+  <text x="196" y="241" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" opacity="0.9">38 Hz - 120 Hz</text>
+  <text x="196" y="250" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">15" LF / 3" COIL / 131 dB</text>
+  <text x="196" y="259" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">28 kg / COMPACT PLYWOOD</text>
+  <path d="M196 264h180" stroke="url(#b10b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <text x="196" y="273" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">XOVER + POLARITY SWITCH</text>
+  <text x="196" y="282" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">CENTRE PORT / RECESSED GRIPS / M20</text>
+  <text x="376" y="231" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6.5" letter-spacing="1.4" text-anchor="end">RCF</text>
+  <text x="376" y="243" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.8">SUB 905-AS II / IT</text>
+  <text x="376" y="282" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.7">89 000 RUB</text>
+</svg>

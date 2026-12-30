@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="KRK Rokit 8 G4">
+  <defs>
+    <linearGradient id="s6a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="s6b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="s6body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.025"/>
+    </linearGradient>
+    <linearGradient id="s6knob" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2a"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="s6scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="s6cone" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.05"/>
+    </radialGradient>
+    <radialGradient id="s6lcd" cx="0.5" cy="0.25" r="0.85">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.06"/>
+    </radialGradient>
+    <linearGradient id="s6port" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <!-- CABINET: rounded front baffle, nearfield monitor -->
+  <path d="M30 20h120a12 12 0 0112 12v212a12 12 0 01-12 12H30a12 12 0 01-12-12V32a12 12 0 0112-12z" fill="url(#s6body)" stroke="url(#s6a)" stroke-width="2"/>
+  <path d="M34 25h112a8 8 0 018 8v210a8 8 0 01-8 8H34a8 8 0 01-8-8V33a8 8 0 018-8z" stroke="url(#s6b)" stroke-width="0.8" stroke-opacity="0.5"/>
+  <text x="90" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.6" text-anchor="middle">ROKIT 8 G4 / NEARFIELD</text>
+
+  <!-- 1" tweeter on radial waveguide (signature) -->
+  <ellipse cx="90" cy="60" rx="44" ry="30" fill="url(#s6scr)" stroke="url(#s6a)" stroke-width="1.4"/>
+  <ellipse cx="90" cy="60" rx="36" ry="24" stroke="url(#s6b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <ellipse cx="90" cy="60" rx="27" ry="18" stroke="url(#s6b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <g stroke="url(#s6b)" stroke-width="0.6" stroke-opacity="0.45">
+    <path d="M90 32v-0.5"/>
+    <path d="M57 44l-4-2"/><path d="M123 44l4-2"/>
+    <path d="M57 76l-4 2"/><path d="M123 76l4 2"/>
+  </g>
+  <circle cx="90" cy="60" r="12" fill="#0a0a12" stroke="url(#s6a)" stroke-width="1.2"/>
+  <circle cx="90" cy="60" r="7" fill="url(#s6a)" opacity="0.5"/>
+  <circle cx="90" cy="60" r="2.2" fill="url(#s6b)"/>
+  <text x="90" y="98" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6" text-anchor="middle">1" TWEETER</text>
+  <text x="90" y="106" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.4" letter-spacing="0.5" text-anchor="middle" opacity="0.85">RADIAL WAVEGUIDE</text>
+  <path d="M136 60h18" stroke="url(#s6b)" stroke-width="0.7" stroke-dasharray="2 2" stroke-opacity="0.6"/>
+  <text x="158" y="56" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">UP TO</text>
+  <text x="158" y="64" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">40 kHz</text>
+
+  <!-- 8" aramid woofer -->
+  <circle cx="90" cy="172" r="54" fill="#09090f" stroke="url(#s6a)" stroke-width="1.6"/>
+  <circle cx="90" cy="172" r="50" stroke="url(#s6b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <g fill="#1b1b2a" stroke="url(#s6b)" stroke-width="0.6">
+    <circle cx="90" cy="123" r="2.2"/><circle cx="125" cy="137" r="2.2"/>
+    <circle cx="139" cy="172" r="2.2"/><circle cx="125" cy="207" r="2.2"/>
+    <circle cx="90" cy="221" r="2.2"/><circle cx="55" cy="207" r="2.2"/>
+    <circle cx="41" cy="172" r="2.2"/><circle cx="55" cy="137" r="2.2"/>
+  </g>
+  <circle cx="90" cy="172" r="44" fill="none" stroke="url(#s6a)" stroke-width="6.5" stroke-opacity="0.35"/>
+  <circle cx="90" cy="172" r="44" fill="none" stroke="url(#s6b)" stroke-width="1" stroke-opacity="0.7"/>
+  <circle cx="90" cy="172" r="40.5" fill="url(#s6cone)" stroke="url(#s6b)" stroke-width="0.8"/>
+  <!-- aramid weave texture -->
+  <g stroke="#06b6d4" stroke-width="0.45" stroke-opacity="0.26">
+    <path d="M90 132v80"/><path d="M50 172h80"/>
+    <path d="M62 144l56 56"/><path d="M118 144l-56 56"/>
+    <path d="M72 136l36 72"/><path d="M108 136l-36 72"/>
+    <path d="M54 154l72 36"/><path d="M54 190l72-36"/>
+  </g>
+  <circle cx="90" cy="172" r="31" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <circle cx="90" cy="172" r="22" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <circle cx="90" cy="172" r="14" fill="#0d0d16" stroke="url(#s6a)" stroke-width="1.3"/>
+  <circle cx="90" cy="172" r="8.6" fill="url(#s6scr)" stroke="url(#s6b)" stroke-width="0.8"/>
+  <circle cx="90" cy="172" r="2.8" fill="url(#s6a)"/>
+  <text x="90" y="236" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="0.8" text-anchor="middle">8" ARAMID LF</text>
+
+  <!-- FRONT-FIRING PORT (signature) -->
+  <rect x="44" y="244" width="92" height="14" rx="7" fill="url(#s6port)" stroke="url(#s6a)" stroke-width="1.3"/>
+  <rect x="48" y="247" width="84" height="8" rx="4" stroke="url(#s6b)" stroke-width="0.7" stroke-opacity="0.5"/>
+  <g stroke="#06b6d4" stroke-width="0.8" stroke-opacity="0.5" stroke-linecap="round">
+    <path d="M60 266c0 4 4 4 4 8"/><path d="M82 266c0 4 4 4 4 8"/><path d="M104 266c0 4 4 4 4 8"/>
+  </g>
+  <text x="90" y="284" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.5" text-anchor="middle">FRONT-FIRING PORT</text>
+  <text x="90" y="292" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.8">PLACE AGAINST THE WALL</text>
+
+  <!-- REAR PANEL -->
+  <rect x="192" y="20" width="190" height="192" rx="6" fill="#09090f" stroke="url(#s6a)" stroke-width="1.4"/>
+  <text x="287" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="1" text-anchor="middle">REAR PANEL / DSP</text>
+
+  <!-- LCD DSP PANEL with 25 presets (signature) -->
+  <rect x="200" y="28" width="112" height="64" rx="4" fill="url(#s6lcd)" stroke="url(#s6a)" stroke-width="1.4"/>
+  <rect x="204" y="32" width="104" height="56" rx="2" stroke="url(#s6b)" stroke-width="0.6" stroke-opacity="0.5"/>
+  <text x="209" y="41" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">LCD / ROOM EQ</text>
+  <path d="M209 44h94" stroke="url(#s6b)" stroke-width="0.6" stroke-opacity="0.45"/>
+  <text x="209" y="52" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.9">PRESET 14 / 25</text>
+  <!-- eq curve on screen -->
+  <path d="M209 70c8-4 12-12 18-11s10 11 18 9 14-9 20-5 10 7 16 6 12-4 18-5" stroke="url(#s6b)" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M209 70h94" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.35"/>
+  <g stroke="#8b5cf6" stroke-width="0.4" stroke-opacity="0.25">
+    <path d="M232 58v22"/><path d="M256 58v22"/><path d="M280 58v22"/>
+  </g>
+  <text x="209" y="85" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.85">DESK / WALL / CORNER</text>
+  <text x="303" y="85" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end" opacity="0.8">-1.5 dB</text>
+  <!-- preset selector buttons -->
+  <g font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">
+    <rect x="320" y="30" width="26" height="14" rx="3" fill="#0a0a12" stroke="url(#s6b)" stroke-width="0.9"/>
+    <text x="333" y="39.5" fill="#8b5cf6" text-anchor="middle" opacity="0.8">&lt;</text>
+    <rect x="350" y="30" width="26" height="14" rx="3" fill="#0a0a12" stroke="url(#s6b)" stroke-width="0.9"/>
+    <text x="363" y="39.5" fill="#8b5cf6" text-anchor="middle" opacity="0.8">&gt;</text>
+    <rect x="320" y="48" width="56" height="14" rx="3" fill="url(#s6scr)" stroke="url(#s6a)" stroke-width="1"/>
+    <text x="348" y="57.5" fill="#06b6d4" text-anchor="middle">SELECT</text>
+  </g>
+  <text x="348" y="72" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">25 PRESETS</text>
+  <text x="348" y="80" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">KRK AUDIO TOOLS</text>
+  <text x="348" y="88" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">PHONE MIC SCAN</text>
+
+  <!-- balanced XLR + TRS inputs -->
+  <circle cx="216" cy="116" r="12" fill="#0a0a12" stroke="url(#s6a)" stroke-width="1.3"/>
+  <circle cx="216" cy="116" r="7.6" fill="none" stroke="url(#s6b)" stroke-width="0.9"/>
+  <g fill="#8b5cf6">
+    <circle cx="213" cy="114" r="1.2"/><circle cx="219" cy="114" r="1.2"/><circle cx="216" cy="119" r="1.2"/>
+  </g>
+  <text x="216" y="136" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">XLR</text>
+  <text x="216" y="144" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">BALANCED</text>
+  <circle cx="252" cy="116" r="10" fill="#0a0a12" stroke="url(#s6a)" stroke-width="1.3"/>
+  <circle cx="252" cy="116" r="5.4" fill="none" stroke="url(#s6b)" stroke-width="0.9"/>
+  <circle cx="252" cy="116" r="1.8" fill="url(#s6a)"/>
+  <text x="252" y="136" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">TRS</text>
+  <text x="252" y="144" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">1/4" JACK</text>
+
+  <!-- volume / level knob -->
+  <circle cx="294" cy="116" r="15" fill="url(#s6knob)" stroke="url(#s6a)" stroke-width="1.5"/>
+  <circle cx="294" cy="116" r="9.4" fill="url(#s6scr)" stroke="url(#s6b)" stroke-width="1"/>
+  <path d="M294 105v-5" stroke="url(#s6b)" stroke-width="1.5" stroke-linecap="round" transform="rotate(-30 294 116)"/>
+  <circle cx="294" cy="116" r="2.8" fill="url(#s6a)"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.5">
+    <path d="M294 99v-3" transform="rotate(-60 294 116)"/>
+    <path d="M294 99v-3" transform="rotate(-20 294 116)"/>
+    <path d="M294 99v-3" transform="rotate(20 294 116)"/>
+    <path d="M294 99v-3" transform="rotate(60 294 116)"/>
+  </g>
+  <text x="294" y="140" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">VOLUME</text>
+
+  <!-- bi-amp block -->
+  <rect x="320" y="100" width="56" height="44" rx="4" fill="#0a0a12" stroke="url(#s6b)" stroke-width="1"/>
+  <text x="348" y="110" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">BI-AMP</text>
+  <rect x="326" y="114" width="44" height="10" rx="2.5" fill="url(#s6scr)" stroke="url(#s6a)" stroke-width="0.8"/>
+  <text x="348" y="121" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle">LF 100 W</text>
+  <rect x="326" y="127" width="44" height="10" rx="2.5" fill="#09090f" stroke="url(#s6b)" stroke-width="0.8"/>
+  <text x="348" y="134" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">HF 103 W</text>
+
+  <!-- IEC + power + LED -->
+  <rect x="200" y="156" width="24" height="16" rx="2" fill="#0a0a12" stroke="url(#s6a)" stroke-width="1.1"/>
+  <g stroke="url(#s6b)" stroke-width="1.1">
+    <path d="M206 160v8"/><path d="M212 160v8"/><path d="M218 160v8"/>
+  </g>
+  <text x="212" y="182" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="middle">IEC AC IN</text>
+  <rect x="234" y="156" width="22" height="16" rx="8" fill="#0a0a12" stroke="url(#s6a)" stroke-width="1.1"/>
+  <circle cx="249" cy="164" r="4.6" fill="url(#s6b)"/>
+  <text x="245" y="182" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">POWER</text>
+  <circle cx="272" cy="164" r="2.6" fill="url(#s6a)"/>
+  <text x="280" y="166" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">ON LED</text>
+  <!-- standby switch -->
+  <rect x="318" y="156" width="30" height="16" rx="3" fill="#0a0a12" stroke="url(#s6b)" stroke-width="0.9"/>
+  <rect x="320" y="158" width="13" height="12" rx="2" fill="url(#s6a)" opacity="0.6"/>
+  <text x="333" y="182" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">STANDBY</text>
+  <text x="200" y="200" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">ELECTRONIC MUSIC VOICING</text>
+  <text x="376" y="200" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.8">KRK / USA</text>
+
+  <!-- spec plate -->
+  <rect x="192" y="220" width="190" height="68" rx="5" fill="#0a0a12" stroke="url(#s6b)" stroke-width="1"/>
+  <text x="198" y="233" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.1">203 W BI-AMP</text>
+  <text x="198" y="243" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" opacity="0.9">36 Hz - 40 kHz</text>
+  <text x="198" y="252" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">8" LF + 1" HF</text>
+  <path d="M198 257h178" stroke="url(#s6b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <text x="198" y="266" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">25 DSP ROOM PRESETS</text>
+  <text x="198" y="275" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">FRONT PORT / NEARFIELD</text>
+  <text x="198" y="284" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">HOME STUDIO MIXING</text>
+  <text x="376" y="233" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6.5" letter-spacing="1.4" text-anchor="end">KRK</text>
+  <text x="376" y="245" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.8">ROKIT 8 G4</text>
+  <text x="376" y="284" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.7">39 000 RUB</text>
+</svg>

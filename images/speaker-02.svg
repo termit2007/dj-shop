@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="QSC K12.2">
+  <defs>
+    <linearGradient id="s2a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="s2b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="s2body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="s2knob" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2a"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="s2scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="s2cone" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.05"/>
+    </radialGradient>
+    <radialGradient id="s2disp" cx="0.5" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.06"/>
+    </radialGradient>
+    <linearGradient id="s2cov" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <!-- TRAPEZOIDAL ENCLOSURE -->
+  <path d="M44 20h98a8 8 0 018 8l18 212a8 8 0 01-8 9H26a8 8 0 01-8-9L36 28a8 8 0 018-8z" fill="url(#s2body)" stroke="url(#s2a)" stroke-width="2"/>
+  <path d="M48 25h90a4 4 0 014 4l17 206a4 4 0 01-4 4H31a4 4 0 01-4-4L44 29a4 4 0 014-4z" stroke="url(#s2b)" stroke-width="0.8" stroke-opacity="0.5"/>
+  <text x="93" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.6" text-anchor="middle">K12.2 / TRAPEZOID</text>
+  <!-- trapezoid angle markers -->
+  <path d="M36 28L26 240" stroke="url(#s2b)" stroke-width="0.7" stroke-dasharray="2 2.5" stroke-opacity="0.55"/>
+  <path d="M150 28l10 212" stroke="url(#s2b)" stroke-width="0.7" stroke-dasharray="2 2.5" stroke-opacity="0.55"/>
+
+  <!-- grille -->
+  <g stroke="#8b5cf6" stroke-width="0.4" stroke-opacity="0.2">
+    <path d="M38 44h110"/><path d="M37 58h112"/><path d="M36 72h114"/><path d="M35 86h116"/>
+    <path d="M34 100h118"/><path d="M33 114h120"/><path d="M32 128h122"/><path d="M31 142h124"/>
+    <path d="M30 156h126"/><path d="M29 170h128"/><path d="M28 184h130"/><path d="M27 198h132"/>
+    <path d="M26 212h134"/>
+  </g>
+
+  <!-- 1.4" compression driver on 75-degree horn -->
+  <path d="M58 34h70l-16 36H74z" fill="url(#s2scr)" stroke="url(#s2a)" stroke-width="1.3"/>
+  <path d="M66 40h54l-12 24H78z" stroke="url(#s2b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <g stroke="url(#s2b)" stroke-width="0.6" stroke-opacity="0.45">
+    <path d="M80 40l-6 30"/><path d="M106 40l6 30"/>
+  </g>
+  <ellipse cx="93" cy="52" rx="12" ry="8.5" fill="#0a0a12" stroke="url(#s2a)" stroke-width="1.1"/>
+  <ellipse cx="93" cy="52" rx="6" ry="4.2" fill="url(#s2a)" opacity="0.55"/>
+  <circle cx="93" cy="52" r="1.7" fill="url(#s2b)"/>
+  <text x="93" y="80" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6" text-anchor="middle">1.4" HF ON HORN</text>
+
+  <!-- 12" woofer -->
+  <circle cx="93" cy="154" r="52" fill="#09090f" stroke="url(#s2a)" stroke-width="1.6"/>
+  <circle cx="93" cy="154" r="48" stroke="url(#s2b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <g fill="#1b1b2a" stroke="url(#s2b)" stroke-width="0.6">
+    <circle cx="93" cy="107" r="2.2"/><circle cx="126" cy="121" r="2.2"/>
+    <circle cx="140" cy="154" r="2.2"/><circle cx="126" cy="187" r="2.2"/>
+    <circle cx="93" cy="201" r="2.2"/><circle cx="60" cy="187" r="2.2"/>
+    <circle cx="46" cy="154" r="2.2"/><circle cx="60" cy="121" r="2.2"/>
+  </g>
+  <circle cx="93" cy="154" r="43" fill="none" stroke="url(#s2a)" stroke-width="6.5" stroke-opacity="0.35"/>
+  <circle cx="93" cy="154" r="43" fill="none" stroke="url(#s2b)" stroke-width="1" stroke-opacity="0.7"/>
+  <circle cx="93" cy="154" r="39.5" fill="url(#s2cone)" stroke="url(#s2b)" stroke-width="0.8"/>
+  <g stroke="#06b6d4" stroke-width="0.5" stroke-opacity="0.28">
+    <path d="M93 115v78"/><path d="M54 154h78"/>
+    <path d="M65 126l56 56"/><path d="M121 126l-56 56"/>
+  </g>
+  <circle cx="93" cy="154" r="30" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <circle cx="93" cy="154" r="21" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <circle cx="93" cy="154" r="14" fill="#0d0d16" stroke="url(#s2a)" stroke-width="1.3"/>
+  <circle cx="93" cy="154" r="8.6" fill="url(#s2scr)" stroke="url(#s2b)" stroke-width="0.8"/>
+  <circle cx="93" cy="154" r="2.8" fill="url(#s2a)"/>
+  <text x="93" y="220" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="0.8" text-anchor="middle">12" LF WOOFER</text>
+  <text x="93" y="228" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.4" letter-spacing="0.5" text-anchor="middle" opacity="0.8">132 dB MAX SPL</text>
+
+  <!-- 75 degree coverage arc -->
+  <path d="M93 52L36 10h114z" fill="url(#s2cov)" opacity="0.5"/>
+  <g stroke="#06b6d4" stroke-width="0.7" stroke-opacity="0.45">
+    <path d="M93 52L38 12"/><path d="M93 52l55-40"/>
+  </g>
+  <text x="170" y="60" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6">75 DEG</text>
+  <text x="170" y="68" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">COVERAGE</text>
+  <text x="170" y="76" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">TIGHT THROW</text>
+
+  <!-- handle + pole socket + monitor orientation -->
+  <path d="M60 240h46a4 4 0 014 4v8a4 4 0 01-4 4H60a4 4 0 01-4-4v-8a4 4 0 014-4z" fill="#0a0a12" stroke="url(#s2a)" stroke-width="1.2"/>
+  <path d="M63 248h40" stroke="url(#s2b)" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.8"/>
+  <text x="83" y="266" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">TOP HANDLE</text>
+  <circle cx="28" cy="246" r="5.4" fill="#0a0a12" stroke="url(#s2b)" stroke-width="0.9"/>
+  <circle cx="28" cy="246" r="2" fill="url(#s2a)"/>
+  <text x="30" y="262" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle">35 mm</text>
+  <!-- tipped-on-side monitor hint -->
+  <path d="M136 246h32l-4 14h-28z" fill="none" stroke="url(#s2b)" stroke-width="0.8" stroke-dasharray="2 2" stroke-opacity="0.6"/>
+  <text x="152" y="272" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle">ON SIDE =</text>
+  <text x="152" y="280" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">STAGE MONITOR</text>
+  <g fill="#0a0a12" stroke="url(#s2b)" stroke-width="0.7">
+    <circle cx="162" cy="100" r="3"/><circle cx="165" cy="150" r="3"/>
+  </g>
+
+  <!-- REAR PANEL -->
+  <rect x="192" y="20" width="190" height="196" rx="6" fill="#09090f" stroke="url(#s2a)" stroke-width="1.4"/>
+  <text x="287" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="1" text-anchor="middle">REAR PANEL / DSP</text>
+
+  <!-- DSP DISPLAY + ENCODER (signature) -->
+  <rect x="200" y="28" width="104" height="52" rx="4" fill="url(#s2disp)" stroke="url(#s2a)" stroke-width="1.3"/>
+  <rect x="204" y="32" width="96" height="44" rx="2" stroke="url(#s2b)" stroke-width="0.6" stroke-opacity="0.5"/>
+  <text x="209" y="42" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.7">PRESET: DANCE</text>
+  <path d="M209 46h86" stroke="url(#s2b)" stroke-width="0.6" stroke-opacity="0.45"/>
+  <text x="209" y="54" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.9">XOVER 100 Hz</text>
+  <text x="209" y="62" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.9">DELAY 12.4 ms</text>
+  <text x="209" y="70" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">LIMITER ACTIVE</text>
+  <g fill="url(#s2a)" opacity="0.7">
+    <rect x="266" y="56" width="4" height="14" rx="1"/>
+    <rect x="273" y="60" width="4" height="10" rx="1"/>
+    <rect x="280" y="52" width="4" height="18" rx="1"/>
+    <rect x="287" y="63" width="4" height="7" rx="1"/>
+  </g>
+  <!-- encoder -->
+  <circle cx="334" cy="54" r="17" fill="url(#s2knob)" stroke="url(#s2a)" stroke-width="1.5"/>
+  <circle cx="334" cy="54" r="11" fill="url(#s2scr)" stroke="url(#s2b)" stroke-width="1"/>
+  <path d="M334 43v-5" stroke="url(#s2b)" stroke-width="1.6" stroke-linecap="round" transform="rotate(38 334 54)"/>
+  <circle cx="334" cy="54" r="3" fill="url(#s2a)"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.5">
+    <path d="M334 36v-3" transform="rotate(-60 334 54)"/>
+    <path d="M334 36v-3" transform="rotate(-20 334 54)"/>
+    <path d="M334 36v-3" transform="rotate(20 334 54)"/>
+    <path d="M334 36v-3" transform="rotate(60 334 54)"/>
+  </g>
+  <text x="334" y="78" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">PUSH ENCODER</text>
+  <text x="334" y="86" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.75">MENU / SELECT</text>
+
+  <!-- preset chips -->
+  <g font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3">
+    <rect x="200" y="88" width="34" height="11" rx="2.5" fill="url(#s2scr)" stroke="url(#s2a)" stroke-width="0.9"/>
+    <text x="217" y="95.5" fill="#06b6d4" text-anchor="middle">DJ SET</text>
+    <rect x="237" y="88" width="34" height="11" rx="2.5" fill="#0a0a12" stroke="url(#s2b)" stroke-width="0.8"/>
+    <text x="254" y="95.5" fill="#8b5cf6" text-anchor="middle" opacity="0.75">VOCAL</text>
+    <rect x="274" y="88" width="34" height="11" rx="2.5" fill="#0a0a12" stroke="url(#s2b)" stroke-width="0.8"/>
+    <text x="291" y="95.5" fill="#8b5cf6" text-anchor="middle" opacity="0.75">MONITOR</text>
+  </g>
+
+  <!-- combo input A -->
+  <circle cx="214" cy="124" r="11" fill="#0a0a12" stroke="url(#s2a)" stroke-width="1.3"/>
+  <circle cx="214" cy="124" r="7" fill="none" stroke="url(#s2b)" stroke-width="0.9"/>
+  <g fill="#8b5cf6">
+    <circle cx="211" cy="122" r="1.2"/><circle cx="217" cy="122" r="1.2"/><circle cx="214" cy="127" r="1.2"/>
+  </g>
+  <circle cx="214" cy="124" r="3.2" fill="none" stroke="url(#s2a)" stroke-width="0.7"/>
+  <text x="214" y="142" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">IN A</text>
+  <text x="214" y="150" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">XLR/TRS</text>
+  <!-- input B with sensitivity -->
+  <circle cx="248" cy="124" r="11" fill="#0a0a12" stroke="url(#s2a)" stroke-width="1.3"/>
+  <circle cx="248" cy="124" r="7" fill="none" stroke="url(#s2b)" stroke-width="0.9"/>
+  <g fill="#06b6d4">
+    <circle cx="245" cy="122" r="1.2"/><circle cx="251" cy="122" r="1.2"/><circle cx="248" cy="127" r="1.2"/>
+  </g>
+  <text x="248" y="142" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">IN B</text>
+  <text x="248" y="150" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">SENS ADJ</text>
+  <!-- sensitivity knobs -->
+  <circle cx="284" cy="124" r="11" fill="url(#s2knob)" stroke="url(#s2a)" stroke-width="1.3"/>
+  <path d="M284 115v-4.5" stroke="url(#s2b)" stroke-width="1.4" stroke-linecap="round" transform="rotate(-35 284 124)"/>
+  <circle cx="316" cy="124" r="11" fill="url(#s2knob)" stroke="url(#s2a)" stroke-width="1.3"/>
+  <path d="M316 115v-4.5" stroke="url(#s2b)" stroke-width="1.4" stroke-linecap="round" transform="rotate(30 316 124)"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.5">
+    <path d="M284 110v-2.5" transform="rotate(-55 284 124)"/>
+    <path d="M284 110v-2.5"/>
+    <path d="M284 110v-2.5" transform="rotate(55 284 124)"/>
+    <path d="M316 110v-2.5" transform="rotate(-55 316 124)"/>
+    <path d="M316 110v-2.5"/>
+    <path d="M316 110v-2.5" transform="rotate(55 316 124)"/>
+  </g>
+  <text x="284" y="142" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">GAIN A</text>
+  <text x="316" y="142" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">GAIN B</text>
+  <!-- thru out -->
+  <circle cx="348" cy="124" r="11" fill="#0a0a12" stroke="url(#s2b)" stroke-width="1.2"/>
+  <circle cx="348" cy="124" r="7" fill="none" stroke="url(#s2a)" stroke-width="0.9"/>
+  <g fill="#8b5cf6" opacity="0.85">
+    <circle cx="345" cy="122" r="1.2"/><circle cx="351" cy="122" r="1.2"/><circle cx="348" cy="127" r="1.2"/>
+  </g>
+  <text x="348" y="142" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">THRU</text>
+  <text x="348" y="150" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">XLR OUT</text>
+
+  <!-- IEC + power + LEDs -->
+  <rect x="200" y="162" width="24" height="16" rx="2" fill="#0a0a12" stroke="url(#s2a)" stroke-width="1.1"/>
+  <g stroke="url(#s2b)" stroke-width="1.1">
+    <path d="M206 166v8"/><path d="M212 166v8"/><path d="M218 166v8"/>
+  </g>
+  <text x="212" y="188" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="middle">IEC AC IN</text>
+  <rect x="234" y="162" width="22" height="16" rx="8" fill="#0a0a12" stroke="url(#s2a)" stroke-width="1.1"/>
+  <circle cx="249" cy="170" r="4.6" fill="url(#s2b)"/>
+  <text x="245" y="188" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">POWER</text>
+  <circle cx="272" cy="168" r="2.6" fill="url(#s2a)"/>
+  <text x="280" y="170" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">SIG</text>
+  <circle cx="306" cy="168" r="2.6" fill="#0a0a12" stroke="url(#s2b)" stroke-width="0.8"/>
+  <text x="314" y="170" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.8">LIMIT</text>
+  <text x="272" y="188" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.8">CLASS D / 2000 W</text>
+  <text x="200" y="206" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">LCD + ENCODER MENU</text>
+  <text x="376" y="206" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.8">QSC / USA</text>
+
+  <!-- spec plate -->
+  <rect x="192" y="224" width="190" height="64" rx="5" fill="#0a0a12" stroke="url(#s2b)" stroke-width="1"/>
+  <text x="198" y="237" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.1">2000 W PEAK</text>
+  <text x="198" y="247" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" opacity="0.9">45 Hz - 20 kHz</text>
+  <text x="198" y="256" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">12" LF + 1.4" HF</text>
+  <path d="M198 261h178" stroke="url(#s2b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <text x="198" y="270" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">132 dB SPL / 75 DEG HORN</text>
+  <text x="198" y="279" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">CLUB / OPEN STAGE</text>
+  <text x="376" y="237" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6.5" letter-spacing="1.4" text-anchor="end">QSC</text>
+  <text x="376" y="249" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.8">K12.2</text>
+  <text x="376" y="279" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.7">119 000 RUB</text>
+</svg>

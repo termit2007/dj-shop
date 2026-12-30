@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Sony MDR-7506">
+  <defs>
+    <linearGradient id="h4a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="h4b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="h4body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="h4pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2a"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <radialGradient id="h4cup" cx="0.5" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.04"/>
+    </radialGradient>
+    <linearGradient id="h4drv" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <text x="200" y="26" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="7" letter-spacing="2.4" text-anchor="middle">MDR-7506</text>
+  <text x="200" y="37" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5.5" letter-spacing="1.4" text-anchor="middle" opacity="0.8">BROADCAST MONITOR / 63 OHM</text>
+
+  <!-- headband arc -->
+  <path d="M100 150V120a100 46 0 0 1 200 0v30" stroke="url(#h4a)" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M108 146V122a92 42 0 0 1 184 0v24" stroke="url(#h4b)" stroke-width="1.1" stroke-opacity="0.55"/>
+  <!-- headband cushion -->
+  <path d="M140 96a80 30 0 0 1 120 0" stroke="url(#h4pad)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M140 96a80 30 0 0 1 120 0" stroke="url(#h4a)" stroke-width="1.1" stroke-opacity="0.8"/>
+  <g stroke="#8b5cf6" stroke-width="0.7" stroke-opacity="0.35">
+    <path d="M158 90v8"/><path d="M174 87v8"/><path d="M190 85v8"/>
+    <path d="M206 85v8"/><path d="M226 87v8"/><path d="M242 90v8"/>
+  </g>
+  <text x="200" y="72" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.3" text-anchor="middle" opacity="0.85">PADDED HEADBAND</text>
+
+  <!-- slider arms -->
+  <g fill="#0d0d16" stroke="url(#h4a)" stroke-width="1.1">
+    <rect x="96" y="118" width="9" height="40" rx="4.5"/>
+    <rect x="295" y="118" width="9" height="40" rx="4.5"/>
+  </g>
+  <g stroke="#06b6d4" stroke-width="0.7" stroke-opacity="0.45">
+    <path d="M97 126h7"/><path d="M97 132h7"/><path d="M97 138h7"/><path d="M97 144h7"/><path d="M97 150h7"/>
+    <path d="M296 126h7"/><path d="M296 132h7"/><path d="M296 138h7"/><path d="M296 144h7"/><path d="M296 150h7"/>
+  </g>
+
+  <!-- HINGES (gimbal detail) -->
+  <g fill="#1b1b2a" stroke="url(#h4b)" stroke-width="1.3">
+    <rect x="88" y="156" width="25" height="13" rx="5"/>
+    <rect x="287" y="156" width="25" height="13" rx="5"/>
+  </g>
+  <g fill="url(#h4a)">
+    <circle cx="100.5" cy="162.5" r="3"/>
+    <circle cx="299.5" cy="162.5" r="3"/>
+  </g>
+  <g fill="#1b1b2a" stroke="url(#h4a)" stroke-width="0.8">
+    <circle cx="92.5" cy="162.5" r="1.8"/><circle cx="108.5" cy="162.5" r="1.8"/>
+    <circle cx="291.5" cy="162.5" r="1.8"/><circle cx="307.5" cy="162.5" r="1.8"/>
+  </g>
+  <text x="84" y="152" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="end" opacity="0.85">HINGE</text>
+  <text x="316" y="152" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" opacity="0.85">FOLD IN</text>
+  <path d="M82 170a22 22 0 0 1 8-16" stroke="url(#h4b)" stroke-width="1" stroke-dasharray="2 2.5" stroke-opacity="0.6"/>
+  <path d="M318 170a22 22 0 0 0-8-16" stroke="url(#h4b)" stroke-width="1" stroke-dasharray="2 2.5" stroke-opacity="0.6"/>
+
+  <!-- LEFT CUP: closed, labelled -->
+  <ellipse cx="100" cy="206" rx="48" ry="42" fill="url(#h4body)" stroke="url(#h4a)" stroke-width="2"/>
+  <ellipse cx="100" cy="206" rx="42" ry="36" fill="#09090f" stroke="url(#h4b)" stroke-width="1" stroke-opacity="0.7"/>
+  <ellipse cx="100" cy="206" rx="35" ry="29" fill="url(#h4cup)" stroke="url(#h4a)" stroke-width="0.8" stroke-opacity="0.5"/>
+  <text x="100" y="196" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="9" letter-spacing="2" text-anchor="middle">L</text>
+  <text x="100" y="208" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1" text-anchor="middle">MDR-7506</text>
+  <text x="100" y="219" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.5" letter-spacing="1" text-anchor="middle" opacity="0.85">63 OHM</text>
+  <text x="100" y="230" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.8" text-anchor="middle" opacity="0.7">SONY / JAPAN</text>
+  <g fill="#1b1b2a" stroke="url(#h4b)" stroke-width="0.7">
+    <circle cx="70" cy="188" r="2.2"/><circle cx="130" cy="188" r="2.2"/>
+    <circle cx="70" cy="224" r="2.2"/><circle cx="130" cy="224" r="2.2"/>
+  </g>
+
+  <!-- RIGHT CUP: cutaway, 40 mm neodymium driver -->
+  <ellipse cx="300" cy="206" rx="48" ry="42" fill="url(#h4body)" stroke="url(#h4a)" stroke-width="2"/>
+  <ellipse cx="300" cy="206" rx="42" ry="36" fill="#09090f" stroke="url(#h4b)" stroke-width="1" stroke-opacity="0.7"/>
+  <ellipse cx="300" cy="206" rx="37" ry="31" fill="none" stroke="url(#h4pad)" stroke-width="10"/>
+  <ellipse cx="300" cy="206" rx="42" ry="36" stroke="url(#h4a)" stroke-width="0.8" stroke-opacity="0.55"/>
+  <ellipse cx="300" cy="206" rx="32" ry="26" stroke="url(#h4b)" stroke-width="0.8" stroke-opacity="0.55"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.35">
+    <path d="M300 171v6"/><path d="M325 182l-4 4"/><path d="M339 206h-6"/><path d="M325 230l-4-4"/>
+    <path d="M300 241v-6"/><path d="M275 230l4-4"/><path d="M261 206h6"/><path d="M275 182l4 4"/>
+  </g>
+  <ellipse cx="300" cy="206" rx="24" ry="20" fill="url(#h4drv)" stroke="url(#h4a)" stroke-width="1.2"/>
+  <g stroke="#06b6d4" stroke-width="0.7" stroke-opacity="0.45">
+    <ellipse cx="300" cy="206" rx="19" ry="15.5"/>
+    <ellipse cx="300" cy="206" rx="13.5" ry="11"/>
+    <ellipse cx="300" cy="206" rx="8" ry="6.5"/>
+  </g>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.4">
+    <path d="M300 186v40"/><path d="M276 206h48"/>
+    <path d="M285 192l30 28"/><path d="M315 192l-30 28"/>
+  </g>
+  <circle cx="300" cy="206" r="4.5" fill="#0a0a12" stroke="url(#h4b)" stroke-width="1"/>
+  <circle cx="300" cy="206" r="1.7" fill="url(#h4a)"/>
+  <text x="300" y="259" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.5" letter-spacing="0.9" text-anchor="middle">40 mm NEODYMIUM</text>
+  <text x="300" y="268" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.8" text-anchor="middle" opacity="0.8">R / FAUX LEATHER PAD</text>
+
+  <!-- frequency response panel -->
+  <rect x="158" y="170" width="84" height="54" rx="5" fill="#09090f" stroke="url(#h4a)" stroke-width="1.2"/>
+  <text x="162" y="179" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.7">FREQ RESPONSE</text>
+  <g stroke="#8b5cf6" stroke-width="0.4" stroke-opacity="0.3">
+    <path d="M162 183h76"/><path d="M162 193h76"/><path d="M162 203h76"/><path d="M162 211h76"/>
+    <path d="M181 183v28"/><path d="M200 183v28"/><path d="M219 183v28"/>
+  </g>
+  <path d="M162 205c9-1 12-8 20-8s14 2 21 2 13-4 20-2 9 4 15 6" stroke="url(#h4b)" stroke-width="1.6" stroke-linecap="round"/>
+  <g fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">
+    <text x="162" y="219">10 Hz</text>
+    <text x="238" y="219" text-anchor="end">20 kHz</text>
+  </g>
+  <rect x="162" y="212.5" width="76" height="4" rx="2" fill="url(#h4cup)"/>
+  <!-- spec readout -->
+  <rect x="158" y="228" width="84" height="22" rx="4" fill="#0a0a12" stroke="url(#h4b)" stroke-width="1"/>
+  <text x="162" y="236" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6">DRIVER 40 mm</text>
+  <text x="238" y="236" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" text-anchor="end">Z 63</text>
+  <text x="162" y="245" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" opacity="0.85">SPL 106 dB</text>
+  <text x="238" y="245" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" text-anchor="end" opacity="0.85">230 g</text>
+
+  <!-- fixed cable strain relief on left cup -->
+  <path d="M74 236c-3 4-6 6-9 9" stroke="url(#h4pad)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M74 236c-3 4-6 6-9 9" stroke="url(#h4a)" stroke-width="1" stroke-opacity="0.8"/>
+  <text x="72" y="232" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="end">FIXED CABLE</text>
+
+  <!-- coiled cable 1 - 3 m -->
+  <path d="M65 245c-7 5-13 5-17 9" stroke="url(#h4a)" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="url(#h4b)" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.85">
+    <path d="M48 254c-10 0-10 9 0 9"/>
+    <path d="M48 258c-10 0-10 9 0 9"/>
+    <path d="M48 262c-10 0-10 9 0 9"/>
+    <path d="M48 266c-10 0-10 9 0 9"/>
+    <path d="M48 270c-10 0-10 9 0 9"/>
+  </g>
+  <path d="M48 279h28" stroke="url(#h4a)" stroke-width="2" stroke-linecap="round"/>
+  <text x="20" y="250" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.5">COILED 1-3 m</text>
+
+  <!-- gold-plated 3.5 mm plug -->
+  <rect x="76" y="275" width="16" height="8" rx="2" fill="url(#h4pad)" stroke="url(#h4a)" stroke-width="1"/>
+  <path d="M92 279h11" stroke="url(#h4b)" stroke-width="2.6" stroke-linecap="round"/>
+  <g stroke="#09090f" stroke-width="0.9">
+    <path d="M96 277.5v3"/><path d="M100 277.5v3"/>
+  </g>
+  <text x="84" y="294" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="middle">3.5 mm</text>
+  <text x="84" y="300" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.5" letter-spacing="0.5" text-anchor="middle" opacity="0.8">GOLD PLATED</text>
+
+  <!-- screw-on 6.3 mm adapter -->
+  <rect x="124" y="271" width="30" height="16" rx="4" fill="#0a0a12" stroke="url(#h4a)" stroke-width="1.1"/>
+  <g stroke="#8b5cf6" stroke-width="0.7" stroke-opacity="0.5">
+    <path d="M130 271v16"/><path d="M136 271v16"/><path d="M142 271v16"/><path d="M148 271v16"/>
+  </g>
+  <rect x="117" y="276" width="7" height="6" rx="1.5" fill="none" stroke="url(#h4b)" stroke-width="0.9"/>
+  <path d="M154 279h12" stroke="url(#h4b)" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#09090f" stroke-width="1">
+    <path d="M159 277v4"/><path d="M163 277v4"/>
+  </g>
+  <text x="139" y="266" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="middle">6.3 mm SCREW-ON</text>
+  <text x="139" y="296" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="middle" opacity="0.8">SOFT CASE INCLUDED</text>
+
+  <!-- spec captions -->
+  <text x="222" y="280" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5.5" letter-spacing="1" opacity="0.9">10 Hz - 20 kHz</text>
+  <text x="222" y="289" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.9" opacity="0.8">CLOSED BACK</text>
+  <text x="222" y="297" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.9" opacity="0.7">STUDIO STANDARD</text>
+</svg>

@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Magma CTRL Case">
+  <defs>
+    <linearGradient id="a2a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="a2b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="a2body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.085"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.022"/>
+    </linearGradient>
+    <linearGradient id="a2nylon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="a2zip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="a2fleece" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="a2pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="a2dev" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <text x="200" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6.4" letter-spacing="1.8" text-anchor="middle">CTRL CASE / 600D NYLON / FULL ZIP</text>
+
+  <!-- SHOULDER STRAP arcing over the top -->
+  <path d="M92 44C112 22 288 22 308 44" stroke="url(#a2a)" stroke-width="5.5" stroke-linecap="round" stroke-opacity="0.65"/>
+  <path d="M92 44C112 22 288 22 308 44" stroke="url(#a2b)" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- strap pad -->
+  <path d="M168 26h64v8h-64z" fill="url(#a2pad)" stroke="url(#a2b)" stroke-width="0.8" stroke-opacity="0.7" transform="rotate(-1 200 30)"/>
+  <!-- clips -->
+  <g fill="#0a0a12" stroke="url(#a2a)" stroke-width="1.2">
+    <rect x="86" y="40" width="12" height="12" rx="2.5"/>
+    <rect x="302" y="40" width="12" height="12" rx="2.5"/>
+  </g>
+  <g stroke="url(#a2b)" stroke-width="0.7" stroke-opacity="0.7">
+    <path d="M88 46h8"/><path d="M304 46h8"/>
+  </g>
+  <text x="200" y="22" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">DETACHABLE SHOULDER STRAP</text>
+
+  <!-- TOP CARRY HANDLE -->
+  <path d="M178 54h44" stroke="url(#a2a)" stroke-width="4.5" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M178 54h44" stroke="url(#a2b)" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="232" y="56" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">HANDLE</text>
+
+  <!-- SOFT BAG BODY -->
+  <rect x="62" y="62" width="276" height="152" rx="10" fill="url(#a2body)" stroke="url(#a2a)" stroke-width="2"/>
+  <rect x="68" y="68" width="264" height="140" rx="8" fill="url(#a2nylon)" stroke="url(#a2b)" stroke-width="0.8" stroke-opacity="0.5"/>
+  <!-- 600D weave texture -->
+  <g stroke="#8b5cf6" stroke-width="0.35" stroke-opacity="0.22">
+    <path d="M68 80h264"/><path d="M68 92h264"/><path d="M68 104h264"/><path d="M68 188h264"/><path d="M68 200h264"/>
+    <path d="M86 68v140"/><path d="M110 68v140"/><path d="M290 68v140"/><path d="M314 68v140"/>
+  </g>
+  <text x="200" y="78" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.8">600D NYLON / WATER REPELLENT</text>
+
+  <!-- PERIMETER ZIP -->
+  <path d="M78 96h244" stroke="url(#a2zip)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M322 96v84" stroke="url(#a2zip)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M78 96v84" stroke="url(#a2zip)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M78 180h244" stroke="url(#a2zip)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="8 4" stroke-opacity="0.5"/>
+  <!-- zip teeth -->
+  <g stroke="#06b6d4" stroke-width="0.7" stroke-opacity="0.75">
+    <path d="M90 93v6"/><path d="M98 93v6"/><path d="M106 93v6"/><path d="M114 93v6"/><path d="M122 93v6"/>
+    <path d="M278 93v6"/><path d="M286 93v6"/><path d="M294 93v6"/><path d="M302 93v6"/><path d="M310 93v6"/>
+    <path d="M319 110h6"/><path d="M319 120h6"/><path d="M319 130h6"/><path d="M319 140h6"/>
+    <path d="M75 110h6"/><path d="M75 120h6"/><path d="M75 130h6"/><path d="M75 140h6"/>
+  </g>
+  <!-- zip pullers -->
+  <g fill="#0a0a12" stroke="url(#a2a)" stroke-width="1.1">
+    <rect x="130" y="91" width="10" height="10" rx="2"/>
+    <rect x="262" y="91" width="10" height="10" rx="2"/>
+  </g>
+  <path d="M140 96h10" stroke="url(#a2b)" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M262 96h-10" stroke="url(#a2b)" stroke-width="1.2" stroke-linecap="round"/>
+  <g fill="url(#a2a)">
+    <circle cx="135" cy="96" r="2"/><circle cx="267" cy="96" r="2"/>
+  </g>
+  <text x="200" y="91" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">ZIP RUNS ALL AROUND / OPENS FLAT</text>
+
+  <!-- CUT-AWAY: WALL LAYERS on the left edge -->
+  <rect x="68" y="104" width="7" height="76" fill="url(#a2pad)" stroke="url(#a2b)" stroke-width="0.6" stroke-opacity="0.7"/>
+  <rect x="75" y="104" width="4" height="76" fill="url(#a2fleece)" stroke="url(#a2b)" stroke-width="0.5" stroke-opacity="0.6"/>
+  <g stroke="#06b6d4" stroke-width="0.5" stroke-opacity="0.5">
+    <path d="M40 116h26"/><path d="M40 134h32"/>
+  </g>
+  <text x="38" y="118" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end">10 mm PE FOAM</text>
+  <text x="38" y="136" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end" opacity="0.85">FLEECE LINING</text>
+
+  <!-- INNER COMPARTMENT WITH CONTROLLER -->
+  <rect x="86" y="106" width="228" height="72" rx="4" fill="url(#a2fleece)" stroke="url(#a2b)" stroke-width="0.8" stroke-opacity="0.65"/>
+  <rect x="104" y="116" width="192" height="52" rx="3" fill="url(#a2dev)" stroke="url(#a2a)" stroke-width="1.4"/>
+  <!-- jogwheels -->
+  <circle cx="134" cy="142" r="15" fill="#0d0d16" stroke="url(#a2a)" stroke-width="1.2"/>
+  <circle cx="134" cy="142" r="9.5" fill="none" stroke="url(#a2b)" stroke-width="0.8" stroke-opacity="0.7"/>
+  <circle cx="134" cy="142" r="2.6" fill="url(#a2a)"/>
+  <circle cx="266" cy="142" r="15" fill="#0d0d16" stroke="url(#a2a)" stroke-width="1.2"/>
+  <circle cx="266" cy="142" r="9.5" fill="none" stroke="url(#a2b)" stroke-width="0.8" stroke-opacity="0.7"/>
+  <circle cx="266" cy="142" r="2.6" fill="url(#a2a)"/>
+  <!-- centre section -->
+  <rect x="172" y="120" width="56" height="44" rx="2" fill="#0a0a12" stroke="url(#a2b)" stroke-width="0.8" stroke-opacity="0.7"/>
+  <g fill="none" stroke="url(#a2b)" stroke-width="0.7" stroke-opacity="0.7">
+    <circle cx="182" cy="128" r="2.6"/><circle cx="200" cy="128" r="2.6"/><circle cx="218" cy="128" r="2.6"/>
+  </g>
+  <g stroke="url(#a2a)" stroke-width="0.8" stroke-opacity="0.8">
+    <path d="M182 136v22"/><path d="M200 136v22"/><path d="M218 136v22"/>
+  </g>
+  <g fill="url(#a2b)">
+    <rect x="179" y="144" width="6" height="3" rx="1.5"/>
+    <rect x="197" y="150" width="6" height="3" rx="1.5"/>
+    <rect x="215" y="146" width="6" height="3" rx="1.5"/>
+  </g>
+  <!-- pads -->
+  <g fill="#0a0a12" stroke="url(#a2b)" stroke-width="0.6" stroke-opacity="0.75">
+    <rect x="112" y="158" width="8" height="6" rx="1.5"/><rect x="123" y="158" width="8" height="6" rx="1.5"/>
+    <rect x="134" y="158" width="8" height="6" rx="1.5"/><rect x="145" y="158" width="8" height="6" rx="1.5"/>
+    <rect x="247" y="158" width="8" height="6" rx="1.5"/><rect x="258" y="158" width="8" height="6" rx="1.5"/>
+    <rect x="269" y="158" width="8" height="6" rx="1.5"/><rect x="280" y="158" width="8" height="6" rx="1.5"/>
+  </g>
+  <text x="200" y="113" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">WORK WITHOUT UNPACKING</text>
+
+  <!-- REINFORCED BASE -->
+  <rect x="68" y="192" width="264" height="16" rx="6" fill="url(#a2pad)" stroke="url(#a2b)" stroke-width="0.8" stroke-opacity="0.7"/>
+  <g stroke="#06b6d4" stroke-width="0.5" stroke-opacity="0.4">
+    <path d="M86 196l8 8"/><path d="M106 196l8 8"/><path d="M126 196l8 8"/><path d="M146 196l8 8"/>
+    <path d="M246 196l8 8"/><path d="M266 196l8 8"/><path d="M286 196l8 8"/><path d="M306 196l8 8"/>
+  </g>
+  <text x="200" y="204" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">EXTRA LAYER IN THE BASE</text>
+
+  <!-- FRONT CABLE POCKET -->
+  <rect x="100" y="222" width="92" height="38" rx="5" fill="url(#a2nylon)" stroke="url(#a2a)" stroke-width="1.4"/>
+  <path d="M106 232h80" stroke="url(#a2zip)" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="#06b6d4" stroke-width="0.6" stroke-opacity="0.7">
+    <path d="M114 229v6"/><path d="M122 229v6"/><path d="M130 229v6"/><path d="M160 229v6"/><path d="M168 229v6"/><path d="M176 229v6"/>
+  </g>
+  <rect x="140" y="227" width="9" height="10" rx="2" fill="#0a0a12" stroke="url(#a2a)" stroke-width="1"/>
+  <circle cx="144.5" cy="232" r="1.8" fill="url(#a2a)"/>
+  <text x="146" y="246" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">FRONT POCKET</text>
+  <text x="146" y="255" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.8">CABLES / PSU</text>
+
+  <!-- LAPTOP SLEEVE -->
+  <rect x="202" y="222" width="98" height="38" rx="5" fill="url(#a2nylon)" stroke="url(#a2a)" stroke-width="1.4"/>
+  <rect x="210" y="228" width="60" height="26" rx="2" fill="#0a0a12" stroke="url(#a2b)" stroke-width="1"/>
+  <rect x="213" y="231" width="54" height="18" rx="1" fill="url(#a2dev)" stroke="url(#a2b)" stroke-width="0.5" stroke-opacity="0.6"/>
+  <path d="M208 254h64" stroke="url(#a2a)" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.45">
+    <path d="M210 266h60"/><path d="M210 263v6"/><path d="M270 263v6"/>
+  </g>
+  <text x="240" y="275" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">UP TO 15"</text>
+  <text x="286" y="238" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">LAPTOP</text>
+  <text x="286" y="247" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">SLEEVE</text>
+
+  <!-- INTERNAL DIMENSIONS -->
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.45">
+    <path d="M86 186h228"/><path d="M86 183v6"/><path d="M314 183v6"/>
+    <path d="M350 106v72"/><path d="M347 106h6"/><path d="M347 178h6"/>
+  </g>
+  <text x="200" y="184" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">56 cm</text>
+  <text x="356" y="140" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">34 cm</text>
+  <text x="356" y="150" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">DEPTH 11</text>
+
+  <!-- COMPATIBILITY -->
+  <rect x="14" y="152" width="40" height="56" rx="4" fill="#0a0a12" stroke="url(#a2b)" stroke-width="1"/>
+  <text x="34" y="163" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">FITS</text>
+  <g font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" fill="#8b5cf6" text-anchor="middle" opacity="0.85">
+    <text x="34" y="174">DDJ-SX</text>
+    <text x="34" y="185">XDJ-RX</text>
+    <text x="34" y="196">S4 MK3</text>
+  </g>
+  <circle cx="34" cy="202" r="2" fill="url(#a2a)" opacity="0.8"/>
+
+  <!-- SPEC PLATE -->
+  <rect x="14" y="276" width="372" height="18" rx="4" fill="#0a0a12" stroke="url(#a2b)" stroke-width="1"/>
+  <text x="20" y="288" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.7">56 x 34 x 11 cm / 600D NYLON / 10 mm PADDING</text>
+  <text x="380" y="288" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="end" opacity="0.85">MAGMA / DE / 7 000 RUB</text>
+</svg>

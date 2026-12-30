@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Sennheiser HD 25">
+  <defs>
+    <linearGradient id="h2a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="h2b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="h2body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="h2pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2a"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <radialGradient id="h2cup" cx="0.5" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.04"/>
+    </radialGradient>
+    <linearGradient id="h2drv" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <text x="200" y="26" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="7" letter-spacing="2.4" text-anchor="middle">HD 25</text>
+  <text x="200" y="37" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5.5" letter-spacing="1.4" text-anchor="middle" opacity="0.8">ON-EAR / 70 OHM / 140 g</text>
+
+  <!-- SPLIT HEADBAND: two parallel arcs -->
+  <path d="M104 152V124a96 48 0 0 1 86-54" stroke="url(#h2a)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M296 152V124a96 48 0 0 0-86-54" stroke="url(#h2a)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M110 148V126a90 44 0 0 1 80-48" stroke="url(#h2b)" stroke-width="2.4" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M290 148V126a90 44 0 0 0-80-48" stroke="url(#h2b)" stroke-width="2.4" stroke-linecap="round" stroke-opacity="0.8"/>
+  <!-- split bridge -->
+  <rect x="188" y="62" width="24" height="14" rx="4" fill="#0d0d16" stroke="url(#h2a)" stroke-width="1.2"/>
+  <path d="M194 66v6" stroke="url(#h2b)" stroke-width="1"/>
+  <path d="M206 66v6" stroke="url(#h2b)" stroke-width="1"/>
+  <circle cx="200" cy="69" r="2.6" fill="#1b1b2a" stroke="url(#h2a)" stroke-width="0.9"/>
+  <text x="200" y="56" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.3" text-anchor="middle" opacity="0.9">SPLIT HEADBAND</text>
+  <!-- split-band adjust marks -->
+  <g stroke="#8b5cf6" stroke-width="0.7" stroke-opacity="0.4">
+    <path d="M152 92l4 4"/><path d="M164 84l4 4"/><path d="M176 78l4 4"/>
+    <path d="M248 92l-4 4"/><path d="M236 84l-4 4"/><path d="M224 78l-4 4"/>
+  </g>
+  <text x="128" y="78" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="middle" opacity="0.8">FIT ADJUST</text>
+  <text x="272" y="78" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="middle" opacity="0.8">FIT ADJUST</text>
+
+  <!-- slider arms -->
+  <g fill="#0d0d16" stroke="url(#h2a)" stroke-width="1.1">
+    <rect x="100" y="126" width="8" height="38" rx="4"/>
+    <rect x="292" y="126" width="8" height="38" rx="4"/>
+  </g>
+  <g stroke="#06b6d4" stroke-width="0.7" stroke-opacity="0.45">
+    <path d="M101 134h6"/><path d="M101 140h6"/><path d="M101 146h6"/><path d="M101 152h6"/>
+    <path d="M293 134h6"/><path d="M293 140h6"/><path d="M293 146h6"/><path d="M293 152h6"/>
+  </g>
+
+  <!-- yokes -->
+  <g fill="#1b1b2a" stroke="url(#h2b)" stroke-width="1.2">
+    <circle cx="104" cy="170" r="6.5"/>
+    <circle cx="296" cy="170" r="6.5"/>
+  </g>
+  <g fill="url(#h2a)">
+    <circle cx="104" cy="170" r="2.4"/>
+    <circle cx="296" cy="170" r="2.4"/>
+  </g>
+
+  <!-- LEFT CUP: on-ear, cutaway showing driver -->
+  <circle cx="104" cy="208" r="40" fill="url(#h2body)" stroke="url(#h2a)" stroke-width="2"/>
+  <circle cx="104" cy="208" r="34" fill="#09090f" stroke="url(#h2b)" stroke-width="1" stroke-opacity="0.7"/>
+  <!-- velour pad ring -->
+  <circle cx="104" cy="208" r="30" fill="none" stroke="url(#h2pad)" stroke-width="9"/>
+  <circle cx="104" cy="208" r="34.5" stroke="url(#h2a)" stroke-width="0.8" stroke-opacity="0.55"/>
+  <circle cx="104" cy="208" r="25.5" stroke="url(#h2b)" stroke-width="0.8" stroke-opacity="0.55"/>
+  <!-- velour nap texture -->
+  <g stroke="#8b5cf6" stroke-width="0.55" stroke-opacity="0.35">
+    <path d="M104 178v5"/><path d="M125 187l-3.5 3.5"/><path d="M134 208h-5"/><path d="M125 229l-3.5-3.5"/>
+    <path d="M104 238v-5"/><path d="M83 229l3.5-3.5"/><path d="M74 208h5"/><path d="M83 187l3.5 3.5"/>
+  </g>
+  <!-- driver behind grille -->
+  <circle cx="104" cy="208" r="21" fill="url(#h2drv)" stroke="url(#h2a)" stroke-width="1.2"/>
+  <g stroke="#06b6d4" stroke-width="0.7" stroke-opacity="0.45">
+    <circle cx="104" cy="208" r="17"/><circle cx="104" cy="208" r="12.5"/><circle cx="104" cy="208" r="8"/>
+  </g>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.4">
+    <path d="M104 190v36"/><path d="M86 208h36"/>
+    <path d="M91 195l26 26"/><path d="M117 195l-26 26"/>
+  </g>
+  <circle cx="104" cy="208" r="4" fill="#0a0a12" stroke="url(#h2b)" stroke-width="1"/>
+  <circle cx="104" cy="208" r="1.5" fill="url(#h2a)"/>
+  <text x="104" y="259" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.5" letter-spacing="0.9" text-anchor="middle">L / VELOUR PAD</text>
+  <text x="104" y="268" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.8" text-anchor="middle" opacity="0.8">16 Hz - 22 kHz</text>
+
+  <!-- RIGHT CUP: rotated out for single-ear monitoring -->
+  <g transform="rotate(-24 296 208)">
+    <circle cx="296" cy="208" r="40" fill="url(#h2body)" stroke="url(#h2a)" stroke-width="2"/>
+    <circle cx="296" cy="208" r="34" fill="#09090f" stroke="url(#h2b)" stroke-width="1" stroke-opacity="0.7"/>
+    <circle cx="296" cy="208" r="27" fill="url(#h2cup)" stroke="url(#h2a)" stroke-width="0.8" stroke-opacity="0.5"/>
+    <text x="296" y="200" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="9" letter-spacing="2" text-anchor="middle">R</text>
+    <text x="296" y="211" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.1" text-anchor="middle">HD 25</text>
+    <text x="296" y="221" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.5" letter-spacing="1" text-anchor="middle" opacity="0.85">70 OHM</text>
+    <g fill="#1b1b2a" stroke="url(#h2b)" stroke-width="0.7">
+      <circle cx="274" cy="190" r="2"/><circle cx="318" cy="190" r="2"/>
+      <circle cx="274" cy="226" r="2"/><circle cx="318" cy="226" r="2"/>
+    </g>
+  </g>
+  <!-- rotate-out arc -->
+  <path d="M330 176a46 46 0 0 1 6 24" stroke="url(#h2b)" stroke-width="1" stroke-dasharray="2 2.5" stroke-opacity="0.6"/>
+  <path d="M336 200l-4-5" stroke="url(#h2b)" stroke-width="1" stroke-opacity="0.6"/>
+  <text x="344" y="216" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="middle" opacity="0.85">ROTATE</text>
+  <text x="344" y="224" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="middle" opacity="0.85">1-EAR</text>
+  <text x="322" y="262" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.7" text-anchor="middle">MODULAR / ALL PARTS</text>
+  <text x="322" y="270" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.7" text-anchor="middle" opacity="0.8">REPLACEABLE</text>
+
+  <!-- frequency response panel -->
+  <rect x="158" y="172" width="84" height="54" rx="5" fill="#09090f" stroke="url(#h2a)" stroke-width="1.2"/>
+  <text x="162" y="181" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.7">FREQ RESPONSE</text>
+  <g stroke="#8b5cf6" stroke-width="0.4" stroke-opacity="0.3">
+    <path d="M162 185h76"/><path d="M162 195h76"/><path d="M162 205h76"/><path d="M162 213h76"/>
+    <path d="M181 185v28"/><path d="M200 185v28"/><path d="M219 185v28"/>
+  </g>
+  <path d="M162 207c9-1 12-9 20-9s14 3 21 3 13-6 20-4 9 5 15 7" stroke="url(#h2b)" stroke-width="1.6" stroke-linecap="round"/>
+  <g fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">
+    <text x="162" y="221">16 Hz</text>
+    <text x="238" y="221" text-anchor="end">22 kHz</text>
+  </g>
+  <rect x="162" y="214.5" width="76" height="4" rx="2" fill="url(#h2cup)"/>
+  <!-- spec readout -->
+  <rect x="158" y="230" width="84" height="22" rx="4" fill="#0a0a12" stroke="url(#h2b)" stroke-width="1"/>
+  <text x="162" y="238" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6">ON-EAR</text>
+  <text x="238" y="238" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" text-anchor="end">Z 70</text>
+  <text x="162" y="247" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" opacity="0.85">SPL 120 dB</text>
+  <text x="238" y="247" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" text-anchor="end" opacity="0.85">140 g</text>
+
+  <!-- single-sided detachable cable entry (left cup) -->
+  <rect x="74" y="240" width="14" height="9" rx="3" fill="#0a0a12" stroke="url(#h2a)" stroke-width="1"/>
+  <circle cx="81" cy="244.5" r="2.4" fill="none" stroke="url(#h2b)" stroke-width="0.9"/>
+  <text x="70" y="247" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="end">1-SIDE</text>
+
+  <!-- straight cable 1.5 m -->
+  <path d="M78 251c-10 10-22 14-28 24s-4 8-4 10" stroke="url(#h2a)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M46 285h30" stroke="url(#h2b)" stroke-width="2" stroke-linecap="round"/>
+  <text x="22" y="272" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6">STRAIGHT 1.5 m</text>
+
+  <!-- 3.5 mm plug -->
+  <rect x="76" y="281" width="16" height="8" rx="2" fill="url(#h2pad)" stroke="url(#h2a)" stroke-width="1"/>
+  <path d="M92 285h11" stroke="url(#h2b)" stroke-width="2.6" stroke-linecap="round"/>
+  <g stroke="#09090f" stroke-width="0.9">
+    <path d="M96 283.5v3"/><path d="M100 283.5v3"/>
+  </g>
+  <text x="84" y="298" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="middle">3.5 mm</text>
+
+  <!-- 6.3 mm screw-on adapter -->
+  <rect x="120" y="277" width="30" height="16" rx="4" fill="#0a0a12" stroke="url(#h2a)" stroke-width="1.1"/>
+  <g stroke="#8b5cf6" stroke-width="0.7" stroke-opacity="0.5">
+    <path d="M126 277v16"/><path d="M132 277v16"/><path d="M138 277v16"/><path d="M144 277v16"/>
+  </g>
+  <rect x="113" y="282" width="7" height="6" rx="1.5" fill="none" stroke="url(#h2b)" stroke-width="0.9"/>
+  <path d="M150 285h12" stroke="url(#h2b)" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#09090f" stroke-width="1">
+    <path d="M155 283v4"/><path d="M159 283v4"/>
+  </g>
+  <text x="135" y="272" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="middle">6.3 mm ADAPTER</text>
+
+  <!-- spec captions -->
+  <text x="200" y="283" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5.5" letter-spacing="1" text-anchor="middle" opacity="0.9">CLOSED BACK</text>
+  <text x="200" y="292" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.9" text-anchor="middle" opacity="0.8">SENNHEISER</text>
+  <text x="200" y="300" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.9" text-anchor="middle" opacity="0.7">GERMANY</text>
+</svg>

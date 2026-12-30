@@ -1,0 +1,376 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Pioneer DJ DJM-900NXS2">
+  <defs>
+    <linearGradient id="m1a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="m1b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="m1body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="m1knob" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2a"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="m1scr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Корпус -->
+  <rect x="8" y="16" width="384" height="272" rx="12" fill="url(#m1body)" stroke="url(#m1a)" stroke-width="2"/>
+  <rect x="13" y="21" width="374" height="262" rx="9" stroke="#8b5cf6" stroke-width="0.7" stroke-opacity="0.22"/>
+  <g fill="#8b5cf6" fill-opacity="0.5">
+    <circle cx="19" cy="27" r="1.6"/><circle cx="381" cy="27" r="1.6"/>
+    <circle cx="19" cy="277" r="1.6"/><circle cx="381" cy="277" r="1.6"/>
+  </g>
+
+  <!-- Задняя панель коммутации -->
+  <rect x="18" y="26" width="364" height="30" rx="4" fill="#0a0a12" stroke="url(#m1b)" stroke-width="1.1"/>
+  <g font-family="monospace" font-size="4" fill="#8b5cf6" opacity="0.8">
+    <text x="22" y="33">MASTER 1 BAL</text>
+    <text x="72" y="33">CH1 — CH4 LINE / PHONO</text>
+    <text x="178" y="33">DIGITAL IN</text>
+    <text x="222" y="33">USB A/B</text>
+    <text x="264" y="33">LINK</text>
+    <text x="292" y="33">MIC</text>
+    <text x="316" y="33">SEND/RET</text>
+    <text x="354" y="33">AC IN</text>
+  </g>
+  <!-- XLR мастер -->
+  <g>
+    <circle cx="31" cy="44" r="7.5" fill="#0d0d16" stroke="url(#m1a)" stroke-width="1.2"/>
+    <g fill="#06b6d4" opacity="0.85"><circle cx="28.5" cy="45.5" r="1.2"/><circle cx="33.5" cy="45.5" r="1.2"/><circle cx="31" cy="41" r="1.2"/></g>
+    <circle cx="50" cy="44" r="7.5" fill="#0d0d16" stroke="url(#m1a)" stroke-width="1.2"/>
+    <g fill="#06b6d4" opacity="0.85"><circle cx="47.5" cy="45.5" r="1.2"/><circle cx="52.5" cy="45.5" r="1.2"/><circle cx="50" cy="41" r="1.2"/></g>
+  </g>
+  <!-- RCA-пары по каналам -->
+  <g>
+    <g fill="#0d0d16" stroke="url(#m1b)" stroke-width="0.9">
+      <circle cx="76" cy="40" r="3.4"/><circle cx="76" cy="49" r="3.4"/>
+      <circle cx="88" cy="40" r="3.4"/><circle cx="88" cy="49" r="3.4"/>
+      <circle cx="100" cy="40" r="3.4"/><circle cx="100" cy="49" r="3.4"/>
+      <circle cx="112" cy="40" r="3.4"/><circle cx="112" cy="49" r="3.4"/>
+      <circle cx="124" cy="40" r="3.4"/><circle cx="124" cy="49" r="3.4"/>
+      <circle cx="136" cy="40" r="3.4"/><circle cx="136" cy="49" r="3.4"/>
+      <circle cx="148" cy="40" r="3.4"/><circle cx="148" cy="49" r="3.4"/>
+      <circle cx="160" cy="40" r="3.4"/><circle cx="160" cy="49" r="3.4"/>
+    </g>
+    <g fill="#8b5cf6" opacity="0.75">
+      <circle cx="76" cy="40" r="1"/><circle cx="88" cy="40" r="1"/><circle cx="100" cy="40" r="1"/><circle cx="112" cy="40" r="1"/>
+      <circle cx="124" cy="40" r="1"/><circle cx="136" cy="40" r="1"/><circle cx="148" cy="40" r="1"/><circle cx="160" cy="40" r="1"/>
+    </g>
+    <g fill="#06b6d4" opacity="0.75">
+      <circle cx="76" cy="49" r="1"/><circle cx="88" cy="49" r="1"/><circle cx="100" cy="49" r="1"/><circle cx="112" cy="49" r="1"/>
+      <circle cx="124" cy="49" r="1"/><circle cx="136" cy="49" r="1"/><circle cx="148" cy="49" r="1"/><circle cx="160" cy="49" r="1"/>
+    </g>
+  </g>
+  <!-- Цифровые входы, USB, LINK, MIC, Send/Return, питание -->
+  <g fill="#0d0d16" stroke="url(#m1a)" stroke-width="0.9">
+    <circle cx="182" cy="44" r="3.8"/><circle cx="194" cy="44" r="3.8"/><circle cx="206" cy="44" r="3.8"/>
+  </g>
+  <g fill="#0d0d16" stroke="url(#m1b)" stroke-width="1">
+    <rect x="220" y="38" width="15" height="12" rx="1.5"/>
+    <rect x="239" y="38" width="15" height="12" rx="1.5"/>
+    <rect x="262" y="38" width="17" height="12" rx="1.5"/>
+  </g>
+  <g stroke="#06b6d4" stroke-width="0.7" opacity="0.5">
+    <path d="M223 42h9M223 46h9M242 42h9M242 46h9M265 41h11M265 45h11M265 48h11"/>
+  </g>
+  <circle cx="294" cy="44" r="7.5" fill="#0d0d16" stroke="url(#m1a)" stroke-width="1.2"/>
+  <g fill="#8b5cf6" opacity="0.85"><circle cx="291.5" cy="45.5" r="1.2"/><circle cx="296.5" cy="45.5" r="1.2"/><circle cx="294" cy="41" r="1.2"/></g>
+  <g fill="#0d0d16" stroke="url(#m1b)" stroke-width="0.9">
+    <circle cx="318" cy="44" r="4.4"/><circle cx="331" cy="44" r="4.4"/><circle cx="344" cy="44" r="4.4"/>
+  </g>
+  <rect x="356" y="36" width="22" height="16" rx="2" fill="#0d0d16" stroke="url(#m1a)" stroke-width="1.1"/>
+  <g stroke="#8b5cf6" stroke-width="1" opacity="0.6"><path d="M361 41v6M367 41v6M373 41v6"/></g>
+
+  <!-- Колонка подписей рядов -->
+  <g font-family="monospace" font-size="5" fill="#06b6d4" opacity="0.85" text-anchor="end">
+    <text x="40" y="68">IN</text>
+    <text x="40" y="91">COLOR</text>
+    <text x="40" y="113">TRIM</text>
+    <text x="40" y="134">HI</text>
+    <text x="40" y="154">MID</text>
+    <text x="40" y="174">LOW</text>
+    <text x="40" y="190">CUE</text>
+    <text x="40" y="224">CH</text>
+    <text x="40" y="259">X-F</text>
+  </g>
+
+  <!-- Переключатели входа -->
+  <g fill="#0d0d16" stroke="url(#m1b)" stroke-width="1">
+    <rect x="48" y="61" width="28" height="9" rx="4.5"/>
+    <rect x="94" y="61" width="28" height="9" rx="4.5"/>
+    <rect x="140" y="61" width="28" height="9" rx="4.5"/>
+    <rect x="186" y="61" width="28" height="9" rx="4.5"/>
+  </g>
+  <g fill="#8b5cf6" opacity="0.9">
+    <circle cx="55" cy="65.5" r="2.4"/><circle cx="108" cy="65.5" r="2.4"/><circle cx="154" cy="65.5" r="2.4"/><circle cx="207" cy="65.5" r="2.4"/>
+  </g>
+  <g stroke="#06b6d4" stroke-width="0.6" opacity="0.4">
+    <path d="M62 62v7M69 62v7M101 62v7M115 62v7M147 62v7M161 62v7M193 62v7M200 62v7"/>
+  </g>
+
+  <!-- Sound Color FX -->
+  <g fill="url(#m1knob)" stroke="url(#m1a)" stroke-width="1.5">
+    <circle cx="62" cy="88" r="9"/><circle cx="108" cy="88" r="9"/><circle cx="154" cy="88" r="9"/><circle cx="200" cy="88" r="9"/>
+  </g>
+  <g stroke="#06b6d4" stroke-width="1.7" stroke-linecap="round">
+    <path transform="rotate(-40 62 88)" d="M62 85v-5"/>
+    <path transform="rotate(25 108 88)" d="M108 85v-5"/>
+    <path transform="rotate(-15 154 88)" d="M154 85v-5"/>
+    <path transform="rotate(55 200 88)" d="M200 85v-5"/>
+  </g>
+
+  <!-- TRIM -->
+  <g fill="url(#m1knob)" stroke="url(#m1b)" stroke-width="1.3">
+    <circle cx="62" cy="110" r="8"/><circle cx="108" cy="110" r="8"/><circle cx="154" cy="110" r="8"/><circle cx="200" cy="110" r="8"/>
+  </g>
+  <g stroke="#8b5cf6" stroke-width="1.5" stroke-linecap="round">
+    <path transform="rotate(30 62 110)" d="M62 107v-4.5"/>
+    <path transform="rotate(-20 108 110)" d="M108 107v-4.5"/>
+    <path transform="rotate(45 154 110)" d="M154 107v-4.5"/>
+    <path transform="rotate(10 200 110)" d="M200 107v-4.5"/>
+  </g>
+
+  <!-- Трёхполосный EQ -->
+  <g fill="url(#m1knob)" stroke="url(#m1a)" stroke-width="1.3">
+    <circle cx="62" cy="131" r="8"/><circle cx="108" cy="131" r="8"/><circle cx="154" cy="131" r="8"/><circle cx="200" cy="131" r="8"/>
+    <circle cx="62" cy="151" r="8"/><circle cx="108" cy="151" r="8"/><circle cx="154" cy="151" r="8"/><circle cx="200" cy="151" r="8"/>
+    <circle cx="62" cy="171" r="8"/><circle cx="108" cy="171" r="8"/><circle cx="154" cy="171" r="8"/><circle cx="200" cy="171" r="8"/>
+  </g>
+  <g stroke="#06b6d4" stroke-width="1.5" stroke-linecap="round">
+    <path transform="rotate(-25 62 131)" d="M62 128v-4.5"/>
+    <path transform="rotate(15 108 131)" d="M108 128v-4.5"/>
+    <path transform="rotate(0 154 131)" d="M154 128v-4.5"/>
+    <path transform="rotate(-50 200 131)" d="M200 128v-4.5"/>
+    <path transform="rotate(20 62 151)" d="M62 148v-4.5"/>
+    <path transform="rotate(-35 108 151)" d="M108 148v-4.5"/>
+    <path transform="rotate(40 154 151)" d="M154 148v-4.5"/>
+    <path transform="rotate(5 200 151)" d="M200 148v-4.5"/>
+    <path transform="rotate(-60 62 171)" d="M62 168v-4.5"/>
+    <path transform="rotate(30 108 171)" d="M108 168v-4.5"/>
+    <path transform="rotate(-10 154 171)" d="M154 168v-4.5"/>
+    <path transform="rotate(50 200 171)" d="M200 168v-4.5"/>
+  </g>
+
+  <!-- Кнопки CUE -->
+  <g fill="#0d0d16" stroke="url(#m1b)" stroke-width="1">
+    <rect x="49" y="183" width="26" height="9" rx="2"/>
+    <rect x="95" y="183" width="26" height="9" rx="2"/>
+    <rect x="141" y="183" width="26" height="9" rx="2"/>
+    <rect x="187" y="183" width="26" height="9" rx="2"/>
+  </g>
+  <g fill="#8b5cf6">
+    <rect x="51" y="185" width="22" height="5" rx="2" opacity="0.9"/>
+    <rect x="143" y="185" width="22" height="5" rx="2" opacity="0.9"/>
+  </g>
+  <g fill="#06b6d4" opacity="0.25">
+    <rect x="97" y="185" width="22" height="5" rx="2"/>
+    <rect x="189" y="185" width="22" height="5" rx="2"/>
+  </g>
+
+  <!-- Канальные фейдеры -->
+  <g fill="#09090f" stroke="#8b5cf6" stroke-width="0.9" stroke-opacity="0.45">
+    <rect x="59.5" y="197" width="5" height="50" rx="2.5"/>
+    <rect x="105.5" y="197" width="5" height="50" rx="2.5"/>
+    <rect x="151.5" y="197" width="5" height="50" rx="2.5"/>
+    <rect x="197.5" y="197" width="5" height="50" rx="2.5"/>
+  </g>
+  <g fill="url(#m1a)" stroke="#06b6d4" stroke-width="0.8">
+    <rect x="51" y="213" width="22" height="9" rx="3"/>
+    <rect x="97" y="203" width="22" height="9" rx="3"/>
+    <rect x="143" y="231" width="22" height="9" rx="3"/>
+    <rect x="189" y="208" width="22" height="9" rx="3"/>
+  </g>
+  <g stroke="#0a0a12" stroke-width="1" opacity="0.7">
+    <path d="M53 217.5h18M99 207.5h18M145 235.5h18M191 212.5h18"/>
+  </g>
+
+  <!-- Индикаторы уровня каналов -->
+  <g fill="#8b5cf6">
+    <rect x="77" y="197" width="4" height="3.5" rx="1" opacity="0.2"/>
+    <rect x="77" y="203" width="4" height="3.5" rx="1" opacity="0.3"/>
+    <rect x="77" y="209" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="123" y="197" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="123" y="203" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="123" y="209" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="169" y="197" width="4" height="3.5" rx="1" opacity="0.15"/>
+    <rect x="169" y="203" width="4" height="3.5" rx="1" opacity="0.15"/>
+    <rect x="169" y="209" width="4" height="3.5" rx="1" opacity="0.2"/>
+    <rect x="215" y="197" width="4" height="3.5" rx="1" opacity="0.2"/>
+    <rect x="215" y="203" width="4" height="3.5" rx="1" opacity="0.8"/>
+    <rect x="215" y="209" width="4" height="3.5" rx="1" opacity="0.9"/>
+  </g>
+  <g fill="#06b6d4">
+    <rect x="77" y="215" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="77" y="221" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="77" y="227" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="77" y="233" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="77" y="239" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="123" y="215" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="123" y="221" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="123" y="227" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="123" y="233" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="123" y="239" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="169" y="215" width="4" height="3.5" rx="1" opacity="0.25"/>
+    <rect x="169" y="221" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="169" y="227" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="169" y="233" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="169" y="239" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="215" y="215" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="215" y="221" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="215" y="227" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="215" y="233" width="4" height="3.5" rx="1" opacity="0.9"/>
+    <rect x="215" y="239" width="4" height="3.5" rx="1" opacity="0.9"/>
+  </g>
+
+  <!-- Назначение кроссфейдера -->
+  <g fill="#0d0d16" stroke="url(#m1a)" stroke-width="0.9">
+    <rect x="53" y="253" width="18" height="8" rx="4"/>
+    <rect x="99" y="253" width="18" height="8" rx="4"/>
+    <rect x="145" y="253" width="18" height="8" rx="4"/>
+    <rect x="191" y="253" width="18" height="8" rx="4"/>
+  </g>
+  <g fill="#06b6d4" opacity="0.9">
+    <circle cx="57" cy="257" r="2"/><circle cx="108" cy="257" r="2"/><circle cx="149" cy="257" r="2"/><circle cx="205" cy="257" r="2"/>
+  </g>
+
+  <!-- Кроссфейдер -->
+  <rect x="50" y="267" width="152" height="7" rx="3.5" fill="#09090f" stroke="#06b6d4" stroke-width="0.9" stroke-opacity="0.5"/>
+  <rect x="112" y="261" width="12" height="19" rx="3" fill="url(#m1b)" stroke="#8b5cf6" stroke-width="0.8"/>
+  <path d="M118 265v11" stroke="#0a0a12" stroke-width="1" opacity="0.7"/>
+  <g font-family="monospace" font-size="5" fill="#8b5cf6" opacity="0.85">
+    <text x="44" y="273">A</text>
+    <text x="206" y="273">B</text>
+  </g>
+  <text x="48" y="284" fill="#06b6d4" font-family="monospace" font-size="5.5" opacity="0.9">PIONEER DJ · DJM-900NXS2 · 4 CH · 96 kHz / 24 bit</text>
+
+  <!-- Разделитель секции эффектов -->
+  <path d="M228 62v214" stroke="#8b5cf6" stroke-width="0.8" stroke-opacity="0.25"/>
+
+  <!-- Дисплей Beat FX -->
+  <rect x="238" y="64" width="144" height="42" rx="4" fill="url(#m1scr)" stroke="url(#m1b)" stroke-width="1.2"/>
+  <text x="244" y="75" fill="#8b5cf6" font-family="monospace" font-size="6" opacity="0.9">BEAT FX</text>
+  <text x="244" y="90" fill="#06b6d4" font-family="monospace" font-size="10">ECHO</text>
+  <text x="244" y="101" fill="#06b6d4" font-family="monospace" font-size="5" opacity="0.8">128.0 BPM</text>
+  <text x="296" y="90" fill="#8b5cf6" font-family="monospace" font-size="8">1/2</text>
+  <g fill="#06b6d4" opacity="0.75">
+    <rect x="318" y="92" width="4" height="8" rx="1"/>
+    <rect x="326" y="84" width="4" height="16" rx="1"/>
+    <rect x="334" y="78" width="4" height="22" rx="1"/>
+    <rect x="342" y="88" width="4" height="12" rx="1"/>
+    <rect x="350" y="80" width="4" height="20" rx="1"/>
+    <rect x="358" y="90" width="4" height="10" rx="1"/>
+    <rect x="366" y="83" width="4" height="17" rx="1"/>
+    <rect x="374" y="94" width="4" height="6" rx="1"/>
+  </g>
+
+  <!-- Селектор эффекта -->
+  <circle cx="262" cy="133" r="16" fill="url(#m1knob)" stroke="url(#m1a)" stroke-width="1.8"/>
+  <circle cx="262" cy="133" r="7" stroke="#06b6d4" stroke-width="0.8" stroke-opacity="0.45"/>
+  <g stroke="#8b5cf6" stroke-width="0.8" opacity="0.5">
+    <path transform="rotate(-120 262 133)" d="M262 115v-3"/>
+    <path transform="rotate(-80 262 133)" d="M262 115v-3"/>
+    <path transform="rotate(-40 262 133)" d="M262 115v-3"/>
+    <path d="M262 115v-3"/>
+    <path transform="rotate(40 262 133)" d="M262 115v-3"/>
+    <path transform="rotate(80 262 133)" d="M262 115v-3"/>
+    <path transform="rotate(120 262 133)" d="M262 115v-3"/>
+  </g>
+  <path transform="rotate(-40 262 133)" d="M262 128v-9" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Level / Depth -->
+  <circle cx="310" cy="133" r="13" fill="url(#m1knob)" stroke="url(#m1b)" stroke-width="1.6"/>
+  <circle cx="310" cy="133" r="5.5" stroke="#8b5cf6" stroke-width="0.8" stroke-opacity="0.45"/>
+  <path transform="rotate(55 310 133)" d="M310 129v-7.5" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Beat ◄ ► -->
+  <g fill="#0d0d16" stroke="url(#m1a)" stroke-width="1">
+    <rect x="336" y="124" width="20" height="11" rx="2"/>
+    <rect x="360" y="124" width="20" height="11" rx="2"/>
+  </g>
+  <g stroke="#06b6d4" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <path d="M348 126l-4 3.5 4 3.5"/>
+    <path d="M368 126l4 3.5-4 3.5"/>
+  </g>
+  <g font-family="monospace" font-size="4.5" fill="#8b5cf6" opacity="0.85">
+    <text x="248" y="156">SELECT</text>
+    <text x="294" y="156">LEVEL/DEPTH</text>
+    <text x="348" y="145">BEAT</text>
+  </g>
+
+  <!-- X-PAD -->
+  <rect x="238" y="162" width="144" height="15" rx="7.5" fill="url(#m1scr)" stroke="url(#m1a)" stroke-width="1.2"/>
+  <g stroke="#06b6d4" stroke-width="0.7" opacity="0.4">
+    <path d="M262 164v11M286 164v11M310 164v11M334 164v11M358 164v11"/>
+  </g>
+  <circle cx="300" cy="169.5" r="4.5" fill="#06b6d4" opacity="0.5"/>
+  <text x="238" y="187" fill="#06b6d4" font-family="monospace" font-size="4.5" opacity="0.85">X-PAD TOUCH STRIP</text>
+
+  <!-- Рычаг FX ON -->
+  <rect x="238" y="192" width="20" height="38" rx="4" fill="#0d0d16" stroke="url(#m1b)" stroke-width="1.2"/>
+  <rect x="241" y="213" width="14" height="14" rx="3" fill="url(#m1a)"/>
+  <g font-family="monospace" font-size="4.5" fill="#8b5cf6" opacity="0.85">
+    <text x="240" y="240">FX ON</text>
+  </g>
+
+  <!-- Мастер и бут -->
+  <circle cx="300" cy="202" r="13" fill="url(#m1knob)" stroke="url(#m1a)" stroke-width="1.6"/>
+  <path transform="rotate(35 300 202)" d="M300 198v-7.5" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="348" cy="202" r="11" fill="url(#m1knob)" stroke="url(#m1b)" stroke-width="1.4"/>
+  <path transform="rotate(-25 348 202)" d="M348 198v-6" stroke="#8b5cf6" stroke-width="1.8" stroke-linecap="round"/>
+  <g font-family="monospace" font-size="4.5" fill="#06b6d4" opacity="0.85">
+    <text x="286" y="221">MASTER</text>
+    <text x="338" y="221">BOOTH</text>
+  </g>
+
+  <!-- Мастер-индикатор -->
+  <g font-family="monospace" font-size="4" fill="#8b5cf6" opacity="0.8">
+    <text x="266" y="232">L</text>
+    <text x="266" y="241">R</text>
+  </g>
+  <g fill="#06b6d4">
+    <rect x="272" y="228" width="7" height="4" rx="1" opacity="0.9"/>
+    <rect x="281" y="228" width="7" height="4" rx="1" opacity="0.9"/>
+    <rect x="290" y="228" width="7" height="4" rx="1" opacity="0.9"/>
+    <rect x="299" y="228" width="7" height="4" rx="1" opacity="0.9"/>
+    <rect x="308" y="228" width="7" height="4" rx="1" opacity="0.9"/>
+    <rect x="317" y="228" width="7" height="4" rx="1" opacity="0.9"/>
+    <rect x="326" y="228" width="7" height="4" rx="1" opacity="0.9"/>
+    <rect x="335" y="228" width="7" height="4" rx="1" opacity="0.3"/>
+    <rect x="272" y="237" width="7" height="4" rx="1" opacity="0.9"/>
+    <rect x="281" y="237" width="7" height="4" rx="1" opacity="0.9"/>
+    <rect x="290" y="237" width="7" height="4" rx="1" opacity="0.9"/>
+    <rect x="299" y="237" width="7" height="4" rx="1" opacity="0.9"/>
+    <rect x="308" y="237" width="7" height="4" rx="1" opacity="0.9"/>
+    <rect x="317" y="237" width="7" height="4" rx="1" opacity="0.3"/>
+    <rect x="326" y="237" width="7" height="4" rx="1" opacity="0.3"/>
+    <rect x="335" y="237" width="7" height="4" rx="1" opacity="0.3"/>
+  </g>
+  <g fill="#8b5cf6">
+    <rect x="344" y="228" width="7" height="4" rx="1" opacity="0.25"/>
+    <rect x="353" y="228" width="7" height="4" rx="1" opacity="0.2"/>
+    <rect x="344" y="237" width="7" height="4" rx="1" opacity="0.2"/>
+    <rect x="353" y="237" width="7" height="4" rx="1" opacity="0.2"/>
+  </g>
+
+  <!-- Секция наушников -->
+  <circle cx="262" cy="258" r="12" fill="url(#m1knob)" stroke="url(#m1b)" stroke-width="1.5"/>
+  <path transform="rotate(-45 262 258)" d="M262 254v-7" stroke="#8b5cf6" stroke-width="1.9" stroke-linecap="round"/>
+  <circle cx="306" cy="258" r="12" fill="url(#m1knob)" stroke="url(#m1a)" stroke-width="1.5"/>
+  <path transform="rotate(30 306 258)" d="M306 254v-7" stroke="#06b6d4" stroke-width="1.9" stroke-linecap="round"/>
+  <circle cx="352" cy="258" r="11" fill="#0d0d16" stroke="url(#m1a)" stroke-width="1.5"/>
+  <circle cx="352" cy="258" r="5" fill="#09090f" stroke="#06b6d4" stroke-width="1" stroke-opacity="0.7"/>
+  <g font-family="monospace" font-size="4.5" fill="#8b5cf6" opacity="0.85">
+    <text x="248" y="277">MIXING</text>
+    <text x="294" y="277">LEVEL</text>
+    <text x="338" y="277">PHONES</text>
+  </g>
+</svg>

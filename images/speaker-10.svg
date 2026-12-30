@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Mackie CR8-XBT">
+  <defs>
+    <linearGradient id="s10a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="s10b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="s10body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="s10knob" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2a"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="s10scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="s10cone" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.05"/>
+    </radialGradient>
+    <radialGradient id="s10bt" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="s10trim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <text x="200" y="12" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.6" text-anchor="middle">CR8-XBT / MATCHED PAIR</text>
+
+  <!-- LEFT CABINET: powered / active -->
+  <rect x="18" y="20" width="108" height="196" rx="6" fill="url(#s10body)" stroke="url(#s10a)" stroke-width="2"/>
+  <rect x="23" y="25" width="98" height="186" rx="4" stroke="url(#s10b)" stroke-width="0.8" stroke-opacity="0.5"/>
+  <!-- green trim ring accent -->
+  <rect x="18" y="20" width="108" height="5" rx="2.5" fill="url(#s10trim)"/>
+  <text x="72" y="214" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6" text-anchor="middle">LEFT / POWERED</text>
+  <!-- 0.75" silk dome tweeter -->
+  <circle cx="72" cy="54" r="17" fill="#0d0d16" stroke="url(#s10a)" stroke-width="1.3"/>
+  <circle cx="72" cy="54" r="11" fill="#0a0a12" stroke="url(#s10b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <circle cx="72" cy="54" r="7" fill="url(#s10a)" opacity="0.5"/>
+  <circle cx="72" cy="54" r="1.8" fill="url(#s10b)"/>
+  <text x="72" y="80" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">0.75" SILK DOME</text>
+  <!-- 8" woofer -->
+  <circle cx="72" cy="140" r="44" fill="#09090f" stroke="url(#s10a)" stroke-width="1.5"/>
+  <circle cx="72" cy="140" r="40" stroke="url(#s10b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <g fill="#1b1b2a" stroke="url(#s10b)" stroke-width="0.6">
+    <circle cx="72" cy="101" r="2"/><circle cx="100" cy="112" r="2"/>
+    <circle cx="111" cy="140" r="2"/><circle cx="100" cy="168" r="2"/>
+    <circle cx="72" cy="179" r="2"/><circle cx="44" cy="168" r="2"/>
+    <circle cx="33" cy="140" r="2"/><circle cx="44" cy="112" r="2"/>
+  </g>
+  <circle cx="72" cy="140" r="36" fill="none" stroke="url(#s10a)" stroke-width="5.5" stroke-opacity="0.35"/>
+  <circle cx="72" cy="140" r="36" fill="none" stroke="url(#s10b)" stroke-width="1" stroke-opacity="0.7"/>
+  <circle cx="72" cy="140" r="32.5" fill="url(#s10cone)" stroke="url(#s10b)" stroke-width="0.8"/>
+  <g stroke="#06b6d4" stroke-width="0.5" stroke-opacity="0.26">
+    <path d="M72 108v64"/><path d="M40 140h64"/>
+    <path d="M49 117l46 46"/><path d="M95 117l-46 46"/>
+  </g>
+  <circle cx="72" cy="140" r="24" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <circle cx="72" cy="140" r="17" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <circle cx="72" cy="140" r="11" fill="#0d0d16" stroke="url(#s10a)" stroke-width="1.2"/>
+  <circle cx="72" cy="140" r="6.6" fill="url(#s10scr)" stroke="url(#s10b)" stroke-width="0.8"/>
+  <circle cx="72" cy="140" r="2.4" fill="url(#s10a)"/>
+  <text x="72" y="196" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">8" LF WOOFER</text>
+
+  <!-- FRONT CONTROLS on left cabinet -->
+  <rect x="26" y="222" width="92" height="40" rx="4" fill="#0a0a12" stroke="url(#s10a)" stroke-width="1.2"/>
+  <!-- volume knob with power LED ring -->
+  <circle cx="46" cy="242" r="13" fill="url(#s10knob)" stroke="url(#s10a)" stroke-width="1.4"/>
+  <circle cx="46" cy="242" r="8" fill="url(#s10scr)" stroke="url(#s10b)" stroke-width="0.9"/>
+  <path d="M46 232v-4" stroke="url(#s10b)" stroke-width="1.4" stroke-linecap="round" transform="rotate(-35 46 242)"/>
+  <circle cx="46" cy="242" r="2.4" fill="url(#s10a)"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.5">
+    <path d="M46 227v-2.5" transform="rotate(-55 46 242)"/>
+    <path d="M46 227v-2.5"/>
+    <path d="M46 227v-2.5" transform="rotate(55 46 242)"/>
+  </g>
+  <text x="46" y="270" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">VOLUME</text>
+  <!-- headphone jack -->
+  <circle cx="78" cy="236" r="7" fill="#0a0a12" stroke="url(#s10a)" stroke-width="1.1"/>
+  <circle cx="78" cy="236" r="3.4" fill="none" stroke="url(#s10b)" stroke-width="0.8"/>
+  <circle cx="78" cy="236" r="1.2" fill="url(#s10a)"/>
+  <path d="M88 232a6 6 0 0112 0v6" stroke="url(#s10b)" stroke-width="0.9" stroke-opacity="0.75"/>
+  <rect x="86" y="236" width="4" height="7" rx="2" fill="url(#s10a)" opacity="0.6"/>
+  <rect x="98" y="236" width="4" height="7" rx="2" fill="url(#s10a)" opacity="0.6"/>
+  <text x="90" y="256" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle">PHONES</text>
+  <text x="90" y="264" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">AUTO MUTE</text>
+  <text x="90" y="272" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">CUTS SPEAKERS</text>
+  <!-- Bluetooth button with glow -->
+  <circle cx="72" cy="286" r="18" fill="url(#s10bt)"/>
+  <rect x="60" y="276" width="24" height="20" rx="5" fill="#0d0d16" stroke="url(#s10a)" stroke-width="1.3"/>
+  <path d="M68 282l8 5-8 5v-14l8 5-8 5" stroke="url(#s10b)" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <g stroke="#06b6d4" stroke-width="0.7" stroke-opacity="0.45">
+    <path d="M90 280a10 10 0 010 13"/>
+    <path d="M96 276a17 17 0 010 21"/>
+  </g>
+  <text x="30" y="286" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">BT 5.0</text>
+  <text x="30" y="294" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">PAIR</text>
+
+  <!-- RIGHT CABINET: passive -->
+  <rect x="140" y="38" width="94" height="170" rx="6" fill="url(#s10body)" stroke="url(#s10b)" stroke-width="1.6"/>
+  <rect x="145" y="43" width="84" height="160" rx="4" stroke="url(#s10b)" stroke-width="0.7" stroke-opacity="0.4"/>
+  <rect x="140" y="38" width="94" height="4" rx="2" fill="url(#s10trim)" opacity="0.7"/>
+  <text x="187" y="206" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6" text-anchor="middle" opacity="0.85">RIGHT / PASSIVE</text>
+  <circle cx="187" cy="68" r="15" fill="#0d0d16" stroke="url(#s10b)" stroke-width="1.2"/>
+  <circle cx="187" cy="68" r="9.6" fill="#0a0a12" stroke="url(#s10b)" stroke-width="0.7" stroke-opacity="0.55"/>
+  <circle cx="187" cy="68" r="6" fill="url(#s10a)" opacity="0.4"/>
+  <circle cx="187" cy="68" r="1.6" fill="url(#s10b)"/>
+  <circle cx="187" cy="142" r="40" fill="#09090f" stroke="url(#s10b)" stroke-width="1.4"/>
+  <circle cx="187" cy="142" r="36" stroke="url(#s10b)" stroke-width="0.7" stroke-opacity="0.5"/>
+  <circle cx="187" cy="142" r="32" fill="none" stroke="url(#s10a)" stroke-width="5" stroke-opacity="0.28"/>
+  <circle cx="187" cy="142" r="29" fill="url(#s10cone)" stroke="url(#s10b)" stroke-width="0.7" stroke-opacity="0.7"/>
+  <g stroke="#06b6d4" stroke-width="0.45" stroke-opacity="0.22">
+    <path d="M187 113v58"/><path d="M158 142h58"/>
+    <path d="M166 121l42 42"/><path d="M208 121l-42 42"/>
+  </g>
+  <circle cx="187" cy="142" r="20" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.26"/>
+  <circle cx="187" cy="142" r="10" fill="#0d0d16" stroke="url(#s10b)" stroke-width="1.1"/>
+  <circle cx="187" cy="142" r="5.8" fill="url(#s10scr)" stroke="url(#s10b)" stroke-width="0.7"/>
+  <circle cx="187" cy="142" r="2.2" fill="url(#s10b)"/>
+  <g fill="#1b1b2a" stroke="url(#s10b)" stroke-width="0.5">
+    <circle cx="187" cy="107" r="1.8"/><circle cx="212" cy="142" r="1.8"/>
+    <circle cx="187" cy="177" r="1.8"/><circle cx="162" cy="142" r="1.8"/>
+  </g>
+
+  <!-- speaker cable linking the two cabinets -->
+  <path d="M118 180c14 10 20 2 30 0" stroke="url(#s10a)" stroke-width="1.6" stroke-linecap="round"/>
+  <g fill="#0a0a12" stroke="url(#s10b)" stroke-width="0.8">
+    <rect x="112" y="176" width="8" height="8" rx="2"/>
+    <rect x="146" y="176" width="8" height="8" rx="2"/>
+  </g>
+  <text x="134" y="196" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle">SPEAKER CABLE</text>
+  <text x="134" y="224" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">AMP IN LEFT BOX</text>
+  <text x="134" y="232" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">160 W TOTAL</text>
+  <text x="134" y="240" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">PAIR INCLUDED</text>
+
+  <!-- REAR PORT behind right cabinet -->
+  <ellipse cx="246" cy="130" rx="9" ry="15" fill="url(#s10scr)" stroke="url(#s10a)" stroke-width="1.2"/>
+  <ellipse cx="246" cy="130" rx="5" ry="10" stroke="url(#s10b)" stroke-width="0.6" stroke-opacity="0.5"/>
+  <g stroke="#8b5cf6" stroke-width="0.7" stroke-opacity="0.5" stroke-linecap="round">
+    <path d="M257 124c3 0 3 3 6 3"/><path d="M257 132c3 0 3 3 6 3"/>
+  </g>
+  <text x="246" y="154" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle">REAR PORT</text>
+
+  <!-- REAR PANEL of left cabinet -->
+  <rect x="266" y="20" width="116" height="178" rx="6" fill="#09090f" stroke="url(#s10a)" stroke-width="1.4"/>
+  <text x="324" y="32" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6" text-anchor="middle">REAR PANEL</text>
+  <!-- TRS inputs -->
+  <circle cx="286" cy="52" r="9" fill="#0a0a12" stroke="url(#s10a)" stroke-width="1.2"/>
+  <circle cx="286" cy="52" r="5" fill="none" stroke="url(#s10b)" stroke-width="0.8"/>
+  <circle cx="286" cy="52" r="1.6" fill="url(#s10a)"/>
+  <circle cx="310" cy="52" r="9" fill="#0a0a12" stroke="url(#s10a)" stroke-width="1.2"/>
+  <circle cx="310" cy="52" r="5" fill="none" stroke="url(#s10b)" stroke-width="0.8"/>
+  <circle cx="310" cy="52" r="1.6" fill="url(#s10b)"/>
+  <text x="298" y="70" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">TRS L / R</text>
+  <text x="298" y="78" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">INTERFACE</text>
+  <!-- RCA inputs -->
+  <circle cx="340" cy="52" r="7.6" fill="none" stroke="#8b5cf6" stroke-width="1.1"/>
+  <circle cx="340" cy="52" r="2.2" fill="#8b5cf6"/>
+  <circle cx="362" cy="52" r="7.6" fill="none" stroke="#06b6d4" stroke-width="1.1"/>
+  <circle cx="362" cy="52" r="2.2" fill="#06b6d4"/>
+  <text x="351" y="70" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">RCA L / R</text>
+  <text x="351" y="78" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">MIXER / PC</text>
+  <!-- speaker output terminals -->
+  <rect x="276" y="90" width="52" height="22" rx="3" fill="#0a0a12" stroke="url(#s10a)" stroke-width="1.1"/>
+  <circle cx="288" cy="101" r="4.4" fill="#09090f" stroke="#8b5cf6" stroke-width="1"/>
+  <circle cx="288" cy="101" r="1.4" fill="#8b5cf6"/>
+  <circle cx="310" cy="101" r="4.4" fill="#09090f" stroke="#06b6d4" stroke-width="1"/>
+  <circle cx="310" cy="101" r="1.4" fill="#06b6d4"/>
+  <text x="302" y="120" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">TO RIGHT BOX</text>
+  <text x="302" y="128" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">SPEAKER OUT</text>
+  <!-- L/R placement switch -->
+  <rect x="338" y="90" width="38" height="16" rx="8" fill="#09090f" stroke="url(#s10b)" stroke-width="0.9"/>
+  <rect x="340" y="92" width="16" height="12" rx="6" fill="url(#s10a)" opacity="0.6"/>
+  <circle cx="348" cy="98" r="3" fill="url(#s10b)"/>
+  <g font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3">
+    <text x="340" y="116" fill="#06b6d4">L</text>
+    <text x="374" y="116" fill="#8b5cf6" text-anchor="end" opacity="0.8">R</text>
+  </g>
+  <text x="357" y="128" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">SIDE SELECT</text>
+  <!-- IEC + power + LED -->
+  <rect x="276" y="140" width="24" height="16" rx="2" fill="#0a0a12" stroke="url(#s10a)" stroke-width="1.1"/>
+  <g stroke="url(#s10b)" stroke-width="1.1">
+    <path d="M282 144v8"/><path d="M288 144v8"/><path d="M294 144v8"/>
+  </g>
+  <text x="288" y="166" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="middle">IEC AC IN</text>
+  <rect x="310" y="140" width="22" height="16" rx="8" fill="#0a0a12" stroke="url(#s10a)" stroke-width="1.1"/>
+  <circle cx="325" cy="148" r="4.6" fill="url(#s10b)"/>
+  <text x="321" y="166" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">POWER</text>
+  <circle cx="348" cy="148" r="2.6" fill="url(#s10a)"/>
+  <text x="356" y="150" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3">ON</text>
+  <text x="274" y="182" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.75">MULTIMEDIA VOICING / NOT REFERENCE</text>
+  <text x="274" y="192" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">MACKIE / USA</text>
+
+  <!-- spec plate -->
+  <rect x="266" y="206" width="116" height="82" rx="5" fill="#0a0a12" stroke="url(#s10b)" stroke-width="1"/>
+  <text x="272" y="219" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.6" letter-spacing="0.9">160 W PAIR</text>
+  <text x="272" y="229" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" opacity="0.9">40 Hz - 20 kHz</text>
+  <text x="272" y="238" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">8" LF + 0.75" HF</text>
+  <path d="M272 243h104" stroke="url(#s10b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <text x="272" y="252" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">BLUETOOTH 5.0</text>
+  <text x="272" y="261" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">PHONES AUTO MUTE</text>
+  <text x="272" y="270" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">REAR PORT / PAIR</text>
+  <text x="272" y="279" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">STREAMING / LISTENING</text>
+  <text x="376" y="219" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="0.8" text-anchor="end">MACKIE</text>
+  <text x="376" y="288" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.7">25 000 RUB</text>
+</svg>

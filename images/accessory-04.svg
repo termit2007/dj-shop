@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Gravity LTS 01 B">
+  <defs>
+    <linearGradient id="a4a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="a4b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="a4steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.3"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="a4tube" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.26"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="a4plate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.028"/>
+    </linearGradient>
+    <linearGradient id="a4rubber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="a4clamp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.22"/>
+    </linearGradient>
+    <radialGradient id="a4thread" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.1"/>
+    </radialGradient>
+  </defs>
+
+  <text x="200" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6.4" letter-spacing="1.8" text-anchor="middle">LTS 01 B / STEEL TRIPOD / 92 - 157 cm</text>
+
+  <!-- ANTI-SLIP RUBBER PAD ON THE TOP PLATE -->
+  <rect x="72" y="38" width="68" height="6" rx="2" fill="url(#a4rubber)" stroke="url(#a4b)" stroke-width="0.8" stroke-opacity="0.7"/>
+  <g stroke="#06b6d4" stroke-width="0.5" stroke-opacity="0.45">
+    <path d="M80 40v3"/><path d="M90 40v3"/><path d="M100 40v3"/><path d="M110 40v3"/>
+    <path d="M120 40v3"/><path d="M130 40v3"/>
+  </g>
+  <!-- 25 x 25 cm TOP PLATE -->
+  <rect x="68" y="44" width="76" height="9" rx="2" fill="url(#a4plate)" stroke="url(#a4a)" stroke-width="1.6"/>
+  <g fill="#1b1b2a" stroke="url(#a4b)" stroke-width="0.5">
+    <circle cx="76" cy="48.5" r="1.4"/><circle cx="136" cy="48.5" r="1.4"/>
+  </g>
+  <text x="106" y="33" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">25 x 25 cm PLATE</text>
+  <text x="152" y="42" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.85">RUBBER PAD</text>
+
+  <!-- TELESCOPIC INNER TUBE -->
+  <rect x="99" y="53" width="14" height="66" fill="url(#a4tube)" stroke="url(#a4a)" stroke-width="1.3"/>
+  <g stroke="url(#a4b)" stroke-width="0.5" stroke-opacity="0.4">
+    <path d="M103 56v60"/><path d="M109 56v60"/>
+  </g>
+  <text x="120" y="70" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">INNER TUBE</text>
+  <text x="120" y="78" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">SLIDES FREE</text>
+
+  <!-- ECCENTRIC CAM CLAMP -->
+  <rect x="92" y="116" width="28" height="15" rx="4" fill="url(#a4clamp)" stroke="url(#a4a)" stroke-width="1.4"/>
+  <circle cx="106" cy="123.5" r="4.2" fill="#0a0a12" stroke="url(#a4b)" stroke-width="0.9"/>
+  <path d="M120 123.5h16l4 5" stroke="url(#a4a)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="140" cy="128.5" r="2.4" fill="url(#a4a)"/>
+  <text x="148" y="126" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">CAM LEVER</text>
+  <text x="148" y="134" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">NO TOOLS</text>
+
+  <!-- OUTER STEEL COLUMN -->
+  <rect x="94" y="131" width="24" height="76" fill="url(#a4steel)" stroke="url(#a4a)" stroke-width="1.6"/>
+  <g stroke="url(#a4b)" stroke-width="0.5" stroke-opacity="0.35">
+    <path d="M100 134v70"/><path d="M112 134v70"/>
+  </g>
+  <text x="106" y="200" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">STEEL</text>
+
+  <!-- HEIGHT SCALE -->
+  <path d="M44 53v154" stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.5"/>
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.45">
+    <path d="M44 53h8"/><path d="M44 91h5"/><path d="M44 130h8"/><path d="M44 168h5"/><path d="M44 207h8"/>
+  </g>
+  <g font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" fill="#8b5cf6" text-anchor="end" opacity="0.85">
+    <text x="40" y="55">157 cm</text>
+    <text x="40" y="132">124 cm</text>
+    <text x="40" y="209">92 cm</text>
+  </g>
+  <text x="40" y="93" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end">HEIGHT</text>
+  <text x="40" y="170" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end">SCALE</text>
+  <g fill="url(#a4a)" opacity="0.8">
+    <path d="M44 53l3 5h-6z"/>
+    <path d="M44 207l3-5h-6z"/>
+  </g>
+
+  <!-- LEG YOKE -->
+  <rect x="86" y="203" width="40" height="13" rx="4" fill="#0a0a12" stroke="url(#a4a)" stroke-width="1.3"/>
+  <g fill="url(#a4b)">
+    <circle cx="94" cy="209.5" r="1.6"/><circle cx="106" cy="209.5" r="1.6"/><circle cx="118" cy="209.5" r="1.6"/>
+  </g>
+
+  <!-- FOLDING TRIPOD LEGS -->
+  <g stroke="url(#a4a)" stroke-width="4" stroke-linecap="round" stroke-opacity="0.75">
+    <path d="M96 214L50 266"/>
+    <path d="M116 214l46 52"/>
+    <path d="M106 216v46"/>
+  </g>
+  <g stroke="url(#a4b)" stroke-width="1.1" stroke-linecap="round">
+    <path d="M96 214L50 266"/>
+    <path d="M116 214l46 52"/>
+    <path d="M106 216v46"/>
+  </g>
+  <!-- bracing struts -->
+  <g stroke="url(#a4b)" stroke-width="1" stroke-opacity="0.6">
+    <path d="M106 236L72 243"/>
+    <path d="M106 236l34 7"/>
+  </g>
+  <!-- RUBBER FEET -->
+  <g fill="url(#a4rubber)" stroke="url(#a4a)" stroke-width="1.1">
+    <rect x="42" y="264" width="17" height="8" rx="3"/>
+    <rect x="153" y="264" width="17" height="8" rx="3"/>
+    <rect x="98" y="260" width="16" height="8" rx="3"/>
+  </g>
+  <text x="50" y="280" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">RUBBER FEET</text>
+  <!-- fold arrows -->
+  <path d="M68 254a34 34 0 0176 0" stroke="#8b5cf6" stroke-width="0.5" stroke-dasharray="3 2" stroke-opacity="0.4"/>
+  <text x="106" y="289" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">LEGS FOLD FLAT</text>
+  <!-- footprint dimension -->
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.45">
+    <path d="M46 276h118"/><path d="M46 273v6"/><path d="M164 273v6"/>
+  </g>
+  <text x="140" y="280" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">WIDE BASE</text>
+
+  <!-- PLATE OFF: M20 THREAD EXPOSED -->
+  <rect x="196" y="22" width="190" height="104" rx="5" fill="#0a0a12" stroke="url(#a4b)" stroke-width="1"/>
+  <text x="202" y="34" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.7">PLATE COMES OFF / M20 UNDER IT</text>
+  <!-- plate lifted away -->
+  <rect x="214" y="44" width="62" height="8" rx="2" fill="url(#a4plate)" stroke="url(#a4a)" stroke-width="1.3"/>
+  <rect x="217" y="39" width="56" height="5" rx="2" fill="url(#a4rubber)" stroke="url(#a4b)" stroke-width="0.6" stroke-opacity="0.7"/>
+  <!-- mounting screw -->
+  <path d="M245 52v10" stroke="url(#a4b)" stroke-width="1.6" stroke-linecap="round"/>
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.6">
+    <path d="M242 56h6"/><path d="M242 59h6"/>
+  </g>
+  <path d="M245 66v8" stroke="#8b5cf6" stroke-width="0.6" stroke-dasharray="3 2" stroke-opacity="0.5"/>
+  <path d="M242 72l3 5 3-5z" fill="url(#a4a)" opacity="0.8"/>
+  <text x="284" y="48" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">SCREW MOUNT</text>
+  <text x="284" y="57" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">REMOVABLE</text>
+  <!-- bare column top with M20 thread -->
+  <rect x="232" y="78" width="26" height="32" rx="2" fill="url(#a4steel)" stroke="url(#a4a)" stroke-width="1.4"/>
+  <circle cx="245" cy="86" r="8" fill="url(#a4thread)" stroke="url(#a4a)" stroke-width="1.2"/>
+  <g stroke="url(#a4b)" stroke-width="0.6" stroke-opacity="0.7">
+    <path d="M238 83h14"/><path d="M238 86h14"/><path d="M238 89h14"/>
+  </g>
+  <text x="268" y="84" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="0.9">M20 THREAD</text>
+  <text x="268" y="94" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">TAKES A SPEAKER</text>
+  <text x="268" y="103" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.7">WITH A POLE SOCKET</text>
+  <!-- speaker on pole hint -->
+  <rect x="202" y="86" width="22" height="18" rx="2" fill="none" stroke="url(#a4b)" stroke-width="0.9" stroke-opacity="0.7"/>
+  <circle cx="213" cy="95" r="5.5" fill="url(#a4thread)" stroke="url(#a4b)" stroke-width="0.6"/>
+  <path d="M224 95h6" stroke="url(#a4b)" stroke-width="0.6" stroke-dasharray="2 2" stroke-opacity="0.6"/>
+  <text x="213" y="114" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.75">OR A MONITOR</text>
+  <text x="202" y="120" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">BLACK POWDER COATED STEEL</text>
+
+  <!-- LOAD RATING -->
+  <rect x="196" y="134" width="92" height="76" rx="5" fill="#0a0a12" stroke="url(#a4b)" stroke-width="1"/>
+  <text x="242" y="146" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6" text-anchor="middle">MAX LOAD</text>
+  <text x="242" y="164" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="12" letter-spacing="1.4" text-anchor="middle">35 kg</text>
+  <!-- load arrows pressing down on a plate -->
+  <g stroke="url(#a4a)" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.8">
+    <path d="M222 172v10"/><path d="M242 172v10"/><path d="M262 172v10"/>
+  </g>
+  <g fill="url(#a4a)" opacity="0.85">
+    <path d="M219 180l3 5 3-5z"/><path d="M239 180l3 5 3-5z"/><path d="M259 180l3 5 3-5z"/>
+  </g>
+  <rect x="212" y="186" width="60" height="6" rx="2" fill="url(#a4plate)" stroke="url(#a4a)" stroke-width="1.1"/>
+  <path d="M242 192v10" stroke="url(#a4steel)" stroke-width="5"/>
+  <path d="M242 192v10" stroke="url(#a4b)" stroke-width="1"/>
+  <text x="242" y="206" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">HOLDS A MONITOR</text>
+
+  <!-- MATERIAL AND WEIGHT -->
+  <rect x="296" y="134" width="90" height="76" rx="5" fill="#0a0a12" stroke="url(#a4b)" stroke-width="1"/>
+  <text x="302" y="146" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">BUILD</text>
+  <rect x="302" y="152" width="78" height="7" rx="2" fill="url(#a4steel)" stroke="url(#a4a)" stroke-width="0.9"/>
+  <text x="302" y="167" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.9">STEEL COLUMN</text>
+  <rect x="302" y="172" width="78" height="5" rx="2" fill="url(#a4rubber)" stroke="url(#a4b)" stroke-width="0.7"/>
+  <text x="302" y="185" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">RUBBER PAD AND FEET</text>
+  <path d="M302 190h78" stroke="url(#a4b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <text x="302" y="200" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="0.8">4.1 kg STAND</text>
+  <text x="302" y="207" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">ONE HAND CARRY</text>
+
+  <!-- SPEC PLATE -->
+  <rect x="196" y="218" width="190" height="74" rx="5" fill="#0a0a12" stroke="url(#a4b)" stroke-width="1"/>
+  <text x="202" y="231" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.1">92 - 157 cm</text>
+  <text x="202" y="241" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" opacity="0.9">MAX LOAD 35 kg</text>
+  <text x="202" y="250" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">25 x 25 cm PLATE / M20 UNDER</text>
+  <text x="202" y="259" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">4.1 kg / FOLDING TRIPOD</text>
+  <path d="M202 264h178" stroke="url(#a4b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <text x="202" y="273" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">CAM CLAMP / NO TOOLS NEEDED</text>
+  <text x="202" y="282" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">STEEL / BLACK POWDER COAT</text>
+  <text x="380" y="231" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.1" text-anchor="end">GRAVITY</text>
+  <text x="380" y="243" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.8">LTS 01 B / DE</text>
+  <text x="380" y="282" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.7">4 000 RUB</text>
+</svg>

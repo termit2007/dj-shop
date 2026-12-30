@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Technics SL-1500C">
+  <defs>
+    <linearGradient id="t10a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="t10b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="t10body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="t10knob" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2a"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="t10scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="t10plat" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.05"/>
+    </radialGradient>
+    <linearGradient id="t10lift" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <!-- chassis: aluminium + resin hi-fi plinth -->
+  <rect x="8" y="14" width="384" height="274" rx="12" fill="url(#t10body)" stroke="url(#t10a)" stroke-width="2"/>
+  <rect x="13" y="19" width="374" height="264" rx="9" stroke="url(#t10b)" stroke-width="0.8" stroke-opacity="0.5"/>
+  <rect x="18" y="24" width="364" height="254" rx="7" stroke="url(#t10b)" stroke-width="0.6" stroke-opacity="0.3"/>
+  <g fill="#1b1b2a" stroke="url(#t10b)" stroke-width="0.7">
+    <circle cx="20" cy="26" r="2.4"/><circle cx="380" cy="26" r="2.4"/>
+    <circle cx="20" cy="276" r="2.4"/><circle cx="380" cy="276" r="2.4"/>
+  </g>
+  <text x="200" y="12" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.8" text-anchor="middle">SL-1500C / AT-VM95C</text>
+
+  <!-- rear connector panel -->
+  <rect x="24" y="30" width="352" height="26" rx="4" fill="#09090f" stroke="url(#t10a)" stroke-width="1.1"/>
+  <g>
+    <circle cx="40" cy="43" r="3.1" fill="none" stroke="#8b5cf6" stroke-width="1"/>
+    <circle cx="40" cy="43" r="0.9" fill="#8b5cf6"/>
+    <circle cx="54" cy="43" r="3.1" fill="none" stroke="#06b6d4" stroke-width="1"/>
+    <circle cx="54" cy="43" r="0.9" fill="#06b6d4"/>
+  </g>
+  <text x="65" y="41" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6">RCA OUT L / R</text>
+  <text x="65" y="48" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">PHONO OR LINE</text>
+  <circle cx="126" cy="43" r="4" fill="#0a0a12" stroke="url(#t10b)" stroke-width="1"/>
+  <path d="M123 46l6-6" stroke="url(#t10a)" stroke-width="1"/>
+  <text x="134" y="45" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6">GND</text>
+  <!-- PHONO / LINE defeat switch -->
+  <rect x="164" y="34" width="60" height="18" rx="3" fill="#0a0a12" stroke="url(#t10a)" stroke-width="1"/>
+  <text x="170" y="41" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.4">PHONO EQ</text>
+  <rect x="170" y="43" width="22" height="7" rx="3.5" fill="#09090f" stroke="url(#t10b)" stroke-width="0.8"/>
+  <rect x="171" y="44" width="9" height="5" rx="2.5" fill="url(#t10a)"/>
+  <text x="196" y="49" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.4">ON / OFF</text>
+  <rect x="234" y="36" width="20" height="14" rx="2" fill="#0a0a12" stroke="url(#t10a)" stroke-width="1"/>
+  <g stroke="url(#t10b)" stroke-width="1.1">
+    <path d="M239 40v6"/><path d="M244 40v6"/><path d="M249 40v6"/>
+  </g>
+  <text x="258" y="45" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6">AC IN</text>
+  <rect x="290" y="36" width="22" height="14" rx="7" fill="#0a0a12" stroke="url(#t10a)" stroke-width="1"/>
+  <circle cx="305" cy="43" r="4.4" fill="url(#t10b)"/>
+  <text x="318" y="45" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">POWER</text>
+
+  <!-- PLATTER: die-cast aluminium + rubber mat -->
+  <circle cx="124" cy="172" r="84" fill="#09090f" stroke="url(#t10a)" stroke-width="1.6"/>
+  <circle cx="124" cy="172" r="80" fill="url(#t10plat)" stroke="url(#t10b)" stroke-width="1"/>
+  <g fill="#8b5cf6" opacity="0.6">
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(15 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(30 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(45 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(60 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(75 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(90 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(105 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(120 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(135 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(150 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(165 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(180 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(195 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(210 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(225 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(240 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(255 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(270 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(285 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(300 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(315 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(330 124 172)"/>
+    <rect x="122.5" y="92" width="3" height="6" rx="1.5" transform="rotate(345 124 172)"/>
+  </g>
+  <g stroke="#06b6d4" stroke-width="0.5" stroke-opacity="0.3">
+    <circle cx="124" cy="172" r="70"/><circle cx="124" cy="172" r="61"/>
+    <circle cx="124" cy="172" r="51"/><circle cx="124" cy="172" r="41"/>
+    <circle cx="124" cy="172" r="31"/>
+  </g>
+  <circle cx="124" cy="172" r="74" stroke="url(#t10a)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <circle cx="124" cy="172" r="22" fill="#0a0a12" stroke="url(#t10a)" stroke-width="1.3"/>
+  <text x="124" y="166" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.5" letter-spacing="0.9" text-anchor="middle">AT-VM95C</text>
+  <text x="124" y="175" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.8" text-anchor="middle">33 / 45 / 78</text>
+  <text x="124" y="183" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.5" letter-spacing="0.6" text-anchor="middle" opacity="0.8">INCLUDED</text>
+  <circle cx="124" cy="172" r="4" fill="#1b1b2a" stroke="url(#t10b)" stroke-width="1"/>
+  <circle cx="124" cy="172" r="1.4" fill="url(#t10a)"/>
+  <text x="124" y="266" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="middle" opacity="0.8">RUBBER MAT / DIE-CAST PLATTER</text>
+
+  <!-- coreless direct drive motor, no cogging -->
+  <rect x="24" y="64" width="86" height="40" rx="4" fill="#09090f" stroke="url(#t10a)" stroke-width="1.2"/>
+  <text x="67" y="73" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" text-anchor="middle">CORELESS MOTOR</text>
+  <circle cx="44" cy="87" r="10" fill="#0a0a12" stroke="url(#t10b)" stroke-width="0.9"/>
+  <circle cx="44" cy="87" r="5" fill="none" stroke="url(#t10a)" stroke-width="0.9"/>
+  <circle cx="44" cy="87" r="1.6" fill="url(#t10a)"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.5">
+    <path d="M44 77v-3"/><path d="M54 87h3"/><path d="M44 97v3"/><path d="M34 87h-3"/>
+  </g>
+  <path d="M60 92c6-10 12-10 18 0s12 10 18 0" stroke="url(#t10b)" stroke-width="1" stroke-opacity="0.7"/>
+  <text x="78" y="83" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.4" text-anchor="middle" opacity="0.85">NO COGGING</text>
+  <text x="78" y="101" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.4" text-anchor="middle" opacity="0.8">SMOOTH TORQUE</text>
+
+  <!-- speed buttons 33 / 45 / 78 -->
+  <g font-family="ui-monospace,monospace" font-size="5.5" letter-spacing="0.8">
+    <rect x="26" y="120" width="28" height="16" rx="4" fill="url(#t10scr)" stroke="url(#t10a)" stroke-width="1.1"/>
+    <text x="40" y="131.5" fill="#06b6d4" text-anchor="middle">33</text>
+    <rect x="26" y="140" width="28" height="16" rx="4" fill="#0a0a12" stroke="url(#t10b)" stroke-width="0.9"/>
+    <text x="40" y="151.5" fill="#8b5cf6" text-anchor="middle" opacity="0.75">45</text>
+    <rect x="26" y="160" width="28" height="16" rx="4" fill="#0a0a12" stroke="url(#t10b)" stroke-width="0.9"/>
+    <text x="40" y="171.5" fill="#8b5cf6" text-anchor="middle" opacity="0.75">78</text>
+  </g>
+  <text x="40" y="116" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="middle">RPM</text>
+
+  <!-- START / STOP -->
+  <circle cx="40" cy="206" r="14" fill="url(#t10knob)" stroke="url(#t10a)" stroke-width="1.6"/>
+  <circle cx="40" cy="206" r="8.4" fill="url(#t10scr)" stroke="url(#t10b)" stroke-width="1"/>
+  <circle cx="40" cy="206" r="3.4" fill="url(#t10a)"/>
+  <text x="40" y="227" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" text-anchor="middle">START</text>
+  <text x="40" y="234" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" text-anchor="middle" opacity="0.8">STOP</text>
+
+  <!-- NO PITCH CONTROL: crossed-out fader panel -->
+  <rect x="212" y="204" width="80" height="74" rx="5" fill="#09090f" stroke="url(#t10b)" stroke-width="1.1" stroke-dasharray="3 2.5" stroke-opacity="0.7"/>
+  <text x="252" y="214" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.7" text-anchor="middle" opacity="0.8">NO PITCH CONTROL</text>
+  <rect x="222" y="222" width="60" height="7" rx="3.5" fill="#0a0a12" stroke="url(#t10b)" stroke-width="0.7" stroke-opacity="0.45"/>
+  <rect x="246" y="219" width="12" height="13" rx="3" fill="#0a0a12" stroke="url(#t10b)" stroke-width="0.8" stroke-opacity="0.45"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.3">
+    <path d="M226 217v3"/><path d="M240 217v3"/><path d="M252 216v4"/><path d="M264 217v3"/><path d="M278 217v3"/>
+  </g>
+  <g stroke="url(#t10a)" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.85">
+    <path d="M226 214l52 24"/><path d="M278 214l-52 24"/>
+  </g>
+  <text x="252" y="246" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" text-anchor="middle">QUARTZ EXACT SPEED</text>
+  <text x="252" y="254" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="middle" opacity="0.85">FIXED 33 / 45 / 78</text>
+  <path d="M222 258h60" stroke="url(#t10b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <text x="252" y="267" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="middle" opacity="0.7">NO STROBE LAMP</text>
+  <text x="252" y="275" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="middle" opacity="0.7">NOT FOR BEATMATCH</text>
+
+  <!-- TONEARM: counterweight, tracking force, gimbal -->
+  <rect x="332" y="100" width="34" height="16" rx="7" fill="url(#t10knob)" stroke="url(#t10a)" stroke-width="1.2"/>
+  <g stroke="#8b5cf6" stroke-width="0.7" stroke-opacity="0.5">
+    <path d="M340 100v16"/><path d="M348 100v16"/><path d="M356 100v16"/>
+  </g>
+  <text x="349" y="96" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">COUNTERWEIGHT</text>
+  <text x="349" y="124" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">TRACKING FORCE</text>
+  <path d="M332 108h-9" stroke="url(#t10a)" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- cardan gimbal -->
+  <circle cx="310" cy="108" r="13" fill="#0d0d16" stroke="url(#t10a)" stroke-width="1.4"/>
+  <circle cx="310" cy="108" r="8" fill="#1b1b2a" stroke="url(#t10b)" stroke-width="1"/>
+  <circle cx="310" cy="108" r="2.4" fill="url(#t10a)"/>
+  <g stroke="#8b5cf6" stroke-width="0.8" stroke-opacity="0.55">
+    <path d="M310 95v-3"/><path d="M323 108h3"/><path d="M310 121v3"/><path d="M297 108h-3"/>
+  </g>
+  <ellipse cx="310" cy="108" rx="17" ry="6.8" stroke="url(#t10b)" stroke-width="0.8" stroke-dasharray="2 2.5" stroke-opacity="0.5"/>
+  <ellipse cx="310" cy="108" rx="6.8" ry="17" stroke="url(#t10b)" stroke-width="0.8" stroke-dasharray="2 2.5" stroke-opacity="0.5"/>
+  <text x="310" y="84" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">GIMBAL PIVOT</text>
+  <text x="310" y="132" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">LOW FRICTION</text>
+  <!-- S-shaped arm tube -->
+  <path d="M299 106c-20-2-40 6-56 18s-24 26-38 34" stroke="url(#t10a)" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M299 106c-20-2-40 6-56 18s-24 26-38 34" stroke="url(#t10b)" stroke-width="1" stroke-opacity="0.6"/>
+  <text x="262" y="148" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" text-anchor="middle">S-SHAPED ARM</text>
+  <!-- headshell with AT-VM95C installed -->
+  <g transform="rotate(26 198 162)">
+    <rect x="182" y="154" width="30" height="15" rx="3" fill="url(#t10knob)" stroke="url(#t10a)" stroke-width="1.2"/>
+    <rect x="185" y="157" width="13" height="9" rx="2" fill="url(#t10a)" opacity="0.5"/>
+    <rect x="185" y="157" width="13" height="9" rx="2" fill="none" stroke="url(#t10b)" stroke-width="0.8"/>
+    <path d="M184 169v5" stroke="url(#t10b)" stroke-width="1.8" stroke-linecap="round"/>
+    <g stroke="#8b5cf6" stroke-width="0.7" stroke-opacity="0.6">
+      <path d="M203 154v15"/><path d="M208 154v15"/>
+    </g>
+  </g>
+  <text x="196" y="194" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">AT-VM95C MM</text>
+  <text x="196" y="201" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">PRE-MOUNTED</text>
+  <!-- anti-skate -->
+  <circle cx="280" cy="92" r="8" fill="url(#t10knob)" stroke="url(#t10a)" stroke-width="1.1"/>
+  <path d="M280 86v-4" stroke="url(#t10b)" stroke-width="1.4" stroke-linecap="round" transform="rotate(-25 280 92)"/>
+  <g stroke="#8b5cf6" stroke-width="0.7" stroke-opacity="0.5">
+    <path d="M280 82v-2.5" transform="rotate(-60 280 92)"/>
+    <path d="M280 82v-2.5" transform="rotate(-20 280 92)"/>
+    <path d="M280 82v-2.5" transform="rotate(20 280 92)"/>
+    <path d="M280 82v-2.5" transform="rotate(60 280 92)"/>
+  </g>
+  <text x="280" y="110" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">ANTI-SKATE</text>
+  <!-- micro lift lever + rest -->
+  <rect x="288" y="138" width="22" height="8" rx="4" fill="#0a0a12" stroke="url(#t10b)" stroke-width="1"/>
+  <circle cx="293" cy="142" r="2.6" fill="url(#t10a)"/>
+  <text x="314" y="145" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">MICRO LIFT</text>
+  <rect x="336" y="150" width="14" height="22" rx="4" fill="#0a0a12" stroke="url(#t10a)" stroke-width="1.1"/>
+  <path d="M340 156h6" stroke="url(#t10b)" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="343" y="180" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">ARM REST</text>
+
+  <!-- AUTO LIFT (signature) -->
+  <rect x="212" y="54" width="110" height="60" rx="5" fill="#09090f" stroke="url(#t10a)" stroke-width="1.3"/>
+  <text x="267" y="63" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.7" text-anchor="middle">AUTO LIFT</text>
+  <!-- record end + stylus rising -->
+  <path d="M220 96h44" stroke="url(#t10b)" stroke-width="1" stroke-opacity="0.6"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.4">
+    <path d="M224 96v-4"/><path d="M232 96v-4"/><path d="M240 96v-4"/><path d="M248 96v-4"/>
+  </g>
+  <path d="M254 96l-6 -22h12z" fill="url(#t10lift)"/>
+  <path d="M248 80l6-18" stroke="url(#t10a)" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M254 62l-3 5h6z" fill="url(#t10a)"/>
+  <text x="222" y="104" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">RUN-OUT GROOVE</text>
+  <text x="272" y="76" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">RAISES ARM</text>
+  <text x="272" y="84" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">AT RECORD END</text>
+  <text x="272" y="92" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.8">SAVES STYLUS</text>
+  <text x="272" y="100" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.7">MOTOR STOPS</text>
+  <rect x="216" y="106" width="48" height="4" rx="2" fill="url(#t10scr)" stroke="url(#t10b)" stroke-width="0.6"/>
+  <text x="292" y="110" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle">HANDS-FREE</text>
+
+  <!-- spec plate -->
+  <rect x="300" y="190" width="82" height="88" rx="4" fill="#0a0a12" stroke="url(#t10b)" stroke-width="1"/>
+  <text x="304" y="199" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6">DIRECT DRIVE</text>
+  <text x="304" y="207" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">CORELESS MOTOR</text>
+  <text x="304" y="215" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">NO COGGING</text>
+  <text x="304" y="223" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">S-SHAPED TONEARM</text>
+  <text x="304" y="231" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">AT-VM95C INCLUDED</text>
+  <text x="304" y="239" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">AUTO LIFT</text>
+  <path d="M304 244h74" stroke="url(#t10b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <text x="304" y="253" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">PHONO EQ BUILT-IN</text>
+  <text x="304" y="261" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">HI-FI LISTENING</text>
+  <text x="304" y="269" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">TECHNICS / JAPAN</text>
+  <text x="304" y="277" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">129 000 RUB</text>
+
+  <!-- insulator feet -->
+  <g>
+    <circle cx="68" cy="252" r="8" fill="#0a0a12" stroke="url(#t10a)" stroke-width="1"/>
+    <circle cx="68" cy="252" r="4.6" fill="#09090f" stroke="url(#t10b)" stroke-width="0.8"/>
+    <circle cx="68" cy="252" r="1.8" fill="url(#t10a)"/>
+    <circle cx="180" cy="252" r="8" fill="#0a0a12" stroke="url(#t10a)" stroke-width="1"/>
+    <circle cx="180" cy="252" r="4.6" fill="#09090f" stroke="url(#t10b)" stroke-width="0.8"/>
+    <circle cx="180" cy="252" r="1.8" fill="url(#t10a)"/>
+  </g>
+  <text x="124" y="275" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">SILICONE INSULATOR FEET</text>
+</svg>

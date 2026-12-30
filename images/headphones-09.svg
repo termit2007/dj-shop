@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Shure SRH840A">
+  <defs>
+    <linearGradient id="h9a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="h9b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="h9body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="h9pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2a"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <radialGradient id="h9cup" cx="0.5" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.04"/>
+    </radialGradient>
+    <linearGradient id="h9drv" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <text x="200" y="26" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="7" letter-spacing="2.4" text-anchor="middle">SRH840A</text>
+  <text x="200" y="37" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5.5" letter-spacing="1.4" text-anchor="middle" opacity="0.8">REFERENCE STUDIO / 44 OHM</text>
+
+  <!-- outer steel band -->
+  <path d="M96 150V114a104 48 0 0 1 208 0v36" stroke="url(#h9a)" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M104 146V116a96 44 0 0 1 192 0v30" stroke="url(#h9b)" stroke-width="1.1" stroke-opacity="0.55"/>
+  <!-- SUSPENDED headband pad hung on two straps -->
+  <path d="M136 80v10" stroke="url(#h9b)" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M264 80v10" stroke="url(#h9b)" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M152 76v16" stroke="url(#h9b)" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.7"/>
+  <path d="M248 76v16" stroke="url(#h9b)" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.7"/>
+  <path d="M136 100a80 26 0 0 1 128 0" stroke="url(#h9pad)" stroke-width="16" stroke-linecap="round"/>
+  <path d="M136 100a80 26 0 0 1 128 0" stroke="url(#h9a)" stroke-width="1.2" stroke-opacity="0.85"/>
+  <g stroke="#8b5cf6" stroke-width="0.7" stroke-opacity="0.35">
+    <path d="M154 96v12"/><path d="M170 92v12"/><path d="M186 90v12"/>
+    <path d="M200 89.5v12"/><path d="M214 90v12"/><path d="M230 92v12"/><path d="M246 96v12"/>
+  </g>
+  <text x="200" y="68" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.3" text-anchor="middle" opacity="0.9">SUSPENDED HEADBAND PAD</text>
+  <text x="200" y="118" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.9" text-anchor="middle" opacity="0.75">REPLACEABLE SEPARATELY</text>
+
+  <!-- slider arms -->
+  <g fill="#0d0d16" stroke="url(#h9a)" stroke-width="1.1">
+    <rect x="92" y="118" width="9" height="38" rx="4.5"/>
+    <rect x="299" y="118" width="9" height="38" rx="4.5"/>
+  </g>
+  <g stroke="#06b6d4" stroke-width="0.7" stroke-opacity="0.45">
+    <path d="M93 126h7"/><path d="M93 132h7"/><path d="M93 138h7"/><path d="M93 144h7"/><path d="M93 150h7"/>
+    <path d="M300 126h7"/><path d="M300 132h7"/><path d="M300 138h7"/><path d="M300 144h7"/><path d="M300 150h7"/>
+  </g>
+
+  <!-- YOKE FORKS: two prongs gripping each cup -->
+  <g stroke="url(#h9a)" stroke-width="2.2" stroke-linecap="round">
+    <path d="M96.5 158l-16 16"/>
+    <path d="M96.5 158l16 16"/>
+    <path d="M303.5 158l-16 16"/>
+    <path d="M303.5 158l16 16"/>
+  </g>
+  <g fill="#1b1b2a" stroke="url(#h9b)" stroke-width="1.1">
+    <circle cx="80.5" cy="175" r="4.6"/><circle cx="112.5" cy="175" r="4.6"/>
+    <circle cx="287.5" cy="175" r="4.6"/><circle cx="319.5" cy="175" r="4.6"/>
+  </g>
+  <g fill="url(#h9a)">
+    <circle cx="80.5" cy="175" r="1.7"/><circle cx="112.5" cy="175" r="1.7"/>
+    <circle cx="287.5" cy="175" r="1.7"/><circle cx="319.5" cy="175" r="1.7"/>
+  </g>
+  <g fill="#1b1b2a" stroke="url(#h9b)" stroke-width="1.2">
+    <circle cx="96.5" cy="156" r="5.5"/>
+    <circle cx="303.5" cy="156" r="5.5"/>
+  </g>
+  <text x="72" y="152" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="end" opacity="0.85">YOKE FORK</text>
+  <text x="328" y="152" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" opacity="0.85">YOKE FORK</text>
+
+  <!-- LEFT CUP: closed, labelled -->
+  <ellipse cx="96" cy="211" rx="48" ry="40" fill="url(#h9body)" stroke="url(#h9a)" stroke-width="2"/>
+  <ellipse cx="96" cy="211" rx="41" ry="33" fill="#09090f" stroke="url(#h9b)" stroke-width="1" stroke-opacity="0.7"/>
+  <ellipse cx="96" cy="211" rx="34" ry="27" fill="url(#h9cup)" stroke="url(#h9a)" stroke-width="0.8" stroke-opacity="0.5"/>
+  <text x="96" y="202" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="9" letter-spacing="2" text-anchor="middle">L</text>
+  <text x="96" y="213" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1" text-anchor="middle">SRH840A</text>
+  <text x="96" y="223" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.5" letter-spacing="1" text-anchor="middle" opacity="0.85">44 OHM</text>
+  <text x="96" y="233" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.8" text-anchor="middle" opacity="0.7">SHURE / USA</text>
+  <g fill="#1b1b2a" stroke="url(#h9b)" stroke-width="0.7">
+    <circle cx="68" cy="195" r="2.2"/><circle cx="124" cy="195" r="2.2"/>
+    <circle cx="68" cy="227" r="2.2"/><circle cx="124" cy="227" r="2.2"/>
+  </g>
+
+  <!-- RIGHT CUP: cutaway, 40 mm driver, memory-foam pad -->
+  <ellipse cx="304" cy="211" rx="48" ry="40" fill="url(#h9body)" stroke="url(#h9a)" stroke-width="2"/>
+  <ellipse cx="304" cy="211" rx="41" ry="33" fill="#09090f" stroke="url(#h9b)" stroke-width="1" stroke-opacity="0.7"/>
+  <ellipse cx="304" cy="211" rx="36" ry="28" fill="none" stroke="url(#h9pad)" stroke-width="10"/>
+  <ellipse cx="304" cy="211" rx="41" ry="33" stroke="url(#h9a)" stroke-width="0.8" stroke-opacity="0.55"/>
+  <ellipse cx="304" cy="211" rx="31" ry="23" stroke="url(#h9b)" stroke-width="0.8" stroke-opacity="0.55"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.35">
+    <path d="M304 178v6"/><path d="M329 189l-4 4"/><path d="M342 211h-6"/><path d="M329 233l-4-4"/>
+    <path d="M304 244v-6"/><path d="M279 233l4-4"/><path d="M266 211h6"/><path d="M279 189l4 4"/>
+  </g>
+  <!-- 40 mm driver -->
+  <ellipse cx="304" cy="211" rx="24" ry="18" fill="url(#h9drv)" stroke="url(#h9a)" stroke-width="1.2"/>
+  <g stroke="#06b6d4" stroke-width="0.7" stroke-opacity="0.45">
+    <ellipse cx="304" cy="211" rx="19" ry="14"/>
+    <ellipse cx="304" cy="211" rx="13.5" ry="10"/>
+    <ellipse cx="304" cy="211" rx="8" ry="6"/>
+  </g>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.4">
+    <path d="M304 193v36"/><path d="M280 211h48"/>
+    <path d="M289 198l30 26"/><path d="M319 198l-30 26"/>
+  </g>
+  <circle cx="304" cy="211" r="4.3" fill="#0a0a12" stroke="url(#h9b)" stroke-width="1"/>
+  <circle cx="304" cy="211" r="1.6" fill="url(#h9a)"/>
+  <text x="304" y="262" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.5" letter-spacing="0.9" text-anchor="middle">40 mm DRIVER</text>
+  <text x="304" y="271" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.8" text-anchor="middle" opacity="0.8">R / MEMORY FOAM PAD</text>
+
+  <!-- frequency response panel: flat reference -->
+  <rect x="154" y="168" width="92" height="54" rx="5" fill="#09090f" stroke="url(#h9a)" stroke-width="1.2"/>
+  <text x="158" y="177" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.7">REFERENCE CURVE</text>
+  <g stroke="#8b5cf6" stroke-width="0.4" stroke-opacity="0.3">
+    <path d="M158 181h84"/><path d="M158 191h84"/><path d="M158 201h84"/><path d="M158 209h84"/>
+    <path d="M179 181v28"/><path d="M200 181v28"/><path d="M221 181v28"/>
+  </g>
+  <path d="M158 198c10 0 14-1 22-1s16 1 24 1 14-1 22-1 10 1 16 2" stroke="url(#h9b)" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M158 191h84" stroke="#06b6d4" stroke-width="0.6" stroke-dasharray="2 2" stroke-opacity="0.4"/>
+  <text x="200" y="188" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.4" text-anchor="middle" opacity="0.7">NEUTRAL MIDS</text>
+  <g fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">
+    <text x="158" y="217">5 Hz</text>
+    <text x="242" y="217" text-anchor="end">25 kHz</text>
+  </g>
+  <rect x="158" y="210.5" width="84" height="4" rx="2" fill="url(#h9cup)"/>
+  <!-- spec readout -->
+  <rect x="154" y="226" width="92" height="22" rx="4" fill="#0a0a12" stroke="url(#h9b)" stroke-width="1"/>
+  <text x="158" y="234" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6">DRIVER 40 mm</text>
+  <text x="242" y="234" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" text-anchor="end">Z 44</text>
+  <text x="158" y="243" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" opacity="0.85">SPL 102 dB</text>
+  <text x="242" y="243" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" text-anchor="end" opacity="0.85">288 g</text>
+
+  <!-- BAYONET detachable cable connector -->
+  <circle cx="72" cy="244" r="7" fill="#0a0a12" stroke="url(#h9a)" stroke-width="1.2"/>
+  <circle cx="72" cy="244" r="3.4" fill="none" stroke="url(#h9b)" stroke-width="1"/>
+  <g stroke="url(#h9a)" stroke-width="1" stroke-linecap="round">
+    <path d="M72 237.2v-2.4"/><path d="M78.8 244h2.4"/>
+  </g>
+  <path d="M65 244a7 7 0 0 1 4-6.4" stroke="url(#h9b)" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="62" y="236" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="end">BAYONET</text>
+  <text x="62" y="244" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="end" opacity="0.85">TWIST LOCK</text>
+
+  <!-- coiled cable up to 3 m -->
+  <path d="M66 249c-6 5-12 5-16 9" stroke="url(#h9a)" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="url(#h9b)" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.85">
+    <path d="M50 258c-10 0-10 9 0 9"/>
+    <path d="M50 262c-10 0-10 9 0 9"/>
+    <path d="M50 266c-10 0-10 9 0 9"/>
+    <path d="M50 270c-10 0-10 9 0 9"/>
+  </g>
+  <path d="M50 279h28" stroke="url(#h9a)" stroke-width="2" stroke-linecap="round"/>
+  <text x="20" y="254" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.5">COILED TO 3 m</text>
+
+  <!-- 3.5 mm plug -->
+  <rect x="78" y="275" width="16" height="8" rx="2" fill="url(#h9pad)" stroke="url(#h9a)" stroke-width="1"/>
+  <path d="M94 279h11" stroke="url(#h9b)" stroke-width="2.6" stroke-linecap="round"/>
+  <g stroke="#09090f" stroke-width="0.9">
+    <path d="M98 277.5v3"/><path d="M102 277.5v3"/>
+  </g>
+  <text x="86" y="295" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="middle">3.5 mm</text>
+
+  <!-- 6.3 mm screw-on adapter -->
+  <rect x="126" y="271" width="30" height="16" rx="4" fill="#0a0a12" stroke="url(#h9a)" stroke-width="1.1"/>
+  <g stroke="#8b5cf6" stroke-width="0.7" stroke-opacity="0.5">
+    <path d="M132 271v16"/><path d="M138 271v16"/><path d="M144 271v16"/><path d="M150 271v16"/>
+  </g>
+  <rect x="119" y="276" width="7" height="6" rx="1.5" fill="none" stroke="url(#h9b)" stroke-width="0.9"/>
+  <path d="M156 279h12" stroke="url(#h9b)" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#09090f" stroke-width="1">
+    <path d="M161 277v4"/><path d="M165 277v4"/>
+  </g>
+  <text x="141" y="266" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="middle">6.3 mm ADAPTER</text>
+  <text x="141" y="295" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="middle" opacity="0.8">PADS SOLD SEPARATELY</text>
+
+  <!-- spec captions -->
+  <text x="226" y="280" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5.5" letter-spacing="1" opacity="0.9">CLOSED BACK</text>
+  <text x="226" y="289" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.9" opacity="0.8">CRITICAL LISTENING</text>
+  <text x="226" y="297" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.9" opacity="0.7">MIX / TRACKING</text>
+</svg>

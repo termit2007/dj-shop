@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Yamaha DBR12">
+  <defs>
+    <linearGradient id="s5a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="s5b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="s5body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="s5knob" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2a"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="s5scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="s5cone" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.05"/>
+    </radialGradient>
+    <linearGradient id="s5bev" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <!-- DUAL-BEVEL ENCLOSURE: 50 degree cuts top and bottom -->
+  <path d="M28 54l26-32a8 8 0 016-3h88a8 8 0 018 8v188a8 8 0 01-2 5l-26 32a8 8 0 01-6 3H36a8 8 0 01-8-8V59a8 8 0 010-5z" fill="url(#s5body)" stroke="url(#s5a)" stroke-width="2"/>
+  <path d="M34 57l24-29a4 4 0 013-2h86a4 4 0 014 4v184a4 4 0 01-1 3l-24 29a4 4 0 01-3 2H38a4 4 0 01-4-4V59a4 4 0 010-2z" stroke="url(#s5b)" stroke-width="0.8" stroke-opacity="0.5"/>
+  <text x="94" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.6" text-anchor="middle">DBR12 / DUAL BEVEL</text>
+
+  <!-- bevel faces highlighted -->
+  <path d="M28 54l26-32a8 8 0 016-3h18l-32 39z" fill="url(#s5bev)"/>
+  <path d="M154 215v32a8 8 0 01-2 5l-26 32a8 8 0 01-6 3h-14l48-58z" fill="url(#s5bev)"/>
+  <!-- 50 degree angle marks -->
+  <path d="M54 22L28 54" stroke="url(#s5b)" stroke-width="0.8" stroke-dasharray="2 2.5" stroke-opacity="0.65"/>
+  <path d="M28 54h28" stroke="url(#s5b)" stroke-width="0.6" stroke-dasharray="1.5 2" stroke-opacity="0.45"/>
+  <path d="M34 54a14 14 0 018-11" stroke="url(#s5a)" stroke-width="0.8" stroke-opacity="0.8"/>
+  <text x="18" y="46" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">50 DEG</text>
+  <path d="M126 284l28-34" stroke="url(#s5b)" stroke-width="0.8" stroke-dasharray="2 2.5" stroke-opacity="0.65"/>
+  <path d="M126 284h28" stroke="url(#s5b)" stroke-width="0.6" stroke-dasharray="1.5 2" stroke-opacity="0.45"/>
+  <path d="M146 284a14 14 0 00-8-11" stroke="url(#s5a)" stroke-width="0.8" stroke-opacity="0.8"/>
+  <text x="158" y="280" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">50 DEG</text>
+  <text x="158" y="288" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">WEDGE ANGLE</text>
+
+  <!-- grille -->
+  <g stroke="#8b5cf6" stroke-width="0.4" stroke-opacity="0.2">
+    <path d="M40 66h108"/><path d="M36 78h112"/><path d="M34 90h114"/><path d="M34 102h114"/>
+    <path d="M34 114h114"/><path d="M34 126h114"/><path d="M34 138h114"/><path d="M34 150h114"/>
+    <path d="M34 162h114"/><path d="M34 174h114"/><path d="M34 186h114"/><path d="M34 198h114"/>
+    <path d="M34 210h114"/><path d="M34 222h112"/><path d="M34 234h102"/>
+  </g>
+
+  <!-- 1.4" compression driver -->
+  <path d="M62 56h68l-15 30H77z" fill="url(#s5scr)" stroke="url(#s5a)" stroke-width="1.3"/>
+  <path d="M70 62h52l-11 18H81z" stroke="url(#s5b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <ellipse cx="96" cy="71" rx="11" ry="7.6" fill="#0a0a12" stroke="url(#s5a)" stroke-width="1.1"/>
+  <ellipse cx="96" cy="71" rx="5.4" ry="3.8" fill="url(#s5a)" opacity="0.55"/>
+  <circle cx="96" cy="71" r="1.6" fill="url(#s5b)"/>
+  <text x="96" y="95" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6" text-anchor="middle">1.4" COMPRESSION HF</text>
+
+  <!-- 12" woofer -->
+  <circle cx="92" cy="164" r="52" fill="#09090f" stroke="url(#s5a)" stroke-width="1.6"/>
+  <circle cx="92" cy="164" r="48" stroke="url(#s5b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <g fill="#1b1b2a" stroke="url(#s5b)" stroke-width="0.6">
+    <circle cx="92" cy="117" r="2.2"/><circle cx="125" cy="131" r="2.2"/>
+    <circle cx="139" cy="164" r="2.2"/><circle cx="125" cy="197" r="2.2"/>
+    <circle cx="92" cy="211" r="2.2"/><circle cx="59" cy="197" r="2.2"/>
+    <circle cx="45" cy="164" r="2.2"/><circle cx="59" cy="131" r="2.2"/>
+  </g>
+  <circle cx="92" cy="164" r="43" fill="none" stroke="url(#s5a)" stroke-width="6.5" stroke-opacity="0.35"/>
+  <circle cx="92" cy="164" r="43" fill="none" stroke="url(#s5b)" stroke-width="1" stroke-opacity="0.7"/>
+  <circle cx="92" cy="164" r="39.5" fill="url(#s5cone)" stroke="url(#s5b)" stroke-width="0.8"/>
+  <g stroke="#06b6d4" stroke-width="0.5" stroke-opacity="0.28">
+    <path d="M92 125v78"/><path d="M53 164h78"/>
+    <path d="M64 136l56 56"/><path d="M120 136l-56 56"/>
+  </g>
+  <circle cx="92" cy="164" r="30" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <circle cx="92" cy="164" r="21" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <circle cx="92" cy="164" r="14" fill="#0d0d16" stroke="url(#s5a)" stroke-width="1.3"/>
+  <circle cx="92" cy="164" r="8.6" fill="url(#s5scr)" stroke="url(#s5b)" stroke-width="0.8"/>
+  <circle cx="92" cy="164" r="2.8" fill="url(#s5a)"/>
+  <text x="92" y="230" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="0.8" text-anchor="middle">12" LF WOOFER</text>
+  <text x="92" y="238" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.4" letter-spacing="0.5" text-anchor="middle" opacity="0.8">131 dB MAX SPL</text>
+
+  <!-- handle + pole socket + weight -->
+  <path d="M46 248h40a4 4 0 014 4v8a4 4 0 01-4 4H46a4 4 0 01-4-4v-8a4 4 0 014-4z" fill="#0a0a12" stroke="url(#s5a)" stroke-width="1.2"/>
+  <path d="M49 256h34" stroke="url(#s5b)" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.8"/>
+  <text x="66" y="276" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">HANDLE / 15.8 kg</text>
+  <circle cx="114" cy="256" r="6" fill="#0a0a12" stroke="url(#s5a)" stroke-width="1"/>
+  <circle cx="114" cy="256" r="2.4" fill="url(#s5a)"/>
+  <text x="114" y="270" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle">35 mm</text>
+  <g fill="#0a0a12" stroke="url(#s5b)" stroke-width="0.7">
+    <circle cx="152" cy="100" r="3"/><circle cx="152" cy="150" r="3"/><circle cx="152" cy="200" r="3"/>
+  </g>
+  <text x="160" y="152" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">M8 POINTS</text>
+
+  <!-- REAR PANEL -->
+  <rect x="196" y="20" width="186" height="196" rx="6" fill="#09090f" stroke="url(#s5a)" stroke-width="1.4"/>
+  <text x="289" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="1" text-anchor="middle">REAR PANEL / MIXER</text>
+
+  <!-- D-CONTOUR (signature) -->
+  <rect x="204" y="28" width="170" height="62" rx="4" fill="#0a0a12" stroke="url(#s5a)" stroke-width="1.3"/>
+  <text x="210" y="38" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.2" letter-spacing="0.9">D-CONTOUR</text>
+  <text x="210" y="46" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.4" opacity="0.8">DSP VOICING SWITCH</text>
+  <!-- FOH mode: on stand -->
+  <g font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">
+    <rect x="210" y="52" width="48" height="14" rx="3" fill="url(#s5scr)" stroke="url(#s5a)" stroke-width="1"/>
+    <text x="234" y="61.5" fill="#06b6d4" text-anchor="middle">FOH / MAIN</text>
+    <rect x="262" y="52" width="52" height="14" rx="3" fill="#09090f" stroke="url(#s5b)" stroke-width="0.9"/>
+    <text x="288" y="61.5" fill="#8b5cf6" text-anchor="middle" opacity="0.75">MONITOR</text>
+    <rect x="318" y="52" width="50" height="14" rx="3" fill="#09090f" stroke="url(#s5b)" stroke-width="0.9"/>
+    <text x="343" y="61.5" fill="#8b5cf6" text-anchor="middle" opacity="0.75">OFF / FLAT</text>
+  </g>
+  <!-- pole icon vs wedge icon -->
+  <path d="M214 82v-6h8v6z" fill="none" stroke="url(#s5a)" stroke-width="0.9"/>
+  <path d="M218 82v4" stroke="url(#s5a)" stroke-width="0.9"/>
+  <text x="228" y="85" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3">ON STAND</text>
+  <path d="M276 86h18l-4-8h-10z" fill="none" stroke="url(#s5b)" stroke-width="0.9"/>
+  <text x="300" y="85" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.85">FLOOR WEDGE</text>
+
+  <!-- combo inputs as built-in mixer -->
+  <circle cx="218" cy="114" r="11" fill="#0a0a12" stroke="url(#s5a)" stroke-width="1.3"/>
+  <circle cx="218" cy="114" r="7" fill="none" stroke="url(#s5b)" stroke-width="0.9"/>
+  <g fill="#8b5cf6">
+    <circle cx="215" cy="112" r="1.2"/><circle cx="221" cy="112" r="1.2"/><circle cx="218" cy="117" r="1.2"/>
+  </g>
+  <circle cx="218" cy="114" r="3.2" fill="none" stroke="url(#s5a)" stroke-width="0.7"/>
+  <text x="218" y="132" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">CH 1</text>
+  <circle cx="250" cy="114" r="11" fill="#0a0a12" stroke="url(#s5a)" stroke-width="1.3"/>
+  <circle cx="250" cy="114" r="7" fill="none" stroke="url(#s5b)" stroke-width="0.9"/>
+  <g fill="#06b6d4">
+    <circle cx="247" cy="112" r="1.2"/><circle cx="253" cy="112" r="1.2"/><circle cx="250" cy="117" r="1.2"/>
+  </g>
+  <circle cx="250" cy="114" r="3.2" fill="none" stroke="url(#s5a)" stroke-width="0.7"/>
+  <text x="250" y="132" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">CH 2</text>
+  <text x="234" y="100" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="middle" opacity="0.85">XLR / TRS COMBO</text>
+  <!-- summing bracket: built-in mixer -->
+  <path d="M218 138v6h32v-6" stroke="url(#s5b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <path d="M234 144v6" stroke="url(#s5a)" stroke-width="1" stroke-linecap="round"/>
+  <text x="234" y="158" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">BUILT-IN MIXER</text>
+  <text x="234" y="166" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">2 CH SUMMED</text>
+  <!-- level knobs -->
+  <circle cx="288" cy="114" r="11" fill="url(#s5knob)" stroke="url(#s5a)" stroke-width="1.3"/>
+  <path d="M288 105v-4.5" stroke="url(#s5b)" stroke-width="1.4" stroke-linecap="round" transform="rotate(-36 288 114)"/>
+  <circle cx="320" cy="114" r="11" fill="url(#s5knob)" stroke="url(#s5a)" stroke-width="1.3"/>
+  <path d="M320 105v-4.5" stroke="url(#s5b)" stroke-width="1.4" stroke-linecap="round" transform="rotate(24 320 114)"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.5">
+    <path d="M288 100v-2.5" transform="rotate(-55 288 114)"/>
+    <path d="M288 100v-2.5"/>
+    <path d="M288 100v-2.5" transform="rotate(55 288 114)"/>
+    <path d="M320 100v-2.5" transform="rotate(-55 320 114)"/>
+    <path d="M320 100v-2.5"/>
+    <path d="M320 100v-2.5" transform="rotate(55 320 114)"/>
+  </g>
+  <text x="288" y="132" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">LEVEL 1</text>
+  <text x="320" y="132" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">LEVEL 2</text>
+  <!-- thru out -->
+  <circle cx="352" cy="114" r="11" fill="#0a0a12" stroke="url(#s5b)" stroke-width="1.2"/>
+  <circle cx="352" cy="114" r="7" fill="none" stroke="url(#s5a)" stroke-width="0.9"/>
+  <g fill="#8b5cf6" opacity="0.85">
+    <circle cx="349" cy="112" r="1.2"/><circle cx="355" cy="112" r="1.2"/><circle cx="352" cy="117" r="1.2"/>
+  </g>
+  <text x="352" y="132" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">THRU</text>
+  <text x="352" y="140" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">XLR LINK</text>
+  <path d="M352 146v8" stroke="url(#s5a)" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.7"/>
+  <path d="M349 152l3 4 3-4" fill="url(#s5a)" opacity="0.8"/>
+  <text x="352" y="166" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.75">DAISY CHAIN</text>
+
+  <!-- IEC + power + LEDs -->
+  <rect x="276" y="174" width="24" height="16" rx="2" fill="#0a0a12" stroke="url(#s5a)" stroke-width="1.1"/>
+  <g stroke="url(#s5b)" stroke-width="1.1">
+    <path d="M282 178v8"/><path d="M288 178v8"/><path d="M294 178v8"/>
+  </g>
+  <text x="288" y="200" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="middle">IEC AC IN</text>
+  <rect x="310" y="174" width="22" height="16" rx="8" fill="#0a0a12" stroke="url(#s5a)" stroke-width="1.1"/>
+  <circle cx="325" cy="182" r="4.6" fill="url(#s5b)"/>
+  <text x="321" y="200" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">POWER</text>
+  <circle cx="348" cy="178" r="2.6" fill="url(#s5a)"/>
+  <circle cx="348" cy="188" r="2.6" fill="#0a0a12" stroke="url(#s5b)" stroke-width="0.8"/>
+  <text x="356" y="180" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3">SIG</text>
+  <text x="356" y="190" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">LIM</text>
+  <text x="204" y="180" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">CLASS D 1000 W</text>
+  <text x="204" y="190" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">LIGHTEST IN CLASS</text>
+  <text x="204" y="206" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">YAMAHA / JAPAN</text>
+
+  <!-- spec plate -->
+  <rect x="196" y="224" width="186" height="64" rx="5" fill="#0a0a12" stroke="url(#s5b)" stroke-width="1"/>
+  <text x="202" y="237" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.1">1000 W PEAK</text>
+  <text x="202" y="247" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" opacity="0.9">52 Hz - 20 kHz</text>
+  <text x="202" y="256" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">12" LF + 1.4" HF</text>
+  <path d="M202 261h174" stroke="url(#s5b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <text x="202" y="270" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">DUAL 50 DEG BEVEL</text>
+  <text x="202" y="279" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">STAGE / CLUB / REHEARSAL</text>
+  <text x="376" y="237" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6.5" letter-spacing="1" text-anchor="end">YAMAHA</text>
+  <text x="376" y="249" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.8">DBR12</text>
+  <text x="376" y="279" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.7">59 000 RUB</text>
+</svg>

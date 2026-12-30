@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="JBL EON715">
+  <defs>
+    <linearGradient id="s1a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="s1b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="s1body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="s1knob" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2a"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="s1scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="s1cone" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.05"/>
+    </radialGradient>
+    <radialGradient id="s1bt" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- ENCLOSURE: asymmetric cabinet with monitor bevel at the bottom -->
+  <path d="M28 20h132a8 8 0 018 8v196l-34 44a10 10 0 01-8 4H28a8 8 0 01-8-8V28a8 8 0 018-8z" fill="url(#s1body)" stroke="url(#s1a)" stroke-width="2"/>
+  <path d="M33 25h126a4 4 0 014 4v194l-31 40a6 6 0 01-5 3H33a4 4 0 01-4-4V29a4 4 0 014-4z" stroke="url(#s1b)" stroke-width="0.8" stroke-opacity="0.5"/>
+  <text x="94" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.6" text-anchor="middle">EON715 / 2-WAY</text>
+
+  <!-- perforated steel grille -->
+  <g stroke="#8b5cf6" stroke-width="0.4" stroke-opacity="0.22">
+    <path d="M30 40h136"/><path d="M30 52h136"/><path d="M30 64h136"/><path d="M30 76h136"/>
+    <path d="M30 88h136"/><path d="M30 100h136"/><path d="M30 112h136"/><path d="M30 124h136"/>
+    <path d="M30 136h136"/><path d="M30 148h136"/><path d="M30 160h136"/><path d="M30 172h136"/>
+    <path d="M30 184h136"/><path d="M30 196h136"/><path d="M30 208h136"/>
+  </g>
+
+  <!-- 1" compression driver on waveguide -->
+  <path d="M62 34h70l-13 34H75z" fill="url(#s1scr)" stroke="url(#s1a)" stroke-width="1.2"/>
+  <path d="M70 40h54l-9 22H79z" stroke="url(#s1b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <ellipse cx="97" cy="51" rx="11" ry="8" fill="#0a0a12" stroke="url(#s1a)" stroke-width="1.1"/>
+  <ellipse cx="97" cy="51" rx="5.4" ry="4" fill="url(#s1a)" opacity="0.55"/>
+  <circle cx="97" cy="51" r="1.6" fill="url(#s1b)"/>
+  <text x="97" y="78" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6" text-anchor="middle">1" COMPRESSION DRIVER</text>
+  <text x="97" y="85" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.4" letter-spacing="0.5" text-anchor="middle" opacity="0.8">ON WAVEGUIDE</text>
+
+  <!-- 15" woofer: surround + cone + dust cap -->
+  <circle cx="97" cy="152" r="58" fill="#09090f" stroke="url(#s1a)" stroke-width="1.6"/>
+  <circle cx="97" cy="152" r="54" stroke="url(#s1b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <g fill="#1b1b2a" stroke="url(#s1b)" stroke-width="0.6">
+    <circle cx="97" cy="99" r="2.2"/><circle cx="135" cy="114" r="2.2"/>
+    <circle cx="150" cy="152" r="2.2"/><circle cx="135" cy="190" r="2.2"/>
+    <circle cx="97" cy="205" r="2.2"/><circle cx="59" cy="190" r="2.2"/>
+    <circle cx="44" cy="152" r="2.2"/><circle cx="59" cy="114" r="2.2"/>
+  </g>
+  <!-- rolled surround -->
+  <circle cx="97" cy="152" r="48" fill="none" stroke="url(#s1a)" stroke-width="7" stroke-opacity="0.35"/>
+  <circle cx="97" cy="152" r="48" fill="none" stroke="url(#s1b)" stroke-width="1" stroke-opacity="0.7"/>
+  <circle cx="97" cy="152" r="44" fill="url(#s1cone)" stroke="url(#s1b)" stroke-width="0.8"/>
+  <!-- cone ribs -->
+  <g stroke="#06b6d4" stroke-width="0.5" stroke-opacity="0.28">
+    <path d="M97 108v88"/><path d="M53 152h88"/>
+    <path d="M66 121l62 62"/><path d="M128 121l-62 62"/>
+  </g>
+  <circle cx="97" cy="152" r="34" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <circle cx="97" cy="152" r="24" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <!-- dust cap -->
+  <circle cx="97" cy="152" r="16" fill="#0d0d16" stroke="url(#s1a)" stroke-width="1.3"/>
+  <circle cx="97" cy="152" r="10" fill="url(#s1scr)" stroke="url(#s1b)" stroke-width="0.8"/>
+  <circle cx="97" cy="152" r="3" fill="url(#s1a)"/>
+  <text x="97" y="222" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="0.8" text-anchor="middle">15" LF WOOFER</text>
+  <text x="97" y="230" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.4" letter-spacing="0.5" text-anchor="middle" opacity="0.8">CAST FRAME / 2.5" COIL</text>
+
+  <!-- monitor bevel callout -->
+  <path d="M134 232l-30 38" stroke="url(#s1b)" stroke-width="0.7" stroke-dasharray="2 2.5" stroke-opacity="0.6"/>
+  <text x="104" y="282" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">FLOOR MONITOR BEVEL</text>
+  <text x="104" y="290" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.8">WEDGE OR STAND</text>
+
+  <!-- carry handle -->
+  <path d="M38 234h34a4 4 0 014 4v8a4 4 0 01-4 4H38a4 4 0 01-4-4v-8a4 4 0 014-4z" fill="#0a0a12" stroke="url(#s1a)" stroke-width="1.2"/>
+  <path d="M40 242h30" stroke="url(#s1b)" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.8"/>
+  <text x="55" y="262" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">CARRY HANDLE</text>
+  <!-- 35 mm pole socket -->
+  <circle cx="30" cy="222" r="5.4" fill="#0a0a12" stroke="url(#s1b)" stroke-width="0.9"/>
+  <circle cx="30" cy="222" r="2" fill="url(#s1a)"/>
+  <!-- M10 rigging points -->
+  <g fill="#0a0a12" stroke="url(#s1b)" stroke-width="0.7">
+    <circle cx="168" cy="60" r="3"/><circle cx="168" cy="120" r="3"/><circle cx="168" cy="180" r="3"/>
+  </g>
+  <text x="176" y="122" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">M10 RIGGING</text>
+
+  <!-- REAR AMPLIFIER PANEL -->
+  <rect x="200" y="20" width="182" height="200" rx="6" fill="#09090f" stroke="url(#s1a)" stroke-width="1.4"/>
+  <text x="291" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="1" text-anchor="middle">REAR AMP PANEL</text>
+
+  <!-- combo inputs -->
+  <circle cx="222" cy="48" r="11" fill="#0a0a12" stroke="url(#s1a)" stroke-width="1.3"/>
+  <circle cx="222" cy="48" r="7" fill="none" stroke="url(#s1b)" stroke-width="0.9"/>
+  <g fill="#8b5cf6">
+    <circle cx="219" cy="46" r="1.2"/><circle cx="225" cy="46" r="1.2"/><circle cx="222" cy="51" r="1.2"/>
+  </g>
+  <circle cx="222" cy="48" r="3.2" fill="none" stroke="url(#s1a)" stroke-width="0.7"/>
+  <circle cx="254" cy="48" r="11" fill="#0a0a12" stroke="url(#s1a)" stroke-width="1.3"/>
+  <circle cx="254" cy="48" r="7" fill="none" stroke="url(#s1b)" stroke-width="0.9"/>
+  <g fill="#06b6d4">
+    <circle cx="251" cy="46" r="1.2"/><circle cx="257" cy="46" r="1.2"/><circle cx="254" cy="51" r="1.2"/>
+  </g>
+  <circle cx="254" cy="48" r="3.2" fill="none" stroke="url(#s1a)" stroke-width="0.7"/>
+  <text x="222" y="66" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">CH 1</text>
+  <text x="254" y="66" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">CH 2</text>
+  <text x="238" y="30" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="middle" opacity="0.85">XLR / TRS COMBO</text>
+  <!-- gain knobs -->
+  <circle cx="222" cy="92" r="11" fill="url(#s1knob)" stroke="url(#s1a)" stroke-width="1.3"/>
+  <path d="M222 83v-4.5" stroke="url(#s1b)" stroke-width="1.4" stroke-linecap="round" transform="rotate(-40 222 92)"/>
+  <circle cx="254" cy="92" r="11" fill="url(#s1knob)" stroke="url(#s1a)" stroke-width="1.3"/>
+  <path d="M254 83v-4.5" stroke="url(#s1b)" stroke-width="1.4" stroke-linecap="round" transform="rotate(25 254 92)"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.5">
+    <path d="M222 78v-2.5" transform="rotate(-55 222 92)"/>
+    <path d="M222 78v-2.5"/>
+    <path d="M222 78v-2.5" transform="rotate(55 222 92)"/>
+    <path d="M254 78v-2.5" transform="rotate(-55 254 92)"/>
+    <path d="M254 78v-2.5"/>
+    <path d="M254 78v-2.5" transform="rotate(55 254 92)"/>
+  </g>
+  <text x="238" y="110" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">INDEPENDENT GAIN</text>
+
+  <!-- link / thru out -->
+  <circle cx="294" cy="48" r="11" fill="#0a0a12" stroke="url(#s1b)" stroke-width="1.2"/>
+  <circle cx="294" cy="48" r="7" fill="none" stroke="url(#s1a)" stroke-width="0.9"/>
+  <g fill="#8b5cf6" opacity="0.85">
+    <circle cx="291" cy="46" r="1.2"/><circle cx="297" cy="46" r="1.2"/><circle cx="294" cy="51" r="1.2"/>
+  </g>
+  <text x="294" y="66" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">THRU</text>
+  <path d="M306 48h12" stroke="url(#s1a)" stroke-width="1" stroke-linecap="round" stroke-opacity="0.7"/>
+  <path d="M316 45l4 3-4 3" fill="url(#s1a)" opacity="0.8"/>
+  <text x="330" y="44" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">DAISY</text>
+  <text x="330" y="52" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.8">CHAIN</text>
+  <text x="330" y="60" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">NEXT BOX</text>
+
+  <!-- Bluetooth / JBL Pro Connect -->
+  <circle cx="300" cy="100" r="22" fill="url(#s1bt)"/>
+  <rect x="286" y="86" width="28" height="28" rx="6" fill="#0d0d16" stroke="url(#s1a)" stroke-width="1.3"/>
+  <path d="M296 94l9 6-9 6V88l9 6-9 6" stroke="url(#s1b)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g stroke="#06b6d4" stroke-width="0.7" stroke-opacity="0.45">
+    <path d="M318 92a12 12 0 010 16"/>
+    <path d="M324 86a20 20 0 010 28"/>
+  </g>
+  <text x="300" y="126" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">BLUETOOTH</text>
+  <text x="300" y="134" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">JBL PRO CONNECT</text>
+  <text x="300" y="142" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">APP CONTROL</text>
+
+  <!-- DSP block -->
+  <rect x="208" y="122" width="76" height="60" rx="4" fill="#0a0a12" stroke="url(#s1a)" stroke-width="1.1"/>
+  <text x="246" y="131" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.6" text-anchor="middle">DSP PRESETS</text>
+  <g font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3">
+    <rect x="212" y="136" width="33" height="10" rx="2.5" fill="url(#s1scr)" stroke="url(#s1a)" stroke-width="0.9"/>
+    <text x="228.5" y="143" fill="#06b6d4" text-anchor="middle">DJ</text>
+    <rect x="248" y="136" width="33" height="10" rx="2.5" fill="#09090f" stroke="url(#s1b)" stroke-width="0.8"/>
+    <text x="264.5" y="143" fill="#8b5cf6" text-anchor="middle" opacity="0.75">SPEECH</text>
+    <rect x="212" y="149" width="33" height="10" rx="2.5" fill="#09090f" stroke="url(#s1b)" stroke-width="0.8"/>
+    <text x="228.5" y="156" fill="#8b5cf6" text-anchor="middle" opacity="0.75">MONITOR</text>
+    <rect x="248" y="149" width="33" height="10" rx="2.5" fill="#09090f" stroke="url(#s1b)" stroke-width="0.8"/>
+    <text x="264.5" y="156" fill="#8b5cf6" text-anchor="middle" opacity="0.75">FLAT</text>
+  </g>
+  <!-- EQ curve -->
+  <path d="M212 174c8-2 12-10 18-10s10 10 18 8 14-8 20-4 8 6 12 5" stroke="url(#s1b)" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M212 174h69" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.35"/>
+  <text x="246" y="179" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.75">EQ + LIMITER</text>
+
+  <!-- IEC inlet + power -->
+  <rect x="294" y="154" width="24" height="16" rx="2" fill="#0a0a12" stroke="url(#s1a)" stroke-width="1.1"/>
+  <g stroke="url(#s1b)" stroke-width="1.1">
+    <path d="M300 158v8"/><path d="M306 158v8"/><path d="M312 158v8"/>
+  </g>
+  <text x="306" y="178" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="middle">IEC AC IN</text>
+  <rect x="330" y="154" width="22" height="16" rx="8" fill="#0a0a12" stroke="url(#s1a)" stroke-width="1.1"/>
+  <circle cx="345" cy="162" r="4.6" fill="url(#s1b)"/>
+  <text x="341" y="178" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">POWER</text>
+  <!-- status LEDs -->
+  <g>
+    <circle cx="214" cy="192" r="2.6" fill="url(#s1a)"/>
+    <circle cx="214" cy="204" r="2.6" fill="#0a0a12" stroke="url(#s1b)" stroke-width="0.8"/>
+  </g>
+  <text x="222" y="194" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">SIGNAL</text>
+  <text x="222" y="206" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.8">LIMIT</text>
+  <text x="278" y="194" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">CLASS D AMP</text>
+  <text x="278" y="206" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.8">JBL / USA</text>
+
+  <!-- spec plate -->
+  <rect x="200" y="228" width="182" height="60" rx="5" fill="#0a0a12" stroke="url(#s1b)" stroke-width="1"/>
+  <text x="206" y="240" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.1">1300 W PEAK</text>
+  <text x="206" y="250" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" opacity="0.9">40 Hz - 20 kHz</text>
+  <text x="206" y="259" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">15" LF + 1" HF</text>
+  <path d="M206 264h170" stroke="url(#s1b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <text x="206" y="273" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">CLUB LOW WITHOUT SUB</text>
+  <text x="206" y="282" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">STAGE / MOBILE / CLUB</text>
+  <text x="376" y="240" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6.5" letter-spacing="1.4" text-anchor="end">JBL</text>
+  <text x="376" y="252" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.8">EON715</text>
+  <text x="376" y="282" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.7">89 000 RUB</text>
+</svg>

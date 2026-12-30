@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="Гарантия">
+  <defs>
+    <linearGradient id="warranty-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#warranty-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 4 41 11v12c0 10-7 18-17 21C14 41 7 33 7 23V11z"/>
+    <path d="m17 23 5 5 10-10"/>
+  </g>
+</svg>

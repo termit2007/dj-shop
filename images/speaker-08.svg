@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Yamaha HS8">
+  <defs>
+    <linearGradient id="s8a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="s8b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="s8body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="s8knob" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2a"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="s8scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="s8cone" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.07"/>
+    </radialGradient>
+    <linearGradient id="s8stripe" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="s8port" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.07"/>
+    </linearGradient>
+  </defs>
+
+  <!-- CABINET -->
+  <rect x="28" y="20" width="126" height="230" rx="5" fill="url(#s8body)" stroke="url(#s8a)" stroke-width="2"/>
+  <rect x="33" y="25" width="116" height="220" rx="3" stroke="url(#s8b)" stroke-width="0.8" stroke-opacity="0.5"/>
+  <text x="91" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.6" text-anchor="middle">HS8 / FLAT REFERENCE</text>
+
+  <!-- 1" tweeter recessed in a dished baffle (signature) -->
+  <circle cx="91" cy="60" r="28" fill="#0d0d16" stroke="url(#s8a)" stroke-width="1.4"/>
+  <circle cx="91" cy="60" r="22" fill="#09090f" stroke="url(#s8b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <circle cx="91" cy="60" r="16" fill="#0a0a12" stroke="url(#s8b)" stroke-width="0.6" stroke-opacity="0.45"/>
+  <g stroke="url(#s8b)" stroke-width="0.5" stroke-opacity="0.35">
+    <circle cx="91" cy="60" r="25"/><circle cx="91" cy="60" r="19"/>
+  </g>
+  <circle cx="91" cy="60" r="10" fill="url(#s8a)" opacity="0.45"/>
+  <circle cx="91" cy="60" r="10" fill="none" stroke="url(#s8a)" stroke-width="1"/>
+  <circle cx="91" cy="60" r="2" fill="url(#s8b)"/>
+  <!-- recess depth hatching -->
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3">
+    <path d="M71 44l5 5"/><path d="M111 44l-5 5"/><path d="M71 76l5-5"/><path d="M111 76l-5-5"/>
+  </g>
+  <text x="91" y="98" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6" text-anchor="middle">1" RECESSED TWEETER</text>
+  <text x="91" y="106" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.4" letter-spacing="0.5" text-anchor="middle" opacity="0.85">DISHED BAFFLE / 30 kHz</text>
+
+  <!-- 8" WHITE CONE woofer (signature) -->
+  <circle cx="91" cy="172" r="54" fill="#09090f" stroke="url(#s8a)" stroke-width="1.6"/>
+  <circle cx="91" cy="172" r="50" stroke="url(#s8b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <g fill="#1b1b2a" stroke="url(#s8b)" stroke-width="0.6">
+    <circle cx="91" cy="123" r="2.2"/><circle cx="126" cy="137" r="2.2"/>
+    <circle cx="140" cy="172" r="2.2"/><circle cx="126" cy="207" r="2.2"/>
+    <circle cx="91" cy="221" r="2.2"/><circle cx="56" cy="207" r="2.2"/>
+    <circle cx="42" cy="172" r="2.2"/><circle cx="56" cy="137" r="2.2"/>
+  </g>
+  <circle cx="91" cy="172" r="44" fill="none" stroke="url(#s8a)" stroke-width="6.5" stroke-opacity="0.35"/>
+  <circle cx="91" cy="172" r="44" fill="none" stroke="url(#s8b)" stroke-width="1" stroke-opacity="0.7"/>
+  <circle cx="91" cy="172" r="40.5" fill="url(#s8cone)" stroke="#ffffff" stroke-width="0.9" stroke-opacity="0.5"/>
+  <g stroke="#ffffff" stroke-width="0.45" stroke-opacity="0.28">
+    <path d="M91 132v80"/><path d="M51 172h80"/>
+    <path d="M63 144l56 56"/><path d="M119 144l-56 56"/>
+  </g>
+  <circle cx="91" cy="172" r="31" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.22"/>
+  <circle cx="91" cy="172" r="22" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.22"/>
+  <circle cx="91" cy="172" r="14" fill="#0d0d16" stroke="url(#s8a)" stroke-width="1.3"/>
+  <circle cx="91" cy="172" r="8.6" fill="#ffffff" fill-opacity="0.18" stroke="url(#s8b)" stroke-width="0.8"/>
+  <circle cx="91" cy="172" r="2.8" fill="url(#s8a)"/>
+  <text x="91" y="234" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="0.8" text-anchor="middle">8" WHITE CONE LF</text>
+
+  <!-- WHITE STRIPE across the baffle (signature) -->
+  <rect x="33" y="240" width="116" height="5" rx="2.5" fill="url(#s8stripe)"/>
+  <rect x="33" y="240" width="116" height="5" rx="2.5" fill="none" stroke="url(#s8b)" stroke-width="0.5" stroke-opacity="0.5"/>
+  <path d="M160 242h16" stroke="url(#s8b)" stroke-width="0.7" stroke-dasharray="2 2" stroke-opacity="0.6"/>
+  <text x="180" y="238" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">WHITE</text>
+  <text x="180" y="246" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">STRIPE</text>
+  <text x="91" y="258" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="middle" opacity="0.85">YAMAHA STUDIO MONITOR</text>
+
+  <!-- REAR PORT behind cabinet -->
+  <ellipse cx="168" cy="160" rx="11" ry="17" fill="url(#s8port)" stroke="url(#s8a)" stroke-width="1.3"/>
+  <ellipse cx="168" cy="160" rx="6.5" ry="11.5" stroke="url(#s8b)" stroke-width="0.7" stroke-opacity="0.5"/>
+  <g stroke="#8b5cf6" stroke-width="0.8" stroke-opacity="0.5" stroke-linecap="round">
+    <path d="M181 152c4 0 4 4 8 4"/><path d="M181 160c4 0 4 4 8 4"/><path d="M181 168c4 0 4 4 8 4"/>
+  </g>
+  <text x="168" y="186" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">REAR PORT</text>
+  <text x="168" y="194" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">BASS REFLEX</text>
+
+  <!-- honest-response callout -->
+  <text x="91" y="276" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">FLAT AND UNFLATTERING</text>
+  <text x="91" y="286" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.8">SHOWS MIX PROBLEMS</text>
+  <text x="91" y="295" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.65">NOT FOR PLEASANT LISTENING</text>
+
+  <!-- REAR PANEL -->
+  <rect x="200" y="20" width="182" height="190" rx="6" fill="#09090f" stroke="url(#s8a)" stroke-width="1.4"/>
+  <text x="291" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="1" text-anchor="middle">REAR PANEL</text>
+
+  <!-- ROOM CONTROL (signature) -->
+  <rect x="208" y="28" width="82" height="70" rx="4" fill="#0a0a12" stroke="url(#s8a)" stroke-width="1.3"/>
+  <text x="249" y="38" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6" text-anchor="middle">ROOM CONTROL</text>
+  <!-- 3-position switch -->
+  <rect x="214" y="44" width="70" height="14" rx="7" fill="#09090f" stroke="url(#s8b)" stroke-width="0.9"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.5">
+    <path d="M237 44v14"/><path d="M261 44v14"/>
+  </g>
+  <rect x="239" y="46" width="20" height="10" rx="5" fill="url(#s8a)" opacity="0.65"/>
+  <circle cx="249" cy="51" r="3" fill="url(#s8b)"/>
+  <g font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3">
+    <text x="216" y="66" fill="#8b5cf6" opacity="0.8">0</text>
+    <text x="249" y="66" fill="#06b6d4" text-anchor="middle">-2</text>
+    <text x="282" y="66" fill="#8b5cf6" text-anchor="end" opacity="0.8">-4 dB</text>
+  </g>
+  <!-- low shelf curve -->
+  <path d="M214 86c10 2 14 4 20 2s12-6 20-6 20 0 30 0" stroke="url(#s8b)" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M214 86h70" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <text x="249" y="94" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">CUTS WALL BOOM</text>
+  <text x="249" y="76" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">LOW SHELF 500 Hz</text>
+
+  <!-- HIGH TRIM (signature) -->
+  <rect x="296" y="28" width="78" height="70" rx="4" fill="#0a0a12" stroke="url(#s8a)" stroke-width="1.3"/>
+  <text x="335" y="38" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6" text-anchor="middle">HIGH TRIM</text>
+  <rect x="302" y="44" width="66" height="14" rx="7" fill="#09090f" stroke="url(#s8b)" stroke-width="0.9"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.5">
+    <path d="M324 44v14"/><path d="M346 44v14"/>
+  </g>
+  <rect x="304" y="46" width="19" height="10" rx="5" fill="url(#s8scr)" stroke="url(#s8b)" stroke-width="0.7"/>
+  <circle cx="313" cy="51" r="3" fill="url(#s8a)"/>
+  <g font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3">
+    <text x="304" y="66" fill="#06b6d4">-2</text>
+    <text x="335" y="66" fill="#8b5cf6" text-anchor="middle" opacity="0.8">0</text>
+    <text x="366" y="66" fill="#8b5cf6" text-anchor="end" opacity="0.8">+2 dB</text>
+  </g>
+  <path d="M302 86c16 0 26-2 36-4s20-4 30-4" stroke="url(#s8b)" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M302 86h66" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <text x="335" y="94" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">TRIMS 2 kHz UP</text>
+  <text x="335" y="76" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">HIGH SHELF</text>
+
+  <!-- XLR + TRS inputs -->
+  <circle cx="222" cy="124" r="12" fill="#0a0a12" stroke="url(#s8a)" stroke-width="1.3"/>
+  <circle cx="222" cy="124" r="7.6" fill="none" stroke="url(#s8b)" stroke-width="0.9"/>
+  <g fill="#8b5cf6">
+    <circle cx="219" cy="122" r="1.2"/><circle cx="225" cy="122" r="1.2"/><circle cx="222" cy="127" r="1.2"/>
+  </g>
+  <text x="222" y="144" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">XLR</text>
+  <text x="222" y="152" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">BALANCED</text>
+  <circle cx="258" cy="124" r="10" fill="#0a0a12" stroke="url(#s8a)" stroke-width="1.3"/>
+  <circle cx="258" cy="124" r="5.4" fill="none" stroke="url(#s8b)" stroke-width="0.9"/>
+  <circle cx="258" cy="124" r="1.8" fill="url(#s8a)"/>
+  <text x="258" y="144" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">TRS</text>
+  <text x="258" y="152" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">BALANCED</text>
+
+  <!-- LEVEL knob -->
+  <circle cx="300" cy="124" r="15" fill="url(#s8knob)" stroke="url(#s8a)" stroke-width="1.5"/>
+  <circle cx="300" cy="124" r="9.4" fill="url(#s8scr)" stroke="url(#s8b)" stroke-width="1"/>
+  <path d="M300 113v-5" stroke="url(#s8b)" stroke-width="1.5" stroke-linecap="round" transform="rotate(-20 300 124)"/>
+  <circle cx="300" cy="124" r="2.8" fill="url(#s8a)"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.5">
+    <path d="M300 107v-3" transform="rotate(-60 300 124)"/>
+    <path d="M300 107v-3" transform="rotate(-20 300 124)"/>
+    <path d="M300 107v-3" transform="rotate(20 300 124)"/>
+    <path d="M300 107v-3" transform="rotate(60 300 124)"/>
+  </g>
+  <text x="300" y="148" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">LEVEL</text>
+  <!-- bi-amp badge -->
+  <rect x="330" y="108" width="44" height="34" rx="3" fill="#0a0a12" stroke="url(#s8b)" stroke-width="0.9"/>
+  <text x="352" y="119" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle">BI-AMP</text>
+  <text x="352" y="127" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">LF 75 W</text>
+  <text x="352" y="136" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">HF 45 W</text>
+
+  <!-- IEC + power + LED -->
+  <rect x="208" y="160" width="24" height="16" rx="2" fill="#0a0a12" stroke="url(#s8a)" stroke-width="1.1"/>
+  <g stroke="url(#s8b)" stroke-width="1.1">
+    <path d="M214 164v8"/><path d="M220 164v8"/><path d="M226 164v8"/>
+  </g>
+  <text x="220" y="186" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="middle">IEC AC IN</text>
+  <rect x="242" y="160" width="22" height="16" rx="8" fill="#0a0a12" stroke="url(#s8a)" stroke-width="1.1"/>
+  <circle cx="257" cy="168" r="4.6" fill="url(#s8b)"/>
+  <text x="253" y="186" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">POWER</text>
+  <circle cx="280" cy="168" r="2.6" fill="url(#s8a)"/>
+  <text x="288" y="170" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">ON</text>
+  <text x="310" y="170" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">MIXING / TRACKING</text>
+  <text x="208" y="202" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">YAMAHA / JAPAN / NS-10 LINEAGE</text>
+
+  <!-- spec plate -->
+  <rect x="200" y="218" width="182" height="70" rx="5" fill="#0a0a12" stroke="url(#s8b)" stroke-width="1"/>
+  <text x="206" y="231" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.1">120 W BI-AMP</text>
+  <text x="206" y="241" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" opacity="0.9">38 Hz - 30 kHz</text>
+  <text x="206" y="250" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">8" LF + 1" HF</text>
+  <path d="M206 255h170" stroke="url(#s8b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <text x="206" y="264" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">ROOM CONTROL / HIGH TRIM</text>
+  <text x="206" y="273" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">REAR PORT / WHITE CONE</text>
+  <text x="206" y="282" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">REFERENCE MONITORING</text>
+  <text x="376" y="231" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1" text-anchor="end">YAMAHA</text>
+  <text x="376" y="243" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.8">HS8 / JP</text>
+  <text x="376" y="282" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.7">45 000 RUB</text>
+</svg>

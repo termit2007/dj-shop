@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Devine Headphone Stand">
+  <defs>
+    <linearGradient id="a20a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="a20b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="a20alu" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.3"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="a20abs" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.028"/>
+    </linearGradient>
+    <radialGradient id="a20mass" cx="0.4" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.14"/>
+    </radialGradient>
+    <linearGradient id="a20pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="a20cup" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.07"/>
+    </linearGradient>
+    <linearGradient id="a20rub" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <text x="200" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6.4" letter-spacing="1.8" text-anchor="middle">HEADPHONE STAND / 28 cm / WEIGHTED BASE</text>
+
+  <!-- HEADPHONES HANGING ON THE HOOK -->
+  <!-- headband arching over the pad -->
+  <path d="M60 78a52 44 0 01104 0" stroke="url(#a20cup)" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M60 78a52 44 0 01104 0" stroke="url(#a20a)" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <path d="M66 80a46 38 0 0192 0" stroke="url(#a20b)" stroke-width="0.7" fill="none" stroke-opacity="0.55"/>
+  <!-- yokes -->
+  <g stroke="url(#a20a)" stroke-width="2" stroke-linecap="round">
+    <path d="M60 78v18"/><path d="M164 78v18"/>
+  </g>
+  <!-- left cup -->
+  <rect x="42" y="94" width="36" height="46" rx="16" fill="url(#a20cup)" stroke="url(#a20a)" stroke-width="1.6"/>
+  <ellipse cx="60" cy="117" rx="12" ry="17" fill="#0a0a12" stroke="url(#a20b)" stroke-width="1"/>
+  <ellipse cx="60" cy="117" rx="7" ry="11" fill="none" stroke="url(#a20b)" stroke-width="0.6" stroke-opacity="0.6"/>
+  <!-- right cup -->
+  <rect x="146" y="94" width="36" height="46" rx="16" fill="url(#a20cup)" stroke="url(#a20a)" stroke-width="1.6"/>
+  <ellipse cx="164" cy="117" rx="12" ry="17" fill="#0a0a12" stroke="url(#a20b)" stroke-width="1"/>
+  <ellipse cx="164" cy="117" rx="7" ry="11" fill="none" stroke="url(#a20b)" stroke-width="0.6" stroke-opacity="0.6"/>
+  <text x="34" y="150" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">PADS</text>
+  <text x="34" y="158" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">KEEP SHAPE</text>
+
+  <!-- WIDE SOFT HOOK UNDER THE HEADBAND -->
+  <path d="M86 56h52a10 10 0 0110 10v6a8 8 0 01-8 8H84a8 8 0 01-8-8v-6a10 10 0 0110-10z" fill="url(#a20pad)" stroke="url(#a20a)" stroke-width="1.6"/>
+  <g stroke="url(#a20b)" stroke-width="0.5" stroke-opacity="0.5">
+    <path d="M94 58v20"/><path d="M106 58v20"/><path d="M118 58v20"/><path d="M130 58v20"/>
+  </g>
+  <!-- hook width callout -->
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.45">
+    <path d="M76 50h72"/><path d="M76 47v6"/><path d="M148 47v6"/>
+  </g>
+  <text x="112" y="44" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">WIDE SOFT HOOK</text>
+  <text x="112" y="35" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">LOAD SPREADS ACROSS THE BAND</text>
+  <!-- load spread arrows -->
+  <g stroke="url(#a20a)" stroke-width="0.8" stroke-opacity="0.7" stroke-linecap="round">
+    <path d="M92 84v6"/><path d="M104 84v6"/><path d="M116 84v6"/><path d="M128 84v6"/><path d="M140 84v6"/>
+  </g>
+
+  <!-- ALUMINIUM COLUMN -->
+  <rect x="104" y="88" width="16" height="130" fill="url(#a20alu)" stroke="url(#a20a)" stroke-width="1.8"/>
+  <g stroke="url(#a20b)" stroke-width="0.5" stroke-opacity="0.4">
+    <path d="M109 92v122"/><path d="M115 92v122"/>
+  </g>
+  <text x="128" y="170" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">ANODISED ALUMINIUM</text>
+  <text x="128" y="179" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">ONE PIECE COLUMN</text>
+
+  <!-- CABLE HOOK ON THE SIDE WITH A COILED LEAD -->
+  <path d="M104 148H88a6 6 0 00-6 6 6 6 0 006 6h4" stroke="url(#a20a)" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <g stroke="url(#a20cup)" stroke-width="4" fill="none">
+    <path d="M70 170a14 9 0 0128 0 14 9 0 01-28 0"/>
+    <path d="M68 180a16 10 0 0132 0 16 10 0 01-32 0"/>
+  </g>
+  <g stroke="url(#a20b)" stroke-width="0.8" fill="none" stroke-opacity="0.7">
+    <path d="M70 170a14 9 0 0128 0 14 9 0 01-28 0"/>
+    <path d="M68 180a16 10 0 0132 0 16 10 0 01-32 0"/>
+  </g>
+  <path d="M92 160c-4 2-6 5-6 8" stroke="url(#a20b)" stroke-width="1" fill="none" stroke-opacity="0.7"/>
+  <text x="62" y="198" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">CABLE HOOK</text>
+  <text x="62" y="207" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">LEAD WINDS UP</text>
+  <text x="62" y="216" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">NOT ON THE DESK</text>
+
+  <!-- HEIGHT SCALE 28 cm -->
+  <path d="M190 56v162" stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.5"/>
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.45">
+    <path d="M184 56h8"/><path d="M186 97h5"/><path d="M184 137h8"/><path d="M186 178h5"/><path d="M184 218h8"/>
+  </g>
+  <g fill="url(#a20a)" opacity="0.8">
+    <path d="M190 56l3 5h-6z"/>
+    <path d="M190 218l3-5h-6z"/>
+  </g>
+  <text x="196" y="135" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1" >28 cm</text>
+  <text x="196" y="145" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">CLEARS THE DESK</text>
+
+  <!-- WEIGHTED BASE -->
+  <ellipse cx="112" cy="226" rx="54" ry="13" fill="url(#a20abs)" stroke="url(#a20a)" stroke-width="2"/>
+  <ellipse cx="112" cy="222" rx="54" ry="13" fill="url(#a20abs)" stroke="url(#a20a)" stroke-width="1.6"/>
+  <ellipse cx="112" cy="222" rx="34" ry="8" fill="none" stroke="url(#a20b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <path d="M58 222v4" stroke="url(#a20a)" stroke-width="1.6"/>
+  <path d="M166 222v4" stroke="url(#a20a)" stroke-width="1.6"/>
+  <!-- base diameter callout -->
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.45">
+    <path d="M58 246h108"/><path d="M58 243v6"/><path d="M166 243v6"/>
+  </g>
+  <text x="112" y="256" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.7" text-anchor="middle">BASE 14 cm</text>
+  <text x="112" y="265" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">ABS SHELL / METAL WEIGHT INSIDE</text>
+
+  <!-- BASE IN SECTION -->
+  <rect x="14" y="228" width="40" height="62" rx="5" fill="#0a0a12" stroke="url(#a20b)" stroke-width="1"/>
+  <text x="20" y="240" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">SECTION</text>
+  <!-- ABS shell -->
+  <path d="M20 248h28v12H20z" fill="url(#a20abs)" stroke="url(#a20a)" stroke-width="1.1"/>
+  <!-- metal weight -->
+  <rect x="24" y="251" width="20" height="7" rx="1" fill="url(#a20mass)" stroke="url(#a20b)" stroke-width="0.8"/>
+  <!-- rubber ring -->
+  <path d="M20 260h28v4H20z" fill="url(#a20rub)" stroke="url(#a20a)" stroke-width="0.9"/>
+  <g font-family="ui-monospace,monospace" font-size="3.6" letter-spacing="0.2" fill="#8b5cf6" opacity="0.85">
+    <text x="20" y="272">ABS</text>
+    <text x="20" y="279">WEIGHT</text>
+    <text x="20" y="286">RUBBER</text>
+  </g>
+
+  <!-- NO SLIDE / NO TIP -->
+  <rect x="200" y="22" width="186" height="72" rx="5" fill="#0a0a12" stroke="url(#a20b)" stroke-width="1"/>
+  <text x="206" y="34" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">LIFT THEM WITH ONE HAND</text>
+  <!-- stand being pulled -->
+  <path d="M232 46v34" stroke="url(#a20alu)" stroke-width="6"/>
+  <path d="M232 46v34" stroke="url(#a20a)" stroke-width="1"/>
+  <path d="M222 46h20" stroke="url(#a20pad)" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="232" cy="82" rx="20" ry="5" fill="url(#a20abs)" stroke="url(#a20a)" stroke-width="1.2"/>
+  <path d="M212 82h40" stroke="url(#a20rub)" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- hand pulling up and sideways -->
+  <path d="M242 44c10-4 16-10 20-16" stroke="url(#a20a)" stroke-width="1" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M260 30l4-6 2 7z" fill="url(#a20a)" opacity="0.85"/>
+  <text x="252" y="56" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">PULL</text>
+  <!-- the base stays put -->
+  <text x="232" y="92" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">BASE STAYS PUT</text>
+  <text x="300" y="50" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">DOES NOT SLIDE</text>
+  <text x="300" y="60" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">DOES NOT TIP</text>
+  <text x="300" y="72" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">0.6 kg OF STAND HOLDS</text>
+  <text x="300" y="81" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">AGAINST A ONE HAND GRAB</text>
+  <g fill="url(#a20a)" opacity="0.8">
+    <circle cx="292" cy="48" r="1.8"/><circle cx="292" cy="58" r="1.8"/>
+  </g>
+
+  <!-- WHY A WIDE HOOK -->
+  <rect x="200" y="102" width="186" height="80" rx="5" fill="#0a0a12" stroke="url(#a20b)" stroke-width="1"/>
+  <text x="206" y="114" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">WHY THE HOOK IS WIDE</text>
+  <!-- bad: narrow edge, drawn struck out -->
+  <g opacity="0.3">
+    <path d="M216 148a26 20 0 0152 0" stroke="#8b5cf6" stroke-width="2.4" fill="none"/>
+    <path d="M238 128h8v6h-8z" fill="#8b5cf6"/>
+    <path d="M238 134l-3 6h14l-3-6z" fill="#8b5cf6"/>
+  </g>
+  <g stroke="url(#a20a)" stroke-width="1.3" stroke-opacity="0.85" stroke-linecap="round">
+    <path d="M218 124l52 28"/><path d="M270 124l-52 28"/>
+  </g>
+  <text x="242" y="162" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">A HOOK OR A DESK EDGE</text>
+  <text x="242" y="170" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">DENTS THE BAND</text>
+  <!-- good: wide pad -->
+  <path d="M300 150a28 22 0 0156 0" stroke="url(#a20cup)" stroke-width="5" fill="none"/>
+  <path d="M300 150a28 22 0 0156 0" stroke="url(#a20a)" stroke-width="1.1" fill="none"/>
+  <path d="M312 126h32a6 6 0 016 6v4a5 5 0 01-5 5h-34a5 5 0 01-5-5v-4a6 6 0 016-6z" fill="url(#a20pad)" stroke="url(#a20a)" stroke-width="1.2"/>
+  <g stroke="url(#a20b)" stroke-width="0.5" stroke-opacity="0.5">
+    <path d="M320 127v14"/><path d="M328 127v14"/><path d="M336 127v14"/><path d="M344 127v14"/>
+  </g>
+  <g stroke="url(#a20a)" stroke-width="0.7" stroke-opacity="0.7" stroke-linecap="round">
+    <path d="M318 142v5"/><path d="M328 142v5"/><path d="M338 142v5"/><path d="M348 142v5"/>
+  </g>
+  <text x="328" y="162" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">SOFT PAD / NO DENT</text>
+  <text x="328" y="170" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">HINGES STAY TRUE</text>
+  <text x="293" y="178" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.6">OVER LONG STORAGE</text>
+
+  <!-- FITS -->
+  <rect x="200" y="190" width="186" height="50" rx="5" fill="#0a0a12" stroke="url(#a20b)" stroke-width="1"/>
+  <text x="206" y="202" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">FITS</text>
+  <g font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" fill="#8b5cf6" opacity="0.88">
+    <text x="232" y="202">PIONEER DJ HDJ-X</text>
+    <text x="232" y="212">SENNHEISER HD 25</text>
+    <text x="232" y="222">AUDIO-TECHNICA ATH-M50x</text>
+    <text x="232" y="232">BEYERDYNAMIC DT SERIES</text>
+  </g>
+  <g fill="url(#a20a)" opacity="0.8">
+    <circle cx="352" cy="199" r="1.8"/><circle cx="352" cy="209" r="1.8"/>
+    <circle cx="352" cy="219" r="1.8"/><circle cx="352" cy="229" r="1.8"/>
+  </g>
+  <text x="380" y="202" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end" opacity="0.7">ALL FULL-SIZE</text>
+
+  <!-- SPEC PLATE -->
+  <rect x="200" y="248" width="186" height="42" rx="5" fill="#0a0a12" stroke="url(#a20b)" stroke-width="1"/>
+  <text x="206" y="260" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="0.8">28 cm / BASE 14 cm / 0.6 kg</text>
+  <text x="206" y="270" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">ALUMINIUM + ABS / RUBBER RING</text>
+  <text x="206" y="279" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.75">STUDIO / DJ DESK / HOME</text>
+  <text x="206" y="288" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">DEVINE / NL / 2 000 RUB</text>
+  <text x="380" y="262" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.1" text-anchor="end">DEVINE</text>
+  <text x="380" y="274" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.8">HEADPHONE STAND</text>
+</svg>

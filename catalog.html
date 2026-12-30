@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DJ SHOP — Каталог оборудования</title>
+  <meta name="description" content="Каталог DJ SHOP: 80 позиций в семи категориях — микшеры, контроллеры, наушники, вертушки, акустика, сабвуферы и аксессуары. Фильтры по категории, производителю и цене.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">DJ<span class="logo__accent">SHOP</span></a>
+
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a class="nav__link" href="index.html">Главная<span class="en">Home</span></a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link nav__link--active" href="catalog.html" aria-current="page">Каталог<span class="en">Catalog</span></a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="delivery.html">Доставка<span class="en">Delivery</span></a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="about.html">О магазине<span class="en">About</span></a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="contacts.html">Контакты<span class="en">Contacts</span></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="container">
+      <h1 class="page-title">Каталог<span class="en">Catalog</span></h1>
+
+      <!-- Фильтры -->
+      <form class="filters" data-filters>
+        <div class="filters__group">
+          <label class="filters__label" for="filter-category">
+            Категория<span class="en">Category</span>
+          </label>
+          <select class="filters__select" id="filter-category" data-filter-category>
+            <option value="">Все категории / All categories</option>
+            <option value="mixers">Микшеры / Mixers</option>
+            <option value="controllers">DJ-контроллеры / DJ Controllers</option>
+            <option value="headphones">Наушники / Headphones</option>
+            <option value="turntables">Виниловые вертушки / Turntables</option>
+            <option value="speakers">Акустика / Speakers</option>
+            <option value="subwoofers">Сабвуферы / Subwoofers</option>
+            <option value="accessories">Аксессуары / Accessories</option>
+          </select>
+        </div>
+
+        <div class="filters__group">
+          <label class="filters__label" for="filter-manufacturer">
+            Производитель<span class="en">Manufacturer</span>
+          </label>
+          <select class="filters__select" id="filter-manufacturer" data-filter-manufacturer>
+            <option value="">Все производители / All manufacturers</option>
+          </select>
+        </div>
+
+        <div class="filters__group">
+          <span class="filters__label" id="filter-price-label">
+            Цена, ₽<span class="en">Price, RUB</span>
+          </span>
+          <div class="filters__range" role="group" aria-labelledby="filter-price-label">
+            <input
+              class="filters__input"
+              type="number"
+              inputmode="numeric"
+              min="0"
+              step="100"
+              placeholder="от / from"
+              aria-label="Цена от / Price from"
+              data-filter-price-min>
+            <span class="filters__dash" aria-hidden="true">—</span>
+            <input
+              class="filters__input"
+              type="number"
+              inputmode="numeric"
+              min="0"
+              step="100"
+              placeholder="до / to"
+              aria-label="Цена до / Price to"
+              data-filter-price-max>
+          </div>
+        </div>
+
+        <div class="filters__group">
+          <button class="btn btn--ghost" type="button" data-filter-reset>
+            Сбросить фильтры<span class="en">Reset filters</span>
+          </button>
+        </div>
+      </form>
+
+      <!-- Счётчик -->
+      <p class="products__count" data-products-count aria-live="polite"></p>
+
+      <!-- Сетка товаров -->
+      <div class="products">
+        <div class="grid" data-products></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© 2026 DJ SHOP</p>
+      <nav class="footer__nav">
+        <ul class="footer__list">
+          <li><a class="footer__link" href="index.html">Главная<span class="en">Home</span></a></li>
+          <li><a class="footer__link" href="catalog.html">Каталог<span class="en">Catalog</span></a></li>
+          <li><a class="footer__link" href="delivery.html">Доставка<span class="en">Delivery</span></a></li>
+          <li><a class="footer__link" href="about.html">О магазине<span class="en">About</span></a></li>
+          <li><a class="footer__link" href="contacts.html">Контакты<span class="en">Contacts</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Модальное окно товара -->
+  <div class="modal" data-modal role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__dialog" data-modal-dialog>
+      <button class="modal__close" type="button" aria-label="Закрыть / Close" data-modal-close>&times;</button>
+      <div data-modal-content></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

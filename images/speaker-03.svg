@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="RCF ART 912-A">
+  <defs>
+    <linearGradient id="s3a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="s3b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="s3body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.025"/>
+    </linearGradient>
+    <linearGradient id="s3knob" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2a"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="s3scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="s3cone" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.05"/>
+    </radialGradient>
+    <linearGradient id="s3phase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- POLYPROPYLENE MOULDED ENCLOSURE: rounded shell with moulded ribs -->
+  <path d="M42 20h100a14 14 0 0114 14v202a14 14 0 01-14 14H42a14 14 0 01-14-14V34a14 14 0 0114-14z" fill="url(#s3body)" stroke="url(#s3a)" stroke-width="2"/>
+  <path d="M46 25h92a10 10 0 0110 10v200a10 10 0 01-10 10H46a10 10 0 01-10-10V35a10 10 0 0110-10z" stroke="url(#s3b)" stroke-width="0.8" stroke-opacity="0.5"/>
+  <path d="M50 30h84a7 7 0 017 7v196a7 7 0 01-7 7H50a7 7 0 01-7-7V37a7 7 0 017-7z" stroke="url(#s3b)" stroke-width="0.5" stroke-opacity="0.28"/>
+  <text x="92" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.6" text-anchor="middle">ART 912-A / 2-WAY</text>
+
+  <!-- moulded shell callout -->
+  <path d="M156 60h18" stroke="url(#s3b)" stroke-width="0.7" stroke-dasharray="2 2" stroke-opacity="0.6"/>
+  <text x="178" y="56" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">MOULDED</text>
+  <text x="178" y="64" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">POLYPROPYLENE</text>
+  <text x="178" y="72" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">18 kg ONLY</text>
+
+  <!-- grille -->
+  <g stroke="#8b5cf6" stroke-width="0.4" stroke-opacity="0.2">
+    <path d="M38 46h108"/><path d="M38 60h108"/><path d="M36 74h112"/><path d="M36 88h112"/>
+    <path d="M36 102h112"/><path d="M36 116h112"/><path d="M36 130h112"/><path d="M36 144h112"/>
+    <path d="M36 158h112"/><path d="M36 172h112"/><path d="M36 186h112"/><path d="M38 200h108"/>
+    <path d="M38 214h108"/>
+  </g>
+
+  <!-- 1" compression driver on 100x60 horn -->
+  <path d="M56 36h72l-17 36H73z" fill="url(#s3scr)" stroke="url(#s3a)" stroke-width="1.3"/>
+  <path d="M64 42h56l-13 24H77z" stroke="url(#s3b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <g stroke="url(#s3b)" stroke-width="0.6" stroke-opacity="0.45">
+    <path d="M80 42l-7 30"/><path d="M104 42l7 30"/>
+  </g>
+  <ellipse cx="92" cy="54" rx="12" ry="8.5" fill="#0a0a12" stroke="url(#s3a)" stroke-width="1.1"/>
+  <ellipse cx="92" cy="54" rx="6" ry="4.2" fill="url(#s3a)" opacity="0.55"/>
+  <circle cx="92" cy="54" r="1.7" fill="url(#s3b)"/>
+  <text x="92" y="82" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6" text-anchor="middle">1" HF / 100 x 60 DEG</text>
+
+  <!-- 12" woofer with 2.5" voice coil -->
+  <circle cx="92" cy="156" r="52" fill="#09090f" stroke="url(#s3a)" stroke-width="1.6"/>
+  <circle cx="92" cy="156" r="48" stroke="url(#s3b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <g fill="#1b1b2a" stroke="url(#s3b)" stroke-width="0.6">
+    <circle cx="92" cy="109" r="2.2"/><circle cx="125" cy="123" r="2.2"/>
+    <circle cx="139" cy="156" r="2.2"/><circle cx="125" cy="189" r="2.2"/>
+    <circle cx="92" cy="203" r="2.2"/><circle cx="59" cy="189" r="2.2"/>
+    <circle cx="45" cy="156" r="2.2"/><circle cx="59" cy="123" r="2.2"/>
+  </g>
+  <circle cx="92" cy="156" r="43" fill="none" stroke="url(#s3a)" stroke-width="6.5" stroke-opacity="0.35"/>
+  <circle cx="92" cy="156" r="43" fill="none" stroke="url(#s3b)" stroke-width="1" stroke-opacity="0.7"/>
+  <circle cx="92" cy="156" r="39.5" fill="url(#s3cone)" stroke="url(#s3b)" stroke-width="0.8"/>
+  <g stroke="#06b6d4" stroke-width="0.5" stroke-opacity="0.28">
+    <path d="M92 117v78"/><path d="M53 156h78"/>
+    <path d="M64 128l56 56"/><path d="M120 128l-56 56"/>
+  </g>
+  <circle cx="92" cy="156" r="30" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <circle cx="92" cy="156" r="21" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <circle cx="92" cy="156" r="14" fill="#0d0d16" stroke="url(#s3a)" stroke-width="1.3"/>
+  <circle cx="92" cy="156" r="8.6" fill="url(#s3scr)" stroke="url(#s3b)" stroke-width="0.8"/>
+  <circle cx="92" cy="156" r="2.8" fill="url(#s3a)"/>
+  <text x="92" y="222" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="0.8" text-anchor="middle">12" LF WOOFER</text>
+  <text x="92" y="230" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.4" letter-spacing="0.5" text-anchor="middle" opacity="0.8">2.5" VOICE COIL</text>
+  <text x="92" y="238" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.8">131 dB MAX SPL</text>
+
+  <!-- integrated moulded handle -->
+  <path d="M150 112a9 9 0 019 9v28a9 9 0 01-9 9z" fill="#0a0a12" stroke="url(#s3a)" stroke-width="1.2"/>
+  <path d="M152 122v26" stroke="url(#s3b)" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.8"/>
+  <text x="178" y="134" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">INTEGRATED</text>
+  <text x="178" y="142" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">SIDE HANDLE</text>
+  <!-- pole socket + rigging -->
+  <circle cx="92" cy="252" r="6" fill="#0a0a12" stroke="url(#s3a)" stroke-width="1"/>
+  <circle cx="92" cy="252" r="2.4" fill="url(#s3a)"/>
+  <text x="92" y="266" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">35 mm POLE SOCKET</text>
+  <g fill="#0a0a12" stroke="url(#s3b)" stroke-width="0.7">
+    <circle cx="44" cy="252" r="3"/><circle cx="140" cy="252" r="3"/>
+    <circle cx="156" cy="88" r="3"/><circle cx="156" cy="176" r="3"/>
+  </g>
+  <text x="92" y="280" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.8">M10 FLY POINTS</text>
+  <text x="92" y="290" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">CLUB / STAGE / REHEARSAL</text>
+
+  <!-- REAR PANEL -->
+  <rect x="196" y="20" width="186" height="196" rx="6" fill="#09090f" stroke="url(#s3a)" stroke-width="1.4"/>
+  <text x="289" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="1" text-anchor="middle">REAR PANEL / DSP</text>
+
+  <!-- FiRPHASE (signature) -->
+  <rect x="204" y="28" width="170" height="58" rx="4" fill="#0a0a12" stroke="url(#s3a)" stroke-width="1.3"/>
+  <text x="210" y="38" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.2" letter-spacing="0.9">FiRPHASE</text>
+  <text x="210" y="46" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.4" opacity="0.8">FIR PHASE ALIGNMENT</text>
+  <!-- phase: smeared before, aligned after -->
+  <text x="210" y="58" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">OFF</text>
+  <g stroke="#8b5cf6" stroke-width="0.9" stroke-opacity="0.45">
+    <path d="M226 58c4-6 8 6 12 0s8 6 12 0s8 6 12 0"/>
+    <path d="M226 62c5-7 9 7 13 1s7 7 11 1s9 7 13 1"/>
+  </g>
+  <text x="210" y="74" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3">ON</text>
+  <path d="M226 74c4-7 8 7 12 0s8 7 12 0s8 7 12 0" stroke="url(#s3phase)" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M226 74c4-7 8 7 12 0s8 7 12 0s8 7 12 0" stroke="url(#s3phase)" stroke-width="1.3" stroke-linecap="round" transform="translate(0 4)"/>
+  <path d="M278 36v44" stroke="url(#s3b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <text x="284" y="42" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">FLAT PHASE</text>
+  <text x="284" y="50" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">TIGHT TRANSIENTS</text>
+  <text x="284" y="58" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.8">OPEN MIDRANGE</text>
+  <rect x="284" y="64" width="40" height="10" rx="2.5" fill="url(#s3scr)" stroke="url(#s3a)" stroke-width="0.9"/>
+  <text x="304" y="71" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle">ENABLED</text>
+
+  <!-- combo input + line input (internally mixed) -->
+  <circle cx="218" cy="110" r="11" fill="#0a0a12" stroke="url(#s3a)" stroke-width="1.3"/>
+  <circle cx="218" cy="110" r="7" fill="none" stroke="url(#s3b)" stroke-width="0.9"/>
+  <g fill="#8b5cf6">
+    <circle cx="215" cy="108" r="1.2"/><circle cx="221" cy="108" r="1.2"/><circle cx="218" cy="113" r="1.2"/>
+  </g>
+  <circle cx="218" cy="110" r="3.2" fill="none" stroke="url(#s3a)" stroke-width="0.7"/>
+  <text x="218" y="128" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">XLR/TRS</text>
+  <circle cx="250" cy="110" r="11" fill="#0a0a12" stroke="url(#s3a)" stroke-width="1.3"/>
+  <circle cx="250" cy="110" r="7" fill="none" stroke="url(#s3b)" stroke-width="0.9"/>
+  <g fill="#06b6d4">
+    <circle cx="247" cy="108" r="1.2"/><circle cx="253" cy="108" r="1.2"/><circle cx="250" cy="113" r="1.2"/>
+  </g>
+  <text x="250" y="128" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">LINE IN</text>
+  <!-- internal mixer arrows -->
+  <path d="M218 134v6h32v-6" stroke="url(#s3b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <path d="M234 140v6" stroke="url(#s3a)" stroke-width="1" stroke-linecap="round"/>
+  <text x="234" y="153" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">MIXED INSIDE</text>
+  <!-- gain knobs -->
+  <circle cx="288" cy="110" r="11" fill="url(#s3knob)" stroke="url(#s3a)" stroke-width="1.3"/>
+  <path d="M288 101v-4.5" stroke="url(#s3b)" stroke-width="1.4" stroke-linecap="round" transform="rotate(-38 288 110)"/>
+  <circle cx="320" cy="110" r="11" fill="url(#s3knob)" stroke="url(#s3a)" stroke-width="1.3"/>
+  <path d="M320 101v-4.5" stroke="url(#s3b)" stroke-width="1.4" stroke-linecap="round" transform="rotate(28 320 110)"/>
+  <g stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.5">
+    <path d="M288 96v-2.5" transform="rotate(-55 288 110)"/>
+    <path d="M288 96v-2.5"/>
+    <path d="M288 96v-2.5" transform="rotate(55 288 110)"/>
+    <path d="M320 96v-2.5" transform="rotate(-55 320 110)"/>
+    <path d="M320 96v-2.5"/>
+    <path d="M320 96v-2.5" transform="rotate(55 320 110)"/>
+  </g>
+  <text x="288" y="128" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">GAIN 1</text>
+  <text x="320" y="128" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">GAIN 2</text>
+  <!-- thru out -->
+  <circle cx="352" cy="110" r="11" fill="#0a0a12" stroke="url(#s3b)" stroke-width="1.2"/>
+  <circle cx="352" cy="110" r="7" fill="none" stroke="url(#s3a)" stroke-width="0.9"/>
+  <g fill="#8b5cf6" opacity="0.85">
+    <circle cx="349" cy="108" r="1.2"/><circle cx="355" cy="108" r="1.2"/><circle cx="352" cy="113" r="1.2"/>
+  </g>
+  <text x="352" y="128" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">THRU</text>
+
+  <!-- 2-band EQ -->
+  <rect x="268" y="138" width="106" height="36" rx="4" fill="#0a0a12" stroke="url(#s3b)" stroke-width="1"/>
+  <text x="274" y="148" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">2-BAND EQ</text>
+  <circle cx="294" cy="160" r="8" fill="url(#s3knob)" stroke="url(#s3a)" stroke-width="1.1"/>
+  <path d="M294 154v-4" stroke="url(#s3b)" stroke-width="1.2" stroke-linecap="round" transform="rotate(-30 294 160)"/>
+  <circle cx="320" cy="160" r="8" fill="url(#s3knob)" stroke="url(#s3a)" stroke-width="1.1"/>
+  <path d="M320 154v-4" stroke="url(#s3b)" stroke-width="1.2" stroke-linecap="round" transform="rotate(20 320 160)"/>
+  <text x="294" y="172" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">LOW</text>
+  <text x="320" y="172" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">HIGH</text>
+  <text x="352" y="158" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle">RMS</text>
+  <text x="352" y="166" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">LIMIT</text>
+
+  <!-- protection: current + thermal -->
+  <rect x="204" y="162" width="56" height="44" rx="4" fill="#0a0a12" stroke="url(#s3a)" stroke-width="1.1"/>
+  <text x="232" y="172" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">DSP GUARD</text>
+  <path d="M230 178l-5 9h5l-2 8 7-10h-5z" fill="url(#s3a)" opacity="0.8"/>
+  <text x="248" y="184" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.85">I LIM</text>
+  <path d="M212 192h4v8h-4z" fill="none" stroke="url(#s3b)" stroke-width="0.9"/>
+  <path d="M214 192v-6" stroke="url(#s3b)" stroke-width="0.9"/>
+  <circle cx="214" cy="201" r="2.4" fill="url(#s3b)"/>
+  <text x="248" y="198" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.85">THERMAL</text>
+
+  <!-- IEC + power + LEDs -->
+  <rect x="268" y="182" width="24" height="16" rx="2" fill="#0a0a12" stroke="url(#s3a)" stroke-width="1.1"/>
+  <g stroke="url(#s3b)" stroke-width="1.1">
+    <path d="M274 186v8"/><path d="M280 186v8"/><path d="M286 186v8"/>
+  </g>
+  <text x="280" y="208" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="middle">IEC AC IN</text>
+  <rect x="302" y="182" width="22" height="16" rx="8" fill="#0a0a12" stroke="url(#s3a)" stroke-width="1.1"/>
+  <circle cx="317" cy="190" r="4.6" fill="url(#s3b)"/>
+  <circle cx="340" cy="186" r="2.6" fill="url(#s3a)"/>
+  <circle cx="340" cy="196" r="2.6" fill="#0a0a12" stroke="url(#s3b)" stroke-width="0.8"/>
+  <text x="348" y="188" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3">SIG</text>
+  <text x="348" y="198" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">LIM</text>
+  <text x="313" y="208" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">POWER</text>
+
+  <!-- spec plate -->
+  <rect x="196" y="224" width="186" height="64" rx="5" fill="#0a0a12" stroke="url(#s3b)" stroke-width="1"/>
+  <text x="202" y="237" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.1">2100 W PEAK</text>
+  <text x="202" y="247" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" opacity="0.9">50 Hz - 20 kHz</text>
+  <text x="202" y="256" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">12" LF + 1" HF</text>
+  <path d="M202 261h174" stroke="url(#s3b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <text x="202" y="270" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">POLYPROPYLENE / 18 kg</text>
+  <text x="202" y="279" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">FiRPHASE DSP</text>
+  <text x="376" y="237" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6.5" letter-spacing="1.4" text-anchor="end">RCF</text>
+  <text x="376" y="249" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.8">ART 912-A / IT</text>
+  <text x="376" y="279" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.7">79 000 RUB</text>
+</svg>

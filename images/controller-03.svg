@@ -1,0 +1,486 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Native Instruments Traktor Kontrol S4 MK3">
+  <defs>
+    <linearGradient id="c3a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="c3b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="c3body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="c3knob" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2a"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="c3scr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="c3jog" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.04"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Корпус -->
+  <rect x="8" y="14" width="384" height="274" rx="12" fill="url(#c3body)" stroke="url(#c3a)" stroke-width="2"/>
+  <rect x="13" y="19" width="374" height="264" rx="9" stroke="#06b6d4" stroke-width="0.7" stroke-opacity="0.2"/>
+  <g fill="#8b5cf6" fill-opacity="0.5">
+    <circle cx="19" cy="25" r="1.6"/><circle cx="381" cy="25" r="1.6"/>
+    <circle cx="19" cy="277" r="1.6"/><circle cx="381" cy="277" r="1.6"/>
+  </g>
+
+  <!-- Задняя панель -->
+  <rect x="18" y="22" width="364" height="28" rx="4" fill="#0a0a12" stroke="url(#c3b)" stroke-width="1.1"/>
+  <g font-family="monospace" font-size="4" fill="#8b5cf6" opacity="0.8">
+    <text x="26" y="29">MASTER XLR</text>
+    <text x="64" y="29">MASTER RCA</text>
+    <text x="104" y="29">BOOTH</text>
+    <text x="136" y="29">CH C / D LINE · PHONO</text>
+    <text x="222" y="29">GND</text>
+    <text x="238" y="29">MIC</text>
+    <text x="262" y="29">USB-B</text>
+    <text x="296" y="29">AUX IN</text>
+    <text x="330" y="29">PWR</text>
+    <text x="356" y="29">AC</text>
+  </g>
+  <!-- Балансный мастер-выход -->
+  <g>
+    <circle cx="32" cy="40" r="6.4" fill="#0d0d16" stroke="url(#c3a)" stroke-width="1.2"/>
+    <g fill="#06b6d4" opacity="0.85"><circle cx="29.9" cy="41.4" r="1.1"/><circle cx="34.1" cy="41.4" r="1.1"/><circle cx="32" cy="37.5" r="1.1"/></g>
+    <circle cx="48" cy="40" r="6.4" fill="#0d0d16" stroke="url(#c3a)" stroke-width="1.2"/>
+    <g fill="#06b6d4" opacity="0.85"><circle cx="45.9" cy="41.4" r="1.1"/><circle cx="50.1" cy="41.4" r="1.1"/><circle cx="48" cy="37.5" r="1.1"/></g>
+  </g>
+  <!-- Небалансный мастер и мониторы -->
+  <g fill="#0d0d16" stroke="url(#c3b)" stroke-width="0.85">
+    <circle cx="68" cy="36" r="3.1"/><circle cx="68" cy="45" r="3.1"/>
+    <circle cx="80" cy="36" r="3.1"/><circle cx="80" cy="45" r="3.1"/>
+    <circle cx="92" cy="36" r="3.1"/><circle cx="92" cy="45" r="3.1"/>
+    <circle cx="110" cy="36" r="3.1"/><circle cx="110" cy="45" r="3.1"/>
+    <circle cx="122" cy="36" r="3.1"/><circle cx="122" cy="45" r="3.1"/>
+  </g>
+  <g fill="#8b5cf6" opacity="0.7">
+    <circle cx="68" cy="36" r="0.9"/><circle cx="80" cy="36" r="0.9"/><circle cx="92" cy="36" r="0.9"/>
+    <circle cx="110" cy="36" r="0.9"/><circle cx="122" cy="36" r="0.9"/>
+  </g>
+  <g fill="#06b6d4" opacity="0.7">
+    <circle cx="68" cy="45" r="0.9"/><circle cx="80" cy="45" r="0.9"/><circle cx="92" cy="45" r="0.9"/>
+    <circle cx="110" cy="45" r="0.9"/><circle cx="122" cy="45" r="0.9"/>
+  </g>
+  <!-- Входы каналов C и D: линия и фонокорректор -->
+  <g fill="#0d0d16" stroke="url(#c3b)" stroke-width="0.85">
+    <circle cx="142" cy="36" r="3.1"/><circle cx="142" cy="45" r="3.1"/>
+    <circle cx="154" cy="36" r="3.1"/><circle cx="154" cy="45" r="3.1"/>
+    <circle cx="166" cy="36" r="3.1"/><circle cx="166" cy="45" r="3.1"/>
+    <circle cx="178" cy="36" r="3.1"/><circle cx="178" cy="45" r="3.1"/>
+    <circle cx="190" cy="36" r="3.1"/><circle cx="190" cy="45" r="3.1"/>
+    <circle cx="202" cy="36" r="3.1"/><circle cx="202" cy="45" r="3.1"/>
+    <circle cx="214" cy="36" r="3.1"/><circle cx="214" cy="45" r="3.1"/>
+  </g>
+  <g fill="#8b5cf6" opacity="0.7">
+    <circle cx="142" cy="36" r="0.9"/><circle cx="154" cy="36" r="0.9"/><circle cx="166" cy="36" r="0.9"/><circle cx="178" cy="36" r="0.9"/>
+    <circle cx="190" cy="36" r="0.9"/><circle cx="202" cy="36" r="0.9"/><circle cx="214" cy="36" r="0.9"/>
+  </g>
+  <g fill="#06b6d4" opacity="0.7">
+    <circle cx="142" cy="45" r="0.9"/><circle cx="154" cy="45" r="0.9"/><circle cx="166" cy="45" r="0.9"/><circle cx="178" cy="45" r="0.9"/>
+    <circle cx="190" cy="45" r="0.9"/><circle cx="202" cy="45" r="0.9"/><circle cx="214" cy="45" r="0.9"/>
+  </g>
+  <circle cx="228" cy="40" r="3.6" fill="#0d0d16" stroke="url(#c3a)" stroke-width="1"/>
+  <path d="M224.6 44.4l6.8-8.8" stroke="#8b5cf6" stroke-width="0.8" opacity="0.6"/>
+  <circle cx="244" cy="40" r="5.4" fill="#0d0d16" stroke="url(#c3a)" stroke-width="1.2"/>
+  <circle cx="244" cy="40" r="2.2" fill="#09090f" stroke="#8b5cf6" stroke-width="0.8" stroke-opacity="0.7"/>
+  <!-- Звуковая карта 24 бита / 96 кГц -->
+  <rect x="264" y="34" width="16" height="12" rx="1.5" fill="#0d0d16" stroke="url(#c3b)" stroke-width="1"/>
+  <g stroke="#06b6d4" stroke-width="0.7" opacity="0.5"><path d="M267 38h10M267 42h10"/></g>
+  <g fill="#0d0d16" stroke="url(#c3b)" stroke-width="0.85">
+    <circle cx="300" cy="36" r="3.1"/><circle cx="300" cy="45" r="3.1"/>
+    <circle cx="312" cy="36" r="3.1"/><circle cx="312" cy="45" r="3.1"/>
+  </g>
+  <g fill="#06b6d4" opacity="0.6">
+    <circle cx="300" cy="36" r="0.9"/><circle cx="312" cy="36" r="0.9"/>
+    <circle cx="300" cy="45" r="0.9"/><circle cx="312" cy="45" r="0.9"/>
+  </g>
+  <rect x="332" y="35" width="16" height="10" rx="2" fill="#0d0d16" stroke="url(#c3a)" stroke-width="0.9"/>
+  <rect x="334" y="37" width="6" height="6" rx="1.5" fill="url(#c3a)"/>
+  <rect x="354" y="33" width="20" height="14" rx="2" fill="#0d0d16" stroke="url(#c3a)" stroke-width="1.1"/>
+  <g stroke="#8b5cf6" stroke-width="1" opacity="0.6"><path d="M359 37v6M364 37v6M369 37v6"/></g>
+
+  <!-- Левый светодиодный дисплей над декой -->
+  <rect x="18" y="56" width="104" height="40" rx="4" fill="url(#c3scr)" stroke="url(#c3a)" stroke-width="1.3"/>
+  <text x="22" y="64" fill="#8b5cf6" font-family="monospace" font-size="4" opacity="0.9">DECK A</text>
+  <text x="100" y="64" fill="#06b6d4" font-family="monospace" font-size="4" opacity="0.85">SYNC</text>
+  <text x="22" y="76" fill="#06b6d4" font-family="monospace" font-size="8">128.0</text>
+  <text x="60" y="76" fill="#8b5cf6" font-family="monospace" font-size="4.5" opacity="0.9">BPM · KEY 8A</text>
+  <text x="60" y="83" fill="#06b6d4" font-family="monospace" font-size="4" opacity="0.85">+2.4% · 02:41</text>
+  <!-- Полоса положения в треке -->
+  <rect x="22" y="87" width="96" height="4" rx="2" fill="#8b5cf6" opacity="0.2"/>
+  <rect x="22" y="87" width="54" height="4" rx="2" fill="#06b6d4" opacity="0.9"/>
+  <g fill="#8b5cf6" opacity="0.85">
+    <rect x="40" y="86" width="1.6" height="6" rx="0.8"/>
+    <rect x="68" y="86" width="1.6" height="6" rx="0.8"/>
+    <rect x="96" y="86" width="1.6" height="6" rx="0.8"/>
+  </g>
+
+  <!-- Правый светодиодный дисплей над декой -->
+  <rect x="278" y="56" width="104" height="40" rx="4" fill="url(#c3scr)" stroke="url(#c3b)" stroke-width="1.3"/>
+  <text x="282" y="64" fill="#06b6d4" font-family="monospace" font-size="4" opacity="0.9">DECK B</text>
+  <text x="358" y="64" fill="#8b5cf6" font-family="monospace" font-size="4" opacity="0.85">SYNC</text>
+  <text x="282" y="76" fill="#8b5cf6" font-family="monospace" font-size="8">126.0</text>
+  <text x="320" y="76" fill="#06b6d4" font-family="monospace" font-size="4.5" opacity="0.9">BPM · KEY 5A</text>
+  <text x="320" y="83" fill="#8b5cf6" font-family="monospace" font-size="4" opacity="0.85">-1.6% · 01:08</text>
+  <rect x="282" y="87" width="96" height="4" rx="2" fill="#06b6d4" opacity="0.2"/>
+  <rect x="282" y="87" width="32" height="4" rx="2" fill="#8b5cf6" opacity="0.9"/>
+  <g fill="#06b6d4" opacity="0.85">
+    <rect x="300" y="86" width="1.6" height="6" rx="0.8"/>
+    <rect x="328" y="86" width="1.6" height="6" rx="0.8"/>
+    <rect x="356" y="86" width="1.6" height="6" rx="0.8"/>
+  </g>
+
+  <!-- Логотип и мониторная секция по центру сверху -->
+  <text x="132" y="66" fill="#06b6d4" font-family="monospace" font-size="8">KONTROL S4</text>
+  <text x="132" y="74" fill="#8b5cf6" font-family="monospace" font-size="4" opacity="0.9">NATIVE INSTRUMENTS · MK3</text>
+  <text x="132" y="82" fill="#06b6d4" font-family="monospace" font-size="4" opacity="0.85">24 bit / 96 kHz SOUNDCARD</text>
+  <!-- Мастер-индикатор -->
+  <g fill="#06b6d4">
+    <rect x="212" y="60" width="8" height="4" rx="1" opacity="0.9"/>
+    <rect x="222" y="60" width="8" height="4" rx="1" opacity="0.9"/>
+    <rect x="232" y="60" width="8" height="4" rx="1" opacity="0.9"/>
+    <rect x="242" y="60" width="8" height="4" rx="1" opacity="0.3"/>
+    <rect x="212" y="66" width="8" height="4" rx="1" opacity="0.9"/>
+    <rect x="222" y="66" width="8" height="4" rx="1" opacity="0.9"/>
+    <rect x="232" y="66" width="8" height="4" rx="1" opacity="0.3"/>
+    <rect x="242" y="66" width="8" height="4" rx="1" opacity="0.3"/>
+  </g>
+  <g fill="#8b5cf6">
+    <rect x="252" y="60" width="8" height="4" rx="1" opacity="0.25"/>
+    <rect x="262" y="60" width="8" height="4" rx="1" opacity="0.2"/>
+    <rect x="252" y="66" width="8" height="4" rx="1" opacity="0.2"/>
+    <rect x="262" y="66" width="8" height="4" rx="1" opacity="0.2"/>
+  </g>
+  <g font-family="monospace" font-size="3.5" fill="#8b5cf6" opacity="0.7">
+    <text x="205" y="63">L</text>
+    <text x="205" y="69">R</text>
+  </g>
+  <circle cx="218" cy="84" r="8" fill="url(#c3knob)" stroke="url(#c3a)" stroke-width="1.4"/>
+  <path transform="rotate(40 218 84)" d="M218 81v-4.5" stroke="#06b6d4" stroke-width="1.7" stroke-linecap="round"/>
+  <circle cx="240" cy="84" r="7.5" fill="url(#c3knob)" stroke="url(#c3b)" stroke-width="1.3"/>
+  <path transform="rotate(-30 240 84)" d="M240 81v-4.5" stroke="#8b5cf6" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="262" cy="84" r="5.6" fill="#0d0d16" stroke="url(#c3b)" stroke-width="1.2"/>
+  <circle cx="262" cy="84" r="2.4" fill="#09090f" stroke="#8b5cf6" stroke-width="0.8" stroke-opacity="0.7"/>
+  <g font-family="monospace" font-size="3.5" fill="#06b6d4" opacity="0.85">
+    <text x="208" y="96">MASTER</text>
+    <text x="232" y="96">CUE</text>
+    <text x="254" y="96">6.3</text>
+  </g>
+
+  <!-- Подписи рядов микшера -->
+  <g font-family="monospace" font-size="4.5" fill="#06b6d4" opacity="0.85" text-anchor="end">
+    <text x="130" y="112">TRIM</text>
+    <text x="130" y="130">HI</text>
+    <text x="130" y="148">MID</text>
+    <text x="130" y="166">LOW</text>
+    <text x="130" y="184">FLTR</text>
+    <text x="130" y="198">CUE</text>
+    <text x="130" y="212">CH</text>
+    <text x="130" y="254">X-F</text>
+  </g>
+
+  <!-- Темпо-слайдеры дек -->
+  <g fill="#09090f" stroke="#8b5cf6" stroke-width="0.9" stroke-opacity="0.45">
+    <rect x="108" y="104" width="6" height="76" rx="3"/>
+    <rect x="286" y="104" width="6" height="76" rx="3"/>
+  </g>
+  <g fill="url(#c3a)" stroke="#06b6d4" stroke-width="0.8">
+    <rect x="104" y="130" width="14" height="8" rx="3"/>
+    <rect x="282" y="146" width="14" height="8" rx="3"/>
+  </g>
+  <g stroke="#0a0a12" stroke-width="0.9" opacity="0.7">
+    <path d="M106 134h10M284 150h10"/>
+  </g>
+  <g font-family="monospace" font-size="3.5" fill="#8b5cf6" opacity="0.75">
+    <text x="102" y="188">TEMPO</text>
+    <text x="280" y="188">TEMPO</text>
+  </g>
+
+  <!-- Левый джог Haptic Drive: моторизованный, с тактильной отдачей -->
+  <circle cx="60" cy="142" r="42" fill="url(#c3jog)"/>
+  <circle cx="60" cy="142" r="42" stroke="url(#c3a)" stroke-width="2"/>
+  <circle cx="60" cy="142" r="35" stroke="#06b6d4" stroke-width="0.8" stroke-opacity="0.45"/>
+  <!-- Кольцо тактильных засечек -->
+  <g stroke="#8b5cf6" stroke-width="1" opacity="0.55">
+    <path transform="rotate(0 60 142)" d="M60 100v7"/>
+    <path transform="rotate(30 60 142)" d="M60 100v7"/>
+    <path transform="rotate(60 60 142)" d="M60 100v7"/>
+    <path transform="rotate(90 60 142)" d="M60 100v7"/>
+    <path transform="rotate(120 60 142)" d="M60 100v7"/>
+    <path transform="rotate(150 60 142)" d="M60 100v7"/>
+    <path transform="rotate(180 60 142)" d="M60 100v7"/>
+    <path transform="rotate(210 60 142)" d="M60 100v7"/>
+    <path transform="rotate(240 60 142)" d="M60 100v7"/>
+    <path transform="rotate(270 60 142)" d="M60 100v7"/>
+    <path transform="rotate(300 60 142)" d="M60 100v7"/>
+    <path transform="rotate(330 60 142)" d="M60 100v7"/>
+  </g>
+  <!-- Светодиодная дуга положения -->
+  <path d="M60 107a35 35 0 0 1 29 15" stroke="#06b6d4" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="60" cy="142" r="22" fill="#0a0a12" stroke="url(#c3b)" stroke-width="1.3"/>
+  <circle cx="60" cy="142" r="14" stroke="#8b5cf6" stroke-width="0.8" stroke-opacity="0.5"/>
+  <text x="60" y="138" fill="#06b6d4" font-family="monospace" font-size="4.5" text-anchor="middle" opacity="0.95">HAPTIC</text>
+  <text x="60" y="146" fill="#8b5cf6" font-family="monospace" font-size="4" text-anchor="middle" opacity="0.9">DRIVE</text>
+  <circle cx="60" cy="152" r="2.2" fill="#06b6d4" opacity="0.9"/>
+  <!-- Ось мотора -->
+  <circle cx="60" cy="142" r="4.5" fill="url(#c3knob)" stroke="#06b6d4" stroke-width="0.8" stroke-opacity="0.6"/>
+
+  <!-- Правый джог Haptic Drive -->
+  <circle cx="340" cy="142" r="42" fill="url(#c3jog)"/>
+  <circle cx="340" cy="142" r="42" stroke="url(#c3b)" stroke-width="2"/>
+  <circle cx="340" cy="142" r="35" stroke="#8b5cf6" stroke-width="0.8" stroke-opacity="0.45"/>
+  <g stroke="#06b6d4" stroke-width="1" opacity="0.55">
+    <path transform="rotate(0 340 142)" d="M340 100v7"/>
+    <path transform="rotate(30 340 142)" d="M340 100v7"/>
+    <path transform="rotate(60 340 142)" d="M340 100v7"/>
+    <path transform="rotate(90 340 142)" d="M340 100v7"/>
+    <path transform="rotate(120 340 142)" d="M340 100v7"/>
+    <path transform="rotate(150 340 142)" d="M340 100v7"/>
+    <path transform="rotate(180 340 142)" d="M340 100v7"/>
+    <path transform="rotate(210 340 142)" d="M340 100v7"/>
+    <path transform="rotate(240 340 142)" d="M340 100v7"/>
+    <path transform="rotate(270 340 142)" d="M340 100v7"/>
+    <path transform="rotate(300 340 142)" d="M340 100v7"/>
+    <path transform="rotate(330 340 142)" d="M340 100v7"/>
+  </g>
+  <path d="M340 107a35 35 0 0 0-29 15" stroke="#8b5cf6" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="340" cy="142" r="22" fill="#0a0a12" stroke="url(#c3a)" stroke-width="1.3"/>
+  <circle cx="340" cy="142" r="14" stroke="#06b6d4" stroke-width="0.8" stroke-opacity="0.5"/>
+  <text x="340" y="138" fill="#8b5cf6" font-family="monospace" font-size="4.5" text-anchor="middle" opacity="0.95">HAPTIC</text>
+  <text x="340" y="146" fill="#06b6d4" font-family="monospace" font-size="4" text-anchor="middle" opacity="0.9">DRIVE</text>
+  <circle cx="340" cy="152" r="2.2" fill="#8b5cf6" opacity="0.9"/>
+  <circle cx="340" cy="142" r="4.5" fill="url(#c3knob)" stroke="#8b5cf6" stroke-width="0.8" stroke-opacity="0.6"/>
+
+  <!-- Четырёхканальный микшер: TRIM -->
+  <g fill="url(#c3knob)" stroke="url(#c3b)" stroke-width="1.3">
+    <circle cx="152" cy="110" r="7"/><circle cx="184" cy="110" r="7"/>
+    <circle cx="216" cy="110" r="7"/><circle cx="248" cy="110" r="7"/>
+  </g>
+  <g stroke="#06b6d4" stroke-width="1.5" stroke-linecap="round">
+    <path transform="rotate(25 152 110)" d="M152 107v-4"/>
+    <path transform="rotate(-30 184 110)" d="M184 107v-4"/>
+    <path transform="rotate(45 216 110)" d="M216 107v-4"/>
+    <path transform="rotate(0 248 110)" d="M248 107v-4"/>
+  </g>
+  <g fill="#8b5cf6">
+    <circle cx="163" cy="104" r="1.8" opacity="0.9"/><circle cx="195" cy="104" r="1.8" opacity="0.25"/>
+    <circle cx="227" cy="104" r="1.8" opacity="0.25"/><circle cx="259" cy="104" r="1.8" opacity="0.9"/>
+  </g>
+
+  <!-- Трёхполосный эквалайзер -->
+  <g fill="url(#c3knob)" stroke="url(#c3a)" stroke-width="1.3">
+    <circle cx="152" cy="128" r="8"/><circle cx="184" cy="128" r="8"/><circle cx="216" cy="128" r="8"/><circle cx="248" cy="128" r="8"/>
+    <circle cx="152" cy="146" r="8"/><circle cx="184" cy="146" r="8"/><circle cx="216" cy="146" r="8"/><circle cx="248" cy="146" r="8"/>
+    <circle cx="152" cy="164" r="8"/><circle cx="184" cy="164" r="8"/><circle cx="216" cy="164" r="8"/><circle cx="248" cy="164" r="8"/>
+  </g>
+  <g stroke="#8b5cf6" stroke-width="1.5" stroke-linecap="round">
+    <path transform="rotate(-25 152 128)" d="M152 124.5v-5"/>
+    <path transform="rotate(30 184 128)" d="M184 124.5v-5"/>
+    <path transform="rotate(-10 216 128)" d="M216 124.5v-5"/>
+    <path transform="rotate(40 248 128)" d="M248 124.5v-5"/>
+    <path transform="rotate(20 152 146)" d="M152 142.5v-5"/>
+    <path transform="rotate(-40 184 146)" d="M184 142.5v-5"/>
+    <path transform="rotate(35 216 146)" d="M216 142.5v-5"/>
+    <path transform="rotate(-5 248 146)" d="M248 142.5v-5"/>
+    <path transform="rotate(45 152 164)" d="M152 160.5v-5"/>
+    <path transform="rotate(10 184 164)" d="M184 160.5v-5"/>
+    <path transform="rotate(-45 216 164)" d="M216 160.5v-5"/>
+    <path transform="rotate(25 248 164)" d="M248 160.5v-5"/>
+  </g>
+
+  <!-- Фильтр на каждом канале -->
+  <g fill="url(#c3knob)" stroke="url(#c3b)" stroke-width="1.3">
+    <circle cx="152" cy="182" r="8"/><circle cx="184" cy="182" r="8"/><circle cx="216" cy="182" r="8"/><circle cx="248" cy="182" r="8"/>
+  </g>
+  <g stroke="#06b6d4" stroke-width="1.5" stroke-linecap="round">
+    <path transform="rotate(-30 152 182)" d="M152 178.5v-5"/>
+    <path transform="rotate(0 184 182)" d="M184 178.5v-5"/>
+    <path transform="rotate(45 216 182)" d="M216 178.5v-5"/>
+    <path transform="rotate(20 248 182)" d="M248 178.5v-5"/>
+  </g>
+  <g font-family="monospace" font-size="3" fill="#8b5cf6" opacity="0.6">
+    <text x="140" y="186">LP</text><text x="256" y="186">HP</text>
+  </g>
+
+  <!-- CUE -->
+  <g fill="#0d0d16" stroke="url(#c3a)" stroke-width="0.9">
+    <rect x="142" y="192" width="20" height="8" rx="2"/>
+    <rect x="174" y="192" width="20" height="8" rx="2"/>
+    <rect x="206" y="192" width="20" height="8" rx="2"/>
+    <rect x="238" y="192" width="20" height="8" rx="2"/>
+  </g>
+  <g fill="#06b6d4">
+    <rect x="144" y="194" width="16" height="4" rx="2" opacity="0.9"/>
+    <rect x="176" y="194" width="16" height="4" rx="2" opacity="0.9"/>
+  </g>
+  <g fill="#8b5cf6" opacity="0.2">
+    <rect x="208" y="194" width="16" height="4" rx="2"/>
+    <rect x="240" y="194" width="16" height="4" rx="2"/>
+  </g>
+
+  <!-- Канальные фейдеры -->
+  <g fill="#09090f" stroke="#8b5cf6" stroke-width="0.9" stroke-opacity="0.45">
+    <rect x="149.5" y="204" width="5" height="42" rx="2.5"/>
+    <rect x="181.5" y="204" width="5" height="42" rx="2.5"/>
+    <rect x="213.5" y="204" width="5" height="42" rx="2.5"/>
+    <rect x="245.5" y="204" width="5" height="42" rx="2.5"/>
+  </g>
+  <g fill="url(#c3a)" stroke="#06b6d4" stroke-width="0.8">
+    <rect x="142" y="212" width="20" height="8" rx="3"/>
+    <rect x="174" y="206" width="20" height="8" rx="3"/>
+    <rect x="206" y="230" width="20" height="8" rx="3"/>
+    <rect x="238" y="222" width="20" height="8" rx="3"/>
+  </g>
+  <g stroke="#0a0a12" stroke-width="0.9" opacity="0.7">
+    <path d="M144 216h16M176 210h16M208 234h16M240 226h16"/>
+  </g>
+
+  <!-- Поканальные 8-сегментные индикаторы -->
+  <g fill="#8b5cf6">
+    <rect x="162" y="205" width="3.5" height="4" rx="1" opacity="0.2"/>
+    <rect x="162" y="210.4" width="3.5" height="4" rx="1" opacity="0.85"/>
+    <rect x="194" y="205" width="3.5" height="4" rx="1" opacity="0.85"/>
+    <rect x="194" y="210.4" width="3.5" height="4" rx="1" opacity="0.85"/>
+    <rect x="226" y="205" width="3.5" height="4" rx="1" opacity="0.15"/>
+    <rect x="226" y="210.4" width="3.5" height="4" rx="1" opacity="0.2"/>
+    <rect x="258" y="205" width="3.5" height="4" rx="1" opacity="0.2"/>
+    <rect x="258" y="210.4" width="3.5" height="4" rx="1" opacity="0.3"/>
+  </g>
+  <g fill="#06b6d4">
+    <rect x="162" y="215.8" width="3.5" height="4" rx="1" opacity="0.9"/>
+    <rect x="162" y="221.2" width="3.5" height="4" rx="1" opacity="0.9"/>
+    <rect x="162" y="226.6" width="3.5" height="4" rx="1" opacity="0.9"/>
+    <rect x="162" y="232" width="3.5" height="4" rx="1" opacity="0.9"/>
+    <rect x="162" y="237.4" width="3.5" height="4" rx="1" opacity="0.3"/>
+    <rect x="162" y="242.8" width="3.5" height="4" rx="1" opacity="0.3"/>
+    <rect x="194" y="215.8" width="3.5" height="4" rx="1" opacity="0.9"/>
+    <rect x="194" y="221.2" width="3.5" height="4" rx="1" opacity="0.9"/>
+    <rect x="194" y="226.6" width="3.5" height="4" rx="1" opacity="0.9"/>
+    <rect x="194" y="232" width="3.5" height="4" rx="1" opacity="0.9"/>
+    <rect x="194" y="237.4" width="3.5" height="4" rx="1" opacity="0.9"/>
+    <rect x="194" y="242.8" width="3.5" height="4" rx="1" opacity="0.3"/>
+    <rect x="226" y="215.8" width="3.5" height="4" rx="1" opacity="0.25"/>
+    <rect x="226" y="221.2" width="3.5" height="4" rx="1" opacity="0.9"/>
+    <rect x="226" y="226.6" width="3.5" height="4" rx="1" opacity="0.3"/>
+    <rect x="226" y="232" width="3.5" height="4" rx="1" opacity="0.3"/>
+    <rect x="226" y="237.4" width="3.5" height="4" rx="1" opacity="0.3"/>
+    <rect x="226" y="242.8" width="3.5" height="4" rx="1" opacity="0.3"/>
+    <rect x="258" y="215.8" width="3.5" height="4" rx="1" opacity="0.9"/>
+    <rect x="258" y="221.2" width="3.5" height="4" rx="1" opacity="0.9"/>
+    <rect x="258" y="226.6" width="3.5" height="4" rx="1" opacity="0.9"/>
+    <rect x="258" y="232" width="3.5" height="4" rx="1" opacity="0.3"/>
+    <rect x="258" y="237.4" width="3.5" height="4" rx="1" opacity="0.3"/>
+    <rect x="258" y="242.8" width="3.5" height="4" rx="1" opacity="0.3"/>
+  </g>
+
+  <!-- Кроссфейдер -->
+  <rect x="140" y="257" width="120" height="22" rx="5" fill="#0a0a12" stroke="url(#c3a)" stroke-width="1.2"/>
+  <rect x="148" y="265" width="104" height="6" rx="3" fill="#09090f" stroke="#06b6d4" stroke-width="0.9" stroke-opacity="0.5"/>
+  <rect x="193" y="260" width="13" height="16" rx="3" fill="url(#c3b)" stroke="#8b5cf6" stroke-width="0.8"/>
+  <path d="M199.5 262v12" stroke="#0a0a12" stroke-width="0.9" opacity="0.7"/>
+  <g fill="#8b5cf6" fill-opacity="0.6">
+    <circle cx="145" cy="261" r="1.4"/><circle cx="255" cy="261" r="1.4"/>
+    <circle cx="145" cy="275" r="1.4"/><circle cx="255" cy="275" r="1.4"/>
+  </g>
+  <g font-family="monospace" font-size="4" fill="#06b6d4" opacity="0.85">
+    <text x="140" y="286">A</text>
+    <text x="256" y="286">B</text>
+  </g>
+
+  <!-- Режимы пэдов левой деки -->
+  <g fill="#0d0d16" stroke="url(#c3b)" stroke-width="0.8">
+    <rect x="18" y="190" width="23" height="8" rx="2"/>
+    <rect x="44" y="190" width="23" height="8" rx="2"/>
+    <rect x="70" y="190" width="23" height="8" rx="2"/>
+    <rect x="96" y="190" width="23" height="8" rx="2"/>
+  </g>
+  <rect x="19.5" y="191.5" width="20" height="5" rx="2.5" fill="url(#c3a)"/>
+  <g font-family="monospace" font-size="3.5" fill="#8b5cf6" opacity="0.8">
+    <text x="20" y="196.6">CUE</text><text x="46" y="196.6">LOOP</text><text x="72" y="196.6">SMPL</text><text x="97" y="196.6">RMIX</text>
+  </g>
+
+  <!-- Восемь пэдов левой деки -->
+  <g fill="#0d0d16" stroke="url(#c3a)" stroke-width="1.1">
+    <rect x="18" y="202" width="23" height="18" rx="4"/><rect x="44" y="202" width="23" height="18" rx="4"/>
+    <rect x="70" y="202" width="23" height="18" rx="4"/><rect x="96" y="202" width="23" height="18" rx="4"/>
+    <rect x="18" y="223" width="23" height="18" rx="4"/><rect x="44" y="223" width="23" height="18" rx="4"/>
+    <rect x="70" y="223" width="23" height="18" rx="4"/><rect x="96" y="223" width="23" height="18" rx="4"/>
+  </g>
+  <g fill="url(#c3a)">
+    <rect x="19.5" y="203.5" width="20" height="15" rx="3" opacity="0.85"/>
+    <rect x="71.5" y="203.5" width="20" height="15" rx="3" opacity="0.4"/>
+    <rect x="45.5" y="224.5" width="20" height="15" rx="3" opacity="0.85"/>
+    <rect x="97.5" y="224.5" width="20" height="15" rx="3" opacity="0.85"/>
+  </g>
+  <g font-family="monospace" font-size="3" fill="#06b6d4" opacity="0.7" text-anchor="middle">
+    <text x="29.5" y="212">1</text><text x="55.5" y="212">2</text><text x="81.5" y="212">3</text><text x="107.5" y="212">4</text>
+  </g>
+
+  <!-- Режимы пэдов правой деки -->
+  <g fill="#0d0d16" stroke="url(#c3a)" stroke-width="0.8">
+    <rect x="281" y="190" width="23" height="8" rx="2"/>
+    <rect x="307" y="190" width="23" height="8" rx="2"/>
+    <rect x="333" y="190" width="23" height="8" rx="2"/>
+    <rect x="359" y="190" width="23" height="8" rx="2"/>
+  </g>
+  <rect x="308.5" y="191.5" width="20" height="5" rx="2.5" fill="url(#c3b)"/>
+  <g font-family="monospace" font-size="3.5" fill="#06b6d4" opacity="0.8">
+    <text x="283" y="196.6">CUE</text><text x="309" y="196.6">LOOP</text><text x="335" y="196.6">SMPL</text><text x="360" y="196.6">RMIX</text>
+  </g>
+
+  <!-- Восемь пэдов правой деки -->
+  <g fill="#0d0d16" stroke="url(#c3b)" stroke-width="1.1">
+    <rect x="281" y="202" width="23" height="18" rx="4"/><rect x="307" y="202" width="23" height="18" rx="4"/>
+    <rect x="333" y="202" width="23" height="18" rx="4"/><rect x="359" y="202" width="23" height="18" rx="4"/>
+    <rect x="281" y="223" width="23" height="18" rx="4"/><rect x="307" y="223" width="23" height="18" rx="4"/>
+    <rect x="333" y="223" width="23" height="18" rx="4"/><rect x="359" y="223" width="23" height="18" rx="4"/>
+  </g>
+  <g fill="url(#c3b)">
+    <rect x="282.5" y="203.5" width="20" height="15" rx="3" opacity="0.85"/>
+    <rect x="334.5" y="203.5" width="20" height="15" rx="3" opacity="0.85"/>
+    <rect x="308.5" y="224.5" width="20" height="15" rx="3" opacity="0.4"/>
+    <rect x="360.5" y="224.5" width="20" height="15" rx="3" opacity="0.85"/>
+  </g>
+  <g font-family="monospace" font-size="3" fill="#8b5cf6" opacity="0.7" text-anchor="middle">
+    <text x="292.5" y="212">1</text><text x="318.5" y="212">2</text><text x="344.5" y="212">3</text><text x="370.5" y="212">4</text>
+  </g>
+
+  <!-- Транспорт -->
+  <g fill="#0d0d16" stroke="url(#c3a)" stroke-width="1">
+    <rect x="18" y="244" width="48" height="13" rx="3"/>
+    <rect x="70" y="244" width="48" height="13" rx="3"/>
+    <rect x="281" y="244" width="48" height="13" rx="3"/>
+    <rect x="333" y="244" width="48" height="13" rx="3"/>
+  </g>
+  <g fill="#06b6d4" opacity="0.85">
+    <path d="M38 247l8 4-8 4z"/>
+    <path d="M319 247l8 4-8 4z"/>
+  </g>
+  <g fill="#8b5cf6" opacity="0.8">
+    <circle cx="94" cy="250.5" r="3.4"/>
+    <circle cx="305" cy="250.5" r="3.4"/>
+  </g>
+  <g font-family="monospace" font-size="3.5" fill="#8b5cf6" opacity="0.75">
+    <text x="20" y="254">PLAY</text>
+    <text x="72" y="254">CUE</text>
+    <text x="283" y="254">CUE</text>
+    <text x="335" y="254">PLAY</text>
+  </g>
+
+  <text x="18" y="268" fill="#8b5cf6" font-family="monospace" font-size="4.5" opacity="0.85">16 PADS · 4 MODES</text>
+  <text x="18" y="277" fill="#06b6d4" font-family="monospace" font-size="4.5" opacity="0.9">MOTORISED HAPTIC JOGS</text>
+  <text x="18" y="285" fill="#8b5cf6" font-family="monospace" font-size="4" opacity="0.8">4 DECK · PER-CHANNEL FILTER</text>
+  <text x="382" y="268" fill="#06b6d4" font-family="monospace" font-size="4.5" opacity="0.9" text-anchor="end">TRAKTOR PRO 3</text>
+  <text x="382" y="277" fill="#8b5cf6" font-family="monospace" font-size="4.5" opacity="0.85" text-anchor="end">2 LED DISPLAYS</text>
+  <text x="382" y="285" fill="#06b6d4" font-family="monospace" font-size="4" opacity="0.8" text-anchor="end">24 bit / 96 kHz</text>
+</svg>

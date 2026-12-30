@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Yamaha CXS18XLF">
+  <defs>
+    <linearGradient id="b9a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="b9b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="b9body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.025"/>
+    </linearGradient>
+    <linearGradient id="b9scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="b9cone" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.05"/>
+    </radialGradient>
+    <linearGradient id="b9port" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.07"/>
+    </linearGradient>
+    <linearGradient id="b9nl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="b9amp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+
+  <text x="100" y="13" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.6" text-anchor="middle">CXS18XLF / PASSIVE 8 OHM</text>
+
+  <!-- M20 POLE THREAD -->
+  <rect x="90" y="20" width="20" height="9" rx="2" fill="#0a0a12" stroke="url(#b9a)" stroke-width="1.2"/>
+  <g stroke="url(#b9b)" stroke-width="0.6" stroke-opacity="0.6">
+    <path d="M92 23h16"/><path d="M92 26h16"/>
+  </g>
+  <text x="116" y="27" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">M20</text>
+
+  <!-- PLYWOOD CABINET -->
+  <rect x="22" y="34" width="156" height="180" rx="4" fill="url(#b9body)" stroke="url(#b9a)" stroke-width="2"/>
+  <rect x="28" y="40" width="144" height="168" rx="3" stroke="url(#b9b)" stroke-width="0.8" stroke-opacity="0.5"/>
+  <g stroke="url(#b9b)" stroke-width="0.4" stroke-opacity="0.3">
+    <path d="M22 38h156"/><path d="M22 210h156"/>
+  </g>
+
+  <!-- 18" WOOFER -->
+  <circle cx="100" cy="110" r="54" fill="#09090f" stroke="url(#b9a)" stroke-width="1.6"/>
+  <circle cx="100" cy="110" r="50" stroke="url(#b9b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <g fill="#1b1b2a" stroke="url(#b9b)" stroke-width="0.6">
+    <circle cx="100" cy="61" r="2.2"/><circle cx="135" cy="75" r="2.2"/>
+    <circle cx="149" cy="110" r="2.2"/><circle cx="135" cy="145" r="2.2"/>
+    <circle cx="100" cy="159" r="2.2"/><circle cx="65" cy="145" r="2.2"/>
+    <circle cx="51" cy="110" r="2.2"/><circle cx="65" cy="75" r="2.2"/>
+  </g>
+  <circle cx="100" cy="110" r="43" fill="none" stroke="url(#b9a)" stroke-width="7" stroke-opacity="0.35"/>
+  <circle cx="100" cy="110" r="43" fill="none" stroke="url(#b9b)" stroke-width="1" stroke-opacity="0.7"/>
+  <circle cx="100" cy="110" r="40" fill="url(#b9cone)" stroke="url(#b9b)" stroke-width="0.8"/>
+  <g stroke="#06b6d4" stroke-width="0.5" stroke-opacity="0.26">
+    <path d="M100 70v80"/><path d="M60 110h80"/>
+    <path d="M72 82l56 56"/><path d="M128 82l-56 56"/>
+  </g>
+  <circle cx="100" cy="110" r="30" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <circle cx="100" cy="110" r="22" stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.3"/>
+  <circle cx="100" cy="110" r="15" fill="#0d0d16" stroke="url(#b9a)" stroke-width="1.4"/>
+  <circle cx="100" cy="110" r="9.4" fill="url(#b9scr)" stroke="url(#b9b)" stroke-width="0.9"/>
+  <circle cx="100" cy="110" r="2.8" fill="url(#b9a)"/>
+  <text x="100" y="178" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.6" letter-spacing="0.9" text-anchor="middle">18" LF DRIVER</text>
+  <text x="100" y="187" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">134 dB / 8 OHM NOMINAL</text>
+
+  <!-- WIDE FRONT PORT -->
+  <rect x="34" y="192" width="132" height="14" rx="4" fill="url(#b9port)" stroke="url(#b9a)" stroke-width="1.3"/>
+  <rect x="39" y="195" width="122" height="8" rx="3" stroke="url(#b9b)" stroke-width="0.7" stroke-opacity="0.5"/>
+  <g stroke="#06b6d4" stroke-width="0.8" stroke-opacity="0.5" stroke-linecap="round">
+    <path d="M62 218c0 5 5 5 5 10"/><path d="M100 218c0 5 5 5 5 10"/><path d="M138 218c0 5 5 5 5 10"/>
+  </g>
+  <text x="100" y="240" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.5" text-anchor="middle">WIDE FRONT PORT</text>
+
+  <!-- SIDE HANDLES -->
+  <g fill="#0a0a12" stroke="url(#b9a)" stroke-width="1.2">
+    <rect x="10" y="94" width="10" height="34" rx="4"/>
+    <rect x="180" y="94" width="10" height="34" rx="4"/>
+  </g>
+  <g stroke="url(#b9b)" stroke-width="0.7" stroke-opacity="0.6">
+    <path d="M12 103h6"/><path d="M12 111h6"/><path d="M12 119h6"/>
+    <path d="M182 103h6"/><path d="M182 111h6"/><path d="M182 119h6"/>
+  </g>
+  <text x="15" y="140" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">GRIP</text>
+  <text x="185" y="140" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">GRIP</text>
+
+  <!-- EXTERNAL AMP CHAIN DIAGRAM -->
+  <rect x="22" y="250" width="156" height="42" rx="4" fill="#0a0a12" stroke="url(#b9b)" stroke-width="1"/>
+  <text x="28" y="260" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">NEEDS EXTERNAL AMP</text>
+  <!-- amp rack unit -->
+  <rect x="28" y="266" width="40" height="18" rx="2" fill="url(#b9amp)" stroke="url(#b9a)" stroke-width="1"/>
+  <g stroke="url(#b9b)" stroke-width="0.6" stroke-opacity="0.6">
+    <path d="M32 271h10"/><path d="M32 275h10"/><path d="M32 279h10"/>
+  </g>
+  <circle cx="58" cy="275" r="4" fill="url(#b9scr)" stroke="url(#b9b)" stroke-width="0.7"/>
+  <text x="48" y="264" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">PX / TX AMP</text>
+  <!-- NL4 cable -->
+  <path d="M72 275h20" stroke="url(#b9b)" stroke-width="1.1" stroke-opacity="0.8" stroke-linecap="round"/>
+  <path d="M88 272l5 3-5 3z" fill="url(#b9a)" opacity="0.85"/>
+  <text x="82" y="270" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle">NL4</text>
+  <!-- this cabinet -->
+  <rect x="96" y="264" width="26" height="22" rx="2" fill="none" stroke="url(#b9a)" stroke-width="1.1"/>
+  <circle cx="109" cy="273" r="6" fill="url(#b9cone)" stroke="url(#b9b)" stroke-width="0.7"/>
+  <rect x="100" y="281" width="18" height="3" rx="1.5" fill="url(#b9port)" stroke="url(#b9b)" stroke-width="0.5"/>
+  <!-- link to next cabinet -->
+  <path d="M126 275h14" stroke="url(#b9b)" stroke-width="1" stroke-opacity="0.7" stroke-dasharray="3 2"/>
+  <path d="M136 272l5 3-5 3z" fill="url(#b9a)" opacity="0.7"/>
+  <rect x="144" y="264" width="26" height="22" rx="2" fill="none" stroke="url(#b9b)" stroke-width="0.9" stroke-opacity="0.7"/>
+  <circle cx="157" cy="273" r="6" fill="#09090f" stroke="url(#b9b)" stroke-width="0.6"/>
+  <text x="157" y="291" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">LINK</text>
+
+  <!-- REAR PANEL: NO AMPLIFIER -->
+  <rect x="196" y="20" width="186" height="188" rx="6" fill="#09090f" stroke="url(#b9a)" stroke-width="1.4"/>
+  <text x="289" y="13" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="1" text-anchor="middle">REAR PANEL / NO AMPLIFIER</text>
+
+  <!-- recessed connector dish -->
+  <rect x="206" y="30" width="166" height="86" rx="5" fill="#0a0a12" stroke="url(#b9a)" stroke-width="1.3"/>
+  <rect x="211" y="35" width="156" height="76" rx="3" stroke="url(#b9b)" stroke-width="0.7" stroke-opacity="0.45"/>
+  <text x="289" y="45" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.7" text-anchor="middle">RECESSED CONNECTOR DISH</text>
+
+  <!-- TWO SPEAKON NL4 -->
+  <circle cx="252" cy="78" r="21" fill="url(#b9nl)" stroke="url(#b9a)" stroke-width="1.6"/>
+  <circle cx="252" cy="78" r="15" fill="#0a0a12" stroke="url(#b9b)" stroke-width="1.1"/>
+  <path d="M252 63a15 15 0 000 30" stroke="url(#b9a)" stroke-width="2.4" stroke-opacity="0.5"/>
+  <g fill="url(#b9b)">
+    <path d="M245 71h5v5h-5z"/><path d="M254 71h5v5h-5z"/>
+    <path d="M245 80h5v5h-5z"/><path d="M254 80h5v5h-5z"/>
+  </g>
+  <g font-family="ui-monospace,monospace" font-size="3.4" letter-spacing="0.2" fill="#8b5cf6" opacity="0.85">
+    <text x="247.5" y="70">1+</text><text x="256.5" y="70">1-</text>
+  </g>
+  <circle cx="252" cy="78" r="2.4" fill="url(#b9a)"/>
+  <text x="252" y="106" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="middle">NL4 INPUT</text>
+
+  <circle cx="326" cy="78" r="21" fill="#0a0a12" stroke="url(#b9b)" stroke-width="1.4"/>
+  <circle cx="326" cy="78" r="15" fill="#09090f" stroke="url(#b9b)" stroke-width="1"/>
+  <path d="M326 63a15 15 0 000 30" stroke="url(#b9b)" stroke-width="2.2" stroke-opacity="0.4"/>
+  <g fill="#8b5cf6" opacity="0.85">
+    <path d="M319 71h5v5h-5z"/><path d="M328 71h5v5h-5z"/>
+    <path d="M319 80h5v5h-5z"/><path d="M328 80h5v5h-5z"/>
+  </g>
+  <circle cx="326" cy="78" r="2.4" fill="#8b5cf6" opacity="0.8"/>
+  <text x="326" y="106" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.6" text-anchor="middle">NL4 PARALLEL</text>
+  <!-- parallel link arrow -->
+  <path d="M276 78h26" stroke="url(#b9b)" stroke-width="1" stroke-opacity="0.75" stroke-linecap="round"/>
+  <path d="M298 75l5 3-5 3z" fill="url(#b9a)" opacity="0.8"/>
+  <text x="289" y="72" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">LINK</text>
+  <text x="214" y="66" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.75">8 OHM</text>
+  <text x="364" y="66" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end" opacity="0.75">DAISY CHAIN</text>
+
+  <!-- NO AMP BLOCK: struck-out amplifier controls -->
+  <rect x="206" y="124" width="166" height="48" rx="4" fill="#0a0a12" stroke="url(#b9b)" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
+  <g opacity="0.3">
+    <circle cx="232" cy="148" r="12" fill="none" stroke="#8b5cf6" stroke-width="1.1"/>
+    <circle cx="232" cy="148" r="7" fill="none" stroke="#8b5cf6" stroke-width="0.7"/>
+    <rect x="256" y="140" width="24" height="16" rx="2" fill="none" stroke="#8b5cf6" stroke-width="1"/>
+    <g stroke="#8b5cf6" stroke-width="0.9">
+      <path d="M262 144v8"/><path d="M268 144v8"/><path d="M274 144v8"/>
+    </g>
+    <rect x="290" y="140" width="38" height="16" rx="3" fill="none" stroke="#8b5cf6" stroke-width="0.9"/>
+    <circle cx="352" cy="148" r="12" fill="none" stroke="#8b5cf6" stroke-width="1.1"/>
+  </g>
+  <g stroke="url(#b9a)" stroke-width="1.4" stroke-opacity="0.8" stroke-linecap="round">
+    <path d="M214 132l150 32"/>
+    <path d="M214 164l150-32"/>
+  </g>
+  <text x="289" y="182" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6" text-anchor="middle">NO AMP / NO DSP / NO IEC INLET</text>
+  <text x="289" y="191" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">PRESETS LIVE IN THE PX / TX AMP</text>
+  <text x="206" y="202" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">YAMAHA / HAMAMATSU / JAPAN</text>
+
+  <!-- spec plate -->
+  <rect x="196" y="216" width="186" height="72" rx="5" fill="#0a0a12" stroke="url(#b9b)" stroke-width="1"/>
+  <text x="202" y="229" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.1">800 W RATED</text>
+  <text x="202" y="239" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" opacity="0.9">3200 W PEAK / 8 OHM</text>
+  <text x="202" y="248" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" opacity="0.9">30 Hz - 250 Hz</text>
+  <text x="202" y="257" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">18" LF / 134 dB SPL</text>
+  <path d="M202 262h174" stroke="url(#b9b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <text x="202" y="271" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">PASSIVE / 2 x SPEAKON NL4</text>
+  <text x="202" y="280" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">FRONT PORT / M20 / PLYWOOD</text>
+  <text x="376" y="229" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1" text-anchor="end">YAMAHA</text>
+  <text x="376" y="241" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.8">CXS18XLF / JP</text>
+  <text x="376" y="280" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.7">129 000 RUB</text>
+</svg>

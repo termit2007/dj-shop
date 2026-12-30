@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="Микшер">
+  <defs>
+    <linearGradient id="mixer-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#mixer-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5" y="6" width="38" height="36" rx="4"/>
+    <path d="M13 13v16M24 13v16M35 13v16"/>
+    <rect x="9" y="18" width="8" height="4" rx="2" fill="#8b5cf6" stroke="none"/>
+    <rect x="20" y="23" width="8" height="4" rx="2" fill="#06b6d4" stroke="none"/>
+    <rect x="31" y="16" width="8" height="4" rx="2" fill="#8b5cf6" stroke="none"/>
+    <path d="M11 36h26"/>
+    <rect x="21" y="33" width="6" height="6" rx="3" fill="#06b6d4" stroke="none"/>
+  </g>
+</svg>

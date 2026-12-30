@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Roland DJ Microphone">
+  <defs>
+    <linearGradient id="a10a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="a10b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="a10body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.3"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.26"/>
+    </linearGradient>
+    <radialGradient id="a10mesh" cx="0.42" cy="0.35" r="0.72">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.08"/>
+    </radialGradient>
+    <linearGradient id="a10card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="a10clip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="a10xlr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2a"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="a10pop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <text x="200" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6.4" letter-spacing="1.8" text-anchor="middle">DJ MICROPHONE / DYNAMIC / 60 Hz - 15 kHz</text>
+
+  <!-- STEEL MESH BALL -->
+  <circle cx="72" cy="62" r="30" fill="url(#a10mesh)" stroke="url(#a10a)" stroke-width="2"/>
+  <circle cx="72" cy="62" r="25" fill="none" stroke="url(#a10b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <g stroke="#06b6d4" stroke-width="0.5" stroke-opacity="0.45">
+    <path d="M48 50h48"/><path d="M44 58h56"/><path d="M44 66h56"/><path d="M48 74h48"/><path d="M56 82h32"/>
+    <path d="M56 36v52"/><path d="M64 34v56"/><path d="M72 32v60"/><path d="M80 34v56"/><path d="M88 36v52"/>
+  </g>
+  <circle cx="72" cy="62" r="30" fill="none" stroke="url(#a10a)" stroke-width="2"/>
+  <text x="112" y="36" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">STEEL MESH</text>
+
+  <!-- INNER POP FILTER -->
+  <circle cx="72" cy="62" r="19" fill="url(#a10pop)" stroke="url(#a10b)" stroke-width="1" stroke-dasharray="3 2" stroke-opacity="0.8"/>
+  <text x="112" y="45" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.9">POP FILTER INSIDE</text>
+  <text x="112" y="54" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.75">KILLS THE P AND B BLASTS</text>
+  <path d="M91 54l-8 4" stroke="url(#a10b)" stroke-width="0.6" stroke-dasharray="2 2" stroke-opacity="0.6"/>
+  <!-- plosive arrows being stopped -->
+  <g stroke="#8b5cf6" stroke-width="0.9" stroke-opacity="0.55" stroke-linecap="round">
+    <path d="M26 56h12"/><path d="M26 68h12"/>
+  </g>
+  <g stroke="url(#a10a)" stroke-width="1.1" stroke-opacity="0.8" stroke-linecap="round">
+    <path d="M40 52l8 8"/><path d="M48 52l-8 8"/>
+    <path d="M40 64l8 8"/><path d="M48 64l-8 8"/>
+  </g>
+  <text x="30" y="88" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">PLOSIVES</text>
+
+  <!-- CAPSULE -->
+  <circle cx="72" cy="62" r="11" fill="url(#a10pop)" stroke="url(#a10b)" stroke-width="1"/>
+  <circle cx="72" cy="62" r="6" fill="#0d0d16" stroke="url(#a10a)" stroke-width="1.1"/>
+  <circle cx="72" cy="62" r="2.4" fill="url(#a10a)"/>
+  <path d="M83 70l16 12" stroke="url(#a10b)" stroke-width="0.6" stroke-dasharray="2 2" stroke-opacity="0.6"/>
+  <text x="102" y="86" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">CAPSULE</text>
+  <text x="102" y="94" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">MOVING COIL</text>
+
+  <!-- NECK -->
+  <path d="M58 86h28l-4 12H62z" fill="url(#a10body)" stroke="url(#a10a)" stroke-width="1.4"/>
+  <g stroke="url(#a10b)" stroke-width="0.5" stroke-opacity="0.4">
+    <path d="M61 90h22"/><path d="M62 94h20"/>
+  </g>
+
+  <!-- ALL METAL HANDLE -->
+  <rect x="62" y="98" width="20" height="86" rx="4" fill="url(#a10body)" stroke="url(#a10a)" stroke-width="1.8"/>
+  <g stroke="url(#a10b)" stroke-width="0.5" stroke-opacity="0.35">
+    <path d="M68 102v78"/><path d="M76 102v78"/>
+  </g>
+  <text x="94" y="108" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">ALL METAL BODY</text>
+
+  <!-- RECESSED SWITCH WITH GUARD -->
+  <rect x="62" y="124" width="20" height="26" rx="3" fill="#0a0a12" stroke="url(#a10a)" stroke-width="1.3"/>
+  <!-- guard rails either side -->
+  <g fill="url(#a10clip)" stroke="url(#a10b)" stroke-width="0.6">
+    <rect x="63" y="127" width="3" height="20" rx="1"/>
+    <rect x="78" y="127" width="3" height="20" rx="1"/>
+  </g>
+  <rect x="67" y="129" width="10" height="8" rx="2" fill="url(#a10a)" opacity="0.65"/>
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.5">
+    <path d="M67 141h10"/>
+  </g>
+  <text x="94" y="130" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4">ON</text>
+  <text x="94" y="144" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">OFF</text>
+  <path d="M84 137h8" stroke="url(#a10b)" stroke-width="0.6" stroke-dasharray="2 2" stroke-opacity="0.6"/>
+  <text x="94" y="156" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.75">GUARDED SWITCH</text>
+  <text x="94" y="164" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">NO ACCIDENTAL FLIPS</text>
+
+  <!-- XLR AT THE BASE -->
+  <rect x="60" y="184" width="24" height="18" rx="3" fill="url(#a10xlr)" stroke="url(#a10a)" stroke-width="1.5"/>
+  <circle cx="72" cy="193" r="7" fill="#0a0a12" stroke="url(#a10b)" stroke-width="1"/>
+  <g fill="url(#a10b)">
+    <circle cx="69" cy="191" r="1.3"/><circle cx="75" cy="191" r="1.3"/><circle cx="72" cy="196" r="1.3"/>
+  </g>
+  <text x="94" y="194" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">XLR 3 PIN</text>
+  <text x="94" y="203" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.8">600 OHM</text>
+
+  <!-- NO PHANTOM REQUIRED -->
+  <rect x="14" y="96" width="38" height="46" rx="4" fill="#0a0a12" stroke="url(#a10b)" stroke-width="1"/>
+  <text x="33" y="108" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">+48 V</text>
+  <g opacity="0.3">
+    <rect x="22" y="112" width="22" height="14" rx="2" fill="none" stroke="#8b5cf6" stroke-width="1"/>
+    <text x="33" y="122" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.4" text-anchor="middle">48V</text>
+  </g>
+  <g stroke="url(#a10a)" stroke-width="1.3" stroke-opacity="0.85" stroke-linecap="round">
+    <path d="M20 110l26 18"/><path d="M46 110l-26 18"/>
+  </g>
+  <text x="33" y="137" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle">NOT NEEDED</text>
+
+  <!-- STAND CLIP 5/8" -->
+  <path d="M20 170a16 16 0 0116-16h12v8H38a10 10 0 000 20h10v8H36a16 16 0 01-16-16z" fill="url(#a10clip)" stroke="url(#a10a)" stroke-width="1.2"/>
+  <rect x="14" y="186" width="12" height="24" rx="3" fill="url(#a10clip)" stroke="url(#a10a)" stroke-width="1.1"/>
+  <g stroke="url(#a10b)" stroke-width="0.6" stroke-opacity="0.6">
+    <path d="M16 191h8"/><path d="M16 197h8"/><path d="M16 203h8"/>
+  </g>
+  <circle cx="20" cy="216" r="5" fill="#0a0a12" stroke="url(#a10a)" stroke-width="1.1"/>
+  <g stroke="url(#a10b)" stroke-width="0.5" stroke-opacity="0.7">
+    <path d="M16 214h8"/><path d="M16 218h8"/>
+  </g>
+  <text x="20" y="232" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">CLIP</text>
+  <text x="20" y="240" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">5/8"</text>
+
+  <!-- CARDIOID POLAR PATTERN -->
+  <rect x="124" y="22" width="130" height="134" rx="5" fill="#0a0a12" stroke="url(#a10b)" stroke-width="1"/>
+  <text x="130" y="34" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">CARDIOID</text>
+  <g stroke="#8b5cf6" stroke-width="0.4" stroke-opacity="0.26">
+    <circle cx="189" cy="94" r="46"/><circle cx="189" cy="94" r="34"/>
+    <circle cx="189" cy="94" r="22"/><circle cx="189" cy="94" r="11"/>
+    <path d="M189 48v92"/><path d="M143 94h92"/>
+    <path d="M156 61l66 66"/><path d="M222 61l-66 66"/>
+  </g>
+  <path d="M189 50c-22 0-39 16-39 35 0 18 17 33 39 33s39-15 39-33c0-19-17-35-39-35z" fill="url(#a10card)" stroke="url(#a10a)" stroke-width="1.5" stroke-opacity="0.35"/>
+  <path d="M189 50c-22 0-39 16-39 35 0 18 17 31 39 31" stroke="url(#a10a)" stroke-width="1.5" fill="none"/>
+  <path d="M189 50c22 0 39 16 39 35 0 18-17 31-39 31" stroke="url(#a10b)" stroke-width="1.5" fill="none"/>
+  <path d="M180 116q9 9 18 0" stroke="url(#a10a)" stroke-width="1.5" fill="none"/>
+  <circle cx="189" cy="94" r="3.6" fill="url(#a10a)"/>
+  <!-- front acceptance -->
+  <g stroke="#06b6d4" stroke-width="0.9" stroke-opacity="0.75" stroke-linecap="round">
+    <path d="M174 40v8"/><path d="M189 38v10"/><path d="M204 40v8"/>
+  </g>
+  <g fill="#06b6d4" opacity="0.8">
+    <path d="M171 46l3 5 3-5z"/><path d="M186 46l3 5 3-5z"/><path d="M201 46l3 5 3-5z"/>
+  </g>
+  <text x="200" y="34" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.85">VOICE IN FRONT</text>
+  <!-- rear rejection -->
+  <g stroke="url(#a10a)" stroke-width="1.2" stroke-opacity="0.8" stroke-linecap="round">
+    <path d="M183 130l12 12"/><path d="M195 130l-12 12"/>
+  </g>
+  <text x="189" y="152" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">REAR REJECTED</text>
+  <g font-family="ui-monospace,monospace" font-size="3.6" letter-spacing="0.2" fill="#8b5cf6" opacity="0.7">
+    <text x="192" y="52">0</text>
+    <text x="236" y="96">90</text>
+    <text x="192" y="142">180</text>
+    <text x="132" y="96">270</text>
+  </g>
+
+  <!-- MONITOR FEEDBACK -->
+  <rect x="262" y="22" width="124" height="60" rx="5" fill="#0a0a12" stroke="url(#a10b)" stroke-width="1"/>
+  <text x="268" y="34" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">NO FEEDBACK ON STAGE</text>
+  <rect x="270" y="42" width="30" height="20" rx="2" fill="none" stroke="url(#a10b)" stroke-width="0.9" stroke-opacity="0.75"/>
+  <circle cx="285" cy="52" r="6.5" fill="url(#a10pop)" stroke="url(#a10b)" stroke-width="0.7"/>
+  <text x="285" y="72" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">MONITOR</text>
+  <!-- rejected path -->
+  <path d="M302 52h22" stroke="#8b5cf6" stroke-width="0.9" stroke-dasharray="3 2" stroke-opacity="0.5"/>
+  <g stroke="url(#a10a)" stroke-width="1.2" stroke-opacity="0.85" stroke-linecap="round">
+    <path d="M307 46l12 12"/><path d="M319 46l-12 12"/>
+  </g>
+  <!-- mic back facing it -->
+  <circle cx="340" cy="52" r="9" fill="url(#a10mesh)" stroke="url(#a10a)" stroke-width="1.2"/>
+  <rect x="348" y="48" width="22" height="8" rx="3" fill="url(#a10body)" stroke="url(#a10a)" stroke-width="1"/>
+  <text x="356" y="72" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">BACK TURNED</text>
+
+  <!-- FREQUENCY RESPONSE -->
+  <rect x="262" y="90" width="124" height="66" rx="5" fill="#0a0a12" stroke="url(#a10b)" stroke-width="1"/>
+  <text x="268" y="102" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">60 Hz - 15 kHz</text>
+  <g stroke="#8b5cf6" stroke-width="0.4" stroke-opacity="0.25">
+    <path d="M270 140h108"/><path d="M296 110v30"/><path d="M324 110v30"/><path d="M352 110v30"/>
+  </g>
+  <path d="M270 140c6-10 12-16 26-17s24 1 36-1 18-10 26-8 14 10 20 20" stroke="url(#a10b)" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+  <path d="M324 126c12-9 20-5 28 1" stroke="url(#a10a)" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+  <path d="M340 120v-6" stroke="#06b6d4" stroke-width="0.7" stroke-opacity="0.7"/>
+  <text x="344" y="113" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="3.6" letter-spacing="0.2" text-anchor="end">LIFT</text>
+  <g font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" fill="#8b5cf6" opacity="0.8">
+    <text x="268" y="149">60 Hz</text>
+    <text x="324" y="149" text-anchor="middle">3 kHz</text>
+    <text x="380" y="149" text-anchor="end">15 kHz</text>
+  </g>
+  <text x="324" y="155" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">SPEECH SITS ON TOP OF THE MIX</text>
+
+  <!-- IN THE BOX -->
+  <rect x="124" y="164" width="130" height="126" rx="5" fill="#0a0a12" stroke="url(#a10b)" stroke-width="1"/>
+  <text x="130" y="176" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.7">IN THE BOX</text>
+  <!-- soft pouch -->
+  <path d="M132 190h48v34a6 6 0 01-6 6h-36a6 6 0 01-6-6z" fill="url(#a10clip)" stroke="url(#a10a)" stroke-width="1.3"/>
+  <path d="M132 198h48" stroke="url(#a10b)" stroke-width="0.8" stroke-opacity="0.6"/>
+  <g stroke="url(#a10b)" stroke-width="0.6" stroke-opacity="0.6">
+    <path d="M142 194v8"/><path d="M156 194v8"/><path d="M170 194v8"/>
+  </g>
+  <path d="M148 190v-5h16v5" stroke="url(#a10a)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <text x="156" y="242" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">POUCH</text>
+  <!-- clip -->
+  <path d="M196 196a10 10 0 0110-10h8v6h-8a4 4 0 000 8h8v6h-8a10 10 0 01-10-10z" fill="url(#a10clip)" stroke="url(#a10a)" stroke-width="1"/>
+  <rect x="214" y="190" width="24" height="12" rx="3" fill="none" stroke="url(#a10b)" stroke-width="0.8" stroke-opacity="0.7"/>
+  <circle cx="196" cy="208" r="4" fill="#0a0a12" stroke="url(#a10a)" stroke-width="1"/>
+  <text x="216" y="216" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">HOLDER 5/8"</text>
+  <!-- XLR cable 5 m -->
+  <rect x="132" y="252" width="14" height="10" rx="2" fill="url(#a10xlr)" stroke="url(#a10a)" stroke-width="1.1"/>
+  <g fill="url(#a10b)">
+    <circle cx="137" cy="256" r="1"/><circle cx="142" cy="256" r="1"/><circle cx="139.5" cy="259" r="1"/>
+  </g>
+  <path d="M146 257c16 0 22 10 34 10s20-7 28-7" stroke="url(#a10a)" stroke-width="3.5" stroke-opacity="0.4" stroke-linecap="round" fill="none"/>
+  <path d="M146 257c16 0 22 10 34 10s20-7 28-7" stroke="url(#a10b)" stroke-width="1" stroke-opacity="0.7" stroke-linecap="round" fill="none"/>
+  <rect x="234" y="252" width="14" height="10" rx="2" fill="url(#a10xlr)" stroke="url(#a10a)" stroke-width="1.1"/>
+  <g fill="url(#a10b)">
+    <circle cx="239" cy="256" r="1"/><circle cx="244" cy="256" r="1"/><circle cx="241.5" cy="259" r="1"/>
+  </g>
+  <text x="190" y="250" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">XLR CABLE 5 m</text>
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.45">
+    <path d="M134 274h112"/><path d="M134 271v6"/><path d="M246 271v6"/>
+  </g>
+  <text x="190" y="284" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">XLR TO XLR / BALANCED</text>
+
+  <!-- WHERE IT PLUGS -->
+  <rect x="262" y="164" width="124" height="52" rx="5" fill="#0a0a12" stroke="url(#a10b)" stroke-width="1"/>
+  <text x="268" y="176" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">ANY MIC INPUT</text>
+  <circle cx="278" cy="192" r="7" fill="url(#a10mesh)" stroke="url(#a10a)" stroke-width="1"/>
+  <path d="M278 199v8" stroke="url(#a10a)" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M288 192h18" stroke="url(#a10b)" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M302 189l5 3-5 3z" fill="url(#a10a)" opacity="0.85"/>
+  <rect x="312" y="182" width="42" height="20" rx="2" fill="none" stroke="url(#a10a)" stroke-width="1"/>
+  <circle cx="320" cy="188" r="2.6" fill="none" stroke="url(#a10b)" stroke-width="0.7"/>
+  <g stroke="url(#a10a)" stroke-width="0.7" stroke-opacity="0.8">
+    <path d="M330 186v12"/><path d="M340 186v12"/>
+  </g>
+  <g fill="url(#a10b)">
+    <rect x="327" y="190" width="6" height="2.6" rx="1.3"/>
+    <rect x="337" y="193" width="6" height="2.6" rx="1.3"/>
+  </g>
+  <text x="333" y="211" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">DJ MIXER</text>
+  <text x="278" y="211" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">MIC</text>
+
+  <!-- SPEC PLATE -->
+  <rect x="262" y="224" width="124" height="66" rx="5" fill="#0a0a12" stroke="url(#a10b)" stroke-width="1"/>
+  <text x="268" y="237" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="0.9">DYNAMIC</text>
+  <text x="268" y="247" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" opacity="0.9">CARDIOID / 600 OHM</text>
+  <text x="268" y="256" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">60 Hz - 15 kHz</text>
+  <text x="268" y="265" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.8">NO PHANTOM POWER</text>
+  <path d="M268 270h112" stroke="url(#a10b)" stroke-width="0.6" stroke-opacity="0.4"/>
+  <text x="268" y="279" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">ROLAND / JP</text>
+  <text x="268" y="288" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">4 500 RUB</text>
+  <text x="380" y="288" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end" opacity="0.7">METAL / MESH / POP</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="Аксессуары">
+  <defs>
+    <linearGradient id="accessories-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#accessories-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 4v9M22 4v9"/>
+    <path d="M10 13h16v7a8 8 0 0 1-8 8 8 8 0 0 0-8 8v8"/>
+    <circle cx="10" cy="44" r="0.1"/>
+    <path d="M38 44V28"/>
+    <rect x="32" y="16" width="12" height="12" rx="3"/>
+    <path d="M36 16v-5M40 16v-5"/>
+  </g>
+</svg>

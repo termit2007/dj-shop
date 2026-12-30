@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Hosa MIDI Cable">
+  <defs>
+    <linearGradient id="a18a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="a18b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="a18jkt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.025"/>
+    </linearGradient>
+    <linearGradient id="a18shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="a18pin" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="a18cu" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.18"/>
+    </radialGradient>
+    <linearGradient id="a18shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="a18dev" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.07"/>
+    </linearGradient>
+  </defs>
+
+  <text x="200" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6.4" letter-spacing="1.8" text-anchor="middle">MIDI CABLE / DIN-5 / 3 m / 31.25 kbaud</text>
+
+  <!-- DIN-5 CONNECTOR, LEFT -->
+  <circle cx="48" cy="66" r="22" fill="url(#a18shell)" stroke="url(#a18a)" stroke-width="2"/>
+  <circle cx="48" cy="66" r="15" fill="#0a0a12" stroke="url(#a18b)" stroke-width="1"/>
+  <!-- the 5 pins on a 180 degree arc -->
+  <g fill="url(#a18pin)">
+    <circle cx="38" cy="68" r="2.2"/>
+    <circle cx="41" cy="58" r="2.2"/>
+    <circle cx="48" cy="54" r="2.2"/>
+    <circle cx="55" cy="58" r="2.2"/>
+    <circle cx="58" cy="68" r="2.2"/>
+  </g>
+  <!-- alignment notch -->
+  <path d="M42 78h12" stroke="url(#a18b)" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.8"/>
+  <!-- pin numbers -->
+  <g font-family="ui-monospace,monospace" font-size="3.4" letter-spacing="0.2" fill="#8b5cf6" opacity="0.85">
+    <text x="30" y="72">3</text><text x="33" y="54">5</text>
+    <text x="46" y="48" text-anchor="middle">2</text>
+    <text x="58" y="54">4</text><text x="62" y="72">1</text>
+  </g>
+  <text x="48" y="96" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">DIN-5 / 5 PIN</text>
+  <text x="48" y="105" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">UNCHANGED SINCE 1983</text>
+  <!-- shell body + spring relief -->
+  <rect x="68" y="56" width="18" height="20" rx="3" fill="url(#a18shell)" stroke="url(#a18a)" stroke-width="1.3"/>
+  <g stroke="url(#a18b)" stroke-width="0.6" stroke-opacity="0.55">
+    <path d="M74 58v16"/><path d="M80 58v16"/>
+  </g>
+  <g stroke="url(#a18a)" stroke-width="1.1" stroke-opacity="0.85" fill="none">
+    <path d="M86 58c4 0 4 14 8 14"/>
+    <path d="M86 64c4 0 4 8 8 8"/>
+    <path d="M88 70h6"/>
+  </g>
+  <text x="96" y="54" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.85">SPRING RELIEF</text>
+  <text x="96" y="62" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">NO BREAK AT THE PLUG</text>
+
+  <!-- COILED RUN -->
+  <g stroke="url(#a18jkt)" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M94 70c48-12 92 6 96 32s-40 42-78 30-58-32-36-48"/>
+    <path d="M100 80c44-10 86 8 88 28s-36 36-70 26-54-28-34-42"/>
+  </g>
+  <g stroke="url(#a18b)" stroke-width="1" stroke-linecap="round" fill="none" stroke-opacity="0.6">
+    <path d="M94 70c48-12 92 6 96 32s-40 42-78 30-58-32-36-48"/>
+    <path d="M100 80c44-10 86 8 88 28s-36 36-70 26-54-28-34-42"/>
+  </g>
+  <!-- PVC ribbing -->
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.35">
+    <path d="M124 62v8"/><path d="M146 62v8"/><path d="M166 68v8"/><path d="M182 84v8"/>
+    <path d="M132 140v-8"/><path d="M154 142v-8"/><path d="M176 134v-8"/>
+  </g>
+  <text x="132" y="106" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">PVC STAYS FLEXIBLE</text>
+  <text x="132" y="115" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">PATCH IT NIGHT AFTER NIGHT</text>
+
+  <!-- DIN-5 CONNECTOR, RIGHT -->
+  <path d="M190 134c6 10 10 18 16 24" stroke="url(#a18jkt)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M190 134c6 10 10 18 16 24" stroke="url(#a18b)" stroke-width="1" stroke-linecap="round" stroke-opacity="0.6"/>
+  <g stroke="url(#a18a)" stroke-width="1.1" stroke-opacity="0.85" fill="none">
+    <path d="M206 158c3-2 7 4 10 2"/>
+    <path d="M209 162c3-2 6 3 9 1"/>
+  </g>
+  <rect x="216" y="152" width="18" height="20" rx="3" fill="url(#a18shell)" stroke="url(#a18a)" stroke-width="1.3"/>
+  <g stroke="url(#a18b)" stroke-width="0.6" stroke-opacity="0.55">
+    <path d="M222 154v16"/><path d="M228 154v16"/>
+  </g>
+  <circle cx="256" cy="162" r="22" fill="url(#a18shell)" stroke="url(#a18a)" stroke-width="2"/>
+  <circle cx="256" cy="162" r="15" fill="#0a0a12" stroke="url(#a18b)" stroke-width="1"/>
+  <g fill="url(#a18pin)">
+    <circle cx="246" cy="164" r="2.2"/>
+    <circle cx="249" cy="154" r="2.2"/>
+    <circle cx="256" cy="150" r="2.2"/>
+    <circle cx="263" cy="154" r="2.2"/>
+    <circle cx="266" cy="164" r="2.2"/>
+  </g>
+  <path d="M250 174h12" stroke="url(#a18b)" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.8"/>
+  <text x="256" y="192" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">SAME BOTH ENDS</text>
+  <text x="256" y="201" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">NICKEL CONTACTS</text>
+
+  <!-- NOTE STREAM DOWN THE CABLE -->
+  <g fill="url(#a18a)" opacity="0.85">
+    <circle cx="120" cy="56" r="2"/><circle cx="142" cy="52" r="1.6"/>
+    <circle cx="164" cy="58" r="2.2"/><circle cx="182" cy="72" r="1.7"/>
+  </g>
+  <g stroke="url(#a18a)" stroke-width="0.7" stroke-opacity="0.75" stroke-linecap="round">
+    <path d="M122 56v-7"/><path d="M143.6 52v-6"/><path d="M166 58v-7"/><path d="M183.7 72v-6"/>
+  </g>
+  <g stroke="url(#a18b)" stroke-width="0.6" stroke-opacity="0.6">
+    <path d="M122 49h5"/><path d="M143.6 46h4"/><path d="M166 51h5"/>
+  </g>
+  <text x="150" y="40" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">NOTES / CC / CLOCK</text>
+
+  <!-- LENGTH -->
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.45">
+    <path d="M28 214h248"/><path d="M28 211v6"/><path d="M276 211v6"/>
+  </g>
+  <text x="152" y="210" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="0.8" text-anchor="middle">3 METRES</text>
+  <text x="152" y="224" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.8">ACROSS A DESK OR A RACK</text>
+
+  <!-- OUT TO IN -->
+  <rect x="14" y="232" width="188" height="58" rx="5" fill="#0a0a12" stroke="url(#a18b)" stroke-width="1"/>
+  <text x="20" y="244" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">MIDI OUT TO MIDI IN</text>
+  <!-- source device -->
+  <rect x="22" y="252" width="52" height="30" rx="2" fill="url(#a18dev)" stroke="url(#a18a)" stroke-width="1"/>
+  <g fill="url(#a18b)">
+    <rect x="28" y="258" width="8" height="5" rx="1"/><rect x="40" y="258" width="8" height="5" rx="1"/>
+    <rect x="52" y="258" width="8" height="5" rx="1"/><rect x="28" y="268" width="8" height="5" rx="1"/>
+    <rect x="40" y="268" width="8" height="5" rx="1"/><rect x="52" y="268" width="8" height="5" rx="1"/>
+  </g>
+  <circle cx="68" cy="272" r="4.4" fill="#0a0a12" stroke="url(#a18a)" stroke-width="1"/>
+  <g fill="url(#a18pin)">
+    <circle cx="66" cy="273" r="0.8"/><circle cx="67" cy="270" r="0.8"/><circle cx="70" cy="270" r="0.8"/><circle cx="71" cy="273" r="0.8"/>
+  </g>
+  <text x="48" y="290" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">DRUM MACHINE</text>
+  <!-- link -->
+  <path d="M78 266h30" stroke="url(#a18jkt)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M78 266h30" stroke="url(#a18b)" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.7"/>
+  <path d="M104 263l5 3-5 3z" fill="url(#a18a)" opacity="0.85"/>
+  <!-- destination device -->
+  <circle cx="118" cy="266" r="4.4" fill="#0a0a12" stroke="url(#a18a)" stroke-width="1"/>
+  <g fill="url(#a18pin)">
+    <circle cx="116" cy="267" r="0.8"/><circle cx="117" cy="264" r="0.8"/><circle cx="120" cy="264" r="0.8"/><circle cx="121" cy="267" r="0.8"/>
+  </g>
+  <rect x="126" y="252" width="56" height="30" rx="2" fill="url(#a18dev)" stroke="url(#a18a)" stroke-width="1"/>
+  <g stroke="url(#a18a)" stroke-width="0.6" stroke-opacity="0.75">
+    <path d="M132 256v10"/><path d="M140 256v10"/><path d="M148 256v10"/>
+  </g>
+  <g fill="#0a0a12" stroke="url(#a18b)" stroke-width="0.5">
+    <rect x="130" y="270" width="4" height="8"/><rect x="138" y="270" width="4" height="8"/>
+    <rect x="146" y="270" width="4" height="8"/><rect x="154" y="270" width="4" height="8"/>
+    <rect x="162" y="270" width="4" height="8"/><rect x="170" y="270" width="4" height="8"/>
+  </g>
+  <text x="154" y="290" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">SYNTH / GROOVEBOX</text>
+
+  <!-- CROSS-SECTION: SHIELDED PAIR -->
+  <rect x="284" y="22" width="102" height="118" rx="5" fill="#0a0a12" stroke="url(#a18b)" stroke-width="1"/>
+  <text x="290" y="34" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">SHIELDED</text>
+  <circle cx="334" cy="80" r="28" fill="url(#a18jkt)" stroke="url(#a18a)" stroke-width="1.6"/>
+  <circle cx="334" cy="80" r="21" fill="url(#a18shield)" stroke="url(#a18b)" stroke-width="1.1"/>
+  <g stroke="#06b6d4" stroke-width="0.7" stroke-opacity="0.6">
+    <path d="M318 70l10 10"/><path d="M326 65l12 12"/><path d="M336 64l13 13"/><path d="M346 68l8 8"/>
+    <path d="M318 90l10-10"/><path d="M326 95l12-12"/><path d="M336 96l13-13"/><path d="M346 92l8-8"/>
+  </g>
+  <!-- twisted signal pair -->
+  <circle cx="327" cy="80" r="7.5" fill="url(#a18cu)" stroke="url(#a18a)" stroke-width="1.1"/>
+  <circle cx="341" cy="80" r="7.5" fill="url(#a18cu)" stroke="url(#a18a)" stroke-width="1.1"/>
+  <g fill="#06b6d4" opacity="0.5">
+    <circle cx="325" cy="79" r="1"/><circle cx="329" cy="79" r="1"/>
+    <circle cx="325" cy="82" r="1"/><circle cx="329" cy="82" r="1"/>
+    <circle cx="339" cy="79" r="1"/><circle cx="343" cy="79" r="1"/>
+    <circle cx="339" cy="82" r="1"/><circle cx="343" cy="82" r="1"/>
+  </g>
+  <g font-family="ui-monospace,monospace" font-size="3.4" letter-spacing="0.2" fill="#8b5cf6" text-anchor="middle" opacity="0.9">
+    <text x="327" y="92">4</text><text x="341" y="92">5</text>
+  </g>
+  <!-- leader lines -->
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.5">
+    <path d="M334 108v8"/><path d="M356 68h-6"/>
+  </g>
+  <text x="334" y="122" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">PIN 4 / PIN 5 PAIR</text>
+  <text x="334" y="131" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">SHIELD ON PIN 2</text>
+  <text x="334" y="48" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">SHIELD RUNS FULL LENGTH</text>
+
+  <!-- DATA RATE -->
+  <rect x="210" y="232" width="176" height="58" rx="5" fill="#0a0a12" stroke="url(#a18b)" stroke-width="1"/>
+  <text x="216" y="244" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">SERIAL DATA</text>
+  <text x="296" y="258" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="9" letter-spacing="1.2" text-anchor="middle">31.25 kbaud</text>
+  <!-- bit stream -->
+  <path d="M216 270h8v8h8v-8h8v8h8v-8h8v8h8v-8h8" stroke="url(#a18a)" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+  <g font-family="ui-monospace,monospace" font-size="3.4" letter-spacing="0.2" fill="#8b5cf6" opacity="0.7">
+    <text x="218" y="286">START</text>
+    <text x="250" y="286">DATA</text>
+    <text x="272" y="286">STOP</text>
+  </g>
+  <text x="380" y="272" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end" opacity="0.8">NOTES / CC / CLOCK / SYNC</text>
+  <text x="380" y="281" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="end" opacity="0.7">ONE DIRECTION PER CABLE</text>
+
+  <!-- CABLE TIE INCLUDED -->
+  <rect x="284" y="148" width="102" height="36" rx="5" fill="#0a0a12" stroke="url(#a18b)" stroke-width="1"/>
+  <text x="290" y="160" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">TIE INCLUDED</text>
+  <g stroke="url(#a18jkt)" stroke-width="5" fill="none">
+    <path d="M300 174a12 7 0 0124 0 12 7 0 01-24 0"/>
+  </g>
+  <g stroke="url(#a18b)" stroke-width="0.8" fill="none" stroke-opacity="0.7">
+    <path d="M300 174a12 7 0 0124 0 12 7 0 01-24 0"/>
+  </g>
+  <rect x="306" y="168" width="12" height="13" rx="2" fill="url(#a18shield)" stroke="url(#a18a)" stroke-width="1"/>
+  <g stroke="#8b5cf6" stroke-width="0.4" stroke-opacity="0.45">
+    <path d="M308 171h8"/><path d="M308 175h8"/><path d="M308 179h8"/>
+  </g>
+  <text x="356" y="176" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">COILS DOWN</text>
+
+  <!-- SPEC PLATE -->
+  <rect x="284" y="192" width="102" height="34" rx="5" fill="#0a0a12" stroke="url(#a18b)" stroke-width="1"/>
+  <text x="290" y="204" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.7">DIN-5 / 3 m</text>
+  <text x="290" y="213" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.85">SHIELDED / NICKEL / PVC</text>
+  <text x="290" y="222" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.75">HOSA / USA / 1 200 RUB</text>
+</svg>

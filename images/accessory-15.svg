@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Devine Pop Filter">
+  <defs>
+    <linearGradient id="a15a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="a15b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="a15mesh" cx="0.42" cy="0.35" r="0.74">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.06"/>
+    </radialGradient>
+    <linearGradient id="a15hoop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.34"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="a15neck" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="a15clamp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="a15air" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="a15mic" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <text x="200" y="14" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6.4" letter-spacing="1.8" text-anchor="middle">POP FILTER / 15 cm / DOUBLE MESH</text>
+
+  <!-- HOOP WITH TWO MESH LAYERS -->
+  <circle cx="92" cy="86" r="48" fill="url(#a15hoop)" stroke="url(#a15a)" stroke-width="3"/>
+  <circle cx="92" cy="86" r="42" fill="url(#a15mesh)" stroke="url(#a15b)" stroke-width="1"/>
+  <!-- front mesh weave -->
+  <g stroke="#06b6d4" stroke-width="0.45" stroke-opacity="0.4">
+    <path d="M56 62h72"/><path d="M52 72h80"/><path d="M50 82h84"/><path d="M50 92h84"/>
+    <path d="M52 102h80"/><path d="M56 112h72"/>
+    <path d="M62 50v72"/><path d="M72 46v80"/><path d="M82 44v84"/>
+    <path d="M92 44v84"/><path d="M102 44v84"/><path d="M112 46v80"/><path d="M122 50v72"/>
+  </g>
+  <!-- second layer shown offset at the rim -->
+  <circle cx="98" cy="90" r="42" fill="none" stroke="url(#a15b)" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.6"/>
+  <text x="92" y="86" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.7" text-anchor="middle">15 cm</text>
+  <!-- diameter callout -->
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.45">
+    <path d="M44 142h96"/><path d="M44 139v6"/><path d="M140 139v6"/>
+  </g>
+  <text x="92" y="152" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.85">COVERS THE WHOLE CAPSULE</text>
+  <text x="146" y="46" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">PLASTIC HOOP</text>
+  <text x="146" y="55" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.85">TWO NYLON LAYERS</text>
+
+  <!-- PLOSIVE AIRFLOW HITTING THE FILTER -->
+  <g stroke="url(#a15air)" stroke-width="1.4" stroke-opacity="0.75" stroke-linecap="round" fill="none">
+    <path d="M14 72q10-6 20 0"/>
+    <path d="M14 86h22"/>
+    <path d="M14 100q10 6 20 0"/>
+  </g>
+  <g fill="url(#a15air)" opacity="0.8">
+    <path d="M34 69l6 3-6 3z"/><path d="M36 83l6 3-6 3z"/><path d="M34 97l6 3-6 3z"/>
+  </g>
+  <text x="22" y="60" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.85">P / B BLAST</text>
+  <!-- airflow broken up behind the mesh -->
+  <g stroke="#06b6d4" stroke-width="0.6" stroke-opacity="0.5" stroke-linecap="round">
+    <path d="M136 78l6-4"/><path d="M138 86h7"/><path d="M136 94l6 4"/>
+  </g>
+
+  <!-- GOOSENECK -->
+  <path d="M140 110c26 10 30 36 22 58s-14 40 4 54" stroke="url(#a15neck)" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <g stroke="url(#a15a)" stroke-width="0.8" stroke-opacity="0.75" fill="none">
+    <path d="M141 113c24 10 28 34 20 55s-13 38 4 52"/>
+  </g>
+  <!-- segment rings -->
+  <g stroke="url(#a15b)" stroke-width="0.6" stroke-opacity="0.7">
+    <path d="M148 112l-3 6"/><path d="M156 120l-4 5"/><path d="M161 130l-5 4"/>
+    <path d="M164 142l-6 2"/><path d="M164 154l-6 1"/><path d="M162 166l-6-1"/>
+    <path d="M159 178l-6-2"/><path d="M157 190l-6-1"/><path d="M157 202h-6"/>
+    <path d="M159 212l-6 2"/><path d="M163 220l-5 3"/>
+  </g>
+  <text x="178" y="146" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">GOOSENECK 30 cm</text>
+  <text x="178" y="155" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.85">BENDS AND HOLDS</text>
+  <text x="178" y="164" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">NO DROOP MID-TAKE</text>
+
+  <!-- SCREW CLAMP -->
+  <path d="M166 222a10 10 0 0110-10h22v7h-22a3 3 0 000 6h22v7h-22a10 10 0 01-10-10z" fill="url(#a15clamp)" stroke="url(#a15a)" stroke-width="1.3"/>
+  <!-- stand tube held in the jaw -->
+  <rect x="176" y="214" width="14" height="18" rx="2" fill="url(#a15neck)" stroke="url(#a15b)" stroke-width="0.9" stroke-opacity="0.8"/>
+  <g stroke="url(#a15b)" stroke-width="0.5" stroke-opacity="0.5">
+    <path d="M180 217v12"/><path d="M186 217v12"/>
+  </g>
+  <!-- screw -->
+  <path d="M176 232v10" stroke="url(#a15a)" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="176" cy="246" r="5" fill="#0a0a12" stroke="url(#a15a)" stroke-width="1.1"/>
+  <g stroke="url(#a15b)" stroke-width="0.5" stroke-opacity="0.7">
+    <path d="M172 244h8"/><path d="M172 248h8"/>
+  </g>
+  <!-- jaw opening callout -->
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.45">
+    <path d="M172 210h26"/><path d="M172 207v6"/><path d="M198 207v6"/>
+  </g>
+  <text x="204" y="212" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">UP TO 45 mm</text>
+  <text x="204" y="221" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.85">STAND OR BOOM</text>
+  <text x="204" y="230" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.7">SCREW CLAMP / NO TOOLS</text>
+  <text x="176" y="262" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">TIGHTEN BY HAND</text>
+
+  <!-- TWO LAYERS IN SECTION -->
+  <rect x="202" y="22" width="184" height="96" rx="5" fill="#0a0a12" stroke="url(#a15b)" stroke-width="1"/>
+  <text x="208" y="34" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5" letter-spacing="0.7">HOW THE TWO LAYERS WORK</text>
+  <!-- mouth -->
+  <path d="M210 70a8 10 0 018 0" stroke="url(#a15a)" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <path d="M210 76a8 10 0 008 0" stroke="url(#a15a)" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <text x="214" y="90" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.85">VOICE</text>
+  <!-- strong blast -->
+  <g stroke="url(#a15air)" stroke-width="1.6" stroke-opacity="0.8" stroke-linecap="round" fill="none">
+    <path d="M222 60h20"/><path d="M222 73h20"/><path d="M222 86h20"/>
+  </g>
+  <!-- LAYER 1 -->
+  <path d="M248 44v62" stroke="url(#a15a)" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="#06b6d4" stroke-width="0.45" stroke-opacity="0.5">
+    <path d="M245 48h6"/><path d="M245 56h6"/><path d="M245 64h6"/><path d="M245 72h6"/>
+    <path d="M245 80h6"/><path d="M245 88h6"/><path d="M245 96h6"/><path d="M245 102h6"/>
+  </g>
+  <text x="248" y="40" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">1</text>
+  <!-- weakened flow between the layers -->
+  <g stroke="url(#a15air)" stroke-width="0.9" stroke-opacity="0.5" stroke-linecap="round" fill="none">
+    <path d="M252 62q6-4 12 0"/><path d="M252 73h12"/><path d="M252 84q6 4 12 0"/>
+  </g>
+  <!-- LAYER 2 -->
+  <path d="M270 44v62" stroke="url(#a15b)" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="#8b5cf6" stroke-width="0.45" stroke-opacity="0.5">
+    <path d="M267 48h6"/><path d="M267 56h6"/><path d="M267 64h6"/><path d="M267 72h6"/>
+    <path d="M267 80h6"/><path d="M267 88h6"/><path d="M267 96h6"/><path d="M267 102h6"/>
+  </g>
+  <text x="270" y="40" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">2</text>
+  <!-- dispersed remainder -->
+  <g stroke="#06b6d4" stroke-width="0.6" stroke-opacity="0.5" stroke-linecap="round">
+    <path d="M274 62l8-5"/><path d="M274 68l8-2"/><path d="M274 78l8 2"/><path d="M274 84l8 5"/>
+  </g>
+  <!-- highs pass through clean -->
+  <path d="M288 73q5-6 10 0t10 0 10 0 10 0" stroke="url(#a15a)" stroke-width="1.3" fill="none"/>
+  <text x="330" y="66" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5" text-anchor="middle">HIGHS PASS</text>
+  <text x="330" y="86" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">NO AUDIBLE ROLLOFF</text>
+  <text x="248" y="112" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.75">DAMPS THE BLAST</text>
+  <text x="310" y="112" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.75">SPREADS WHAT IS LEFT</text>
+
+  <!-- PLACEMENT AT THE CAPSULE -->
+  <rect x="202" y="126" width="184" height="74" rx="5" fill="#0a0a12" stroke="url(#a15b)" stroke-width="1"/>
+  <text x="208" y="138" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.8" letter-spacing="0.6">SET IT 2 - 3 cm OFF THE MIC</text>
+  <!-- singer side -->
+  <path d="M212 160a7 9 0 017 0" stroke="url(#a15a)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <path d="M212 166a7 9 0 007 0" stroke="url(#a15a)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <!-- filter -->
+  <path d="M248 142v46" stroke="url(#a15a)" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="#06b6d4" stroke-width="0.45" stroke-opacity="0.45">
+    <path d="M245 148h6"/><path d="M245 158h6"/><path d="M245 168h6"/><path d="M245 178h6"/><path d="M245 186h6"/>
+  </g>
+  <!-- gap callout -->
+  <g stroke="#8b5cf6" stroke-width="0.5" stroke-opacity="0.5">
+    <path d="M250 182h22"/><path d="M250 179v6"/><path d="M272 179v6"/>
+  </g>
+  <text x="261" y="194" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle">2 - 3 cm</text>
+  <!-- condenser mic -->
+  <rect x="274" y="148" width="20" height="40" rx="8" fill="url(#a15mic)" stroke="url(#a15a)" stroke-width="1.4"/>
+  <g stroke="url(#a15b)" stroke-width="0.5" stroke-opacity="0.5">
+    <path d="M277 154h14"/><path d="M277 162h14"/><path d="M277 170h14"/>
+  </g>
+  <circle cx="284" cy="162" r="6" fill="none" stroke="url(#a15b)" stroke-width="0.8"/>
+  <path d="M284 188v8" stroke="url(#a15a)" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="284" y="146" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.8">CONDENSER</text>
+  <!-- moisture kept off the membrane -->
+  <g fill="url(#a15air)" opacity="0.6">
+    <circle cx="232" cy="152" r="1.5"/><circle cx="236" cy="162" r="1.3"/><circle cx="232" cy="172" r="1.6"/>
+  </g>
+  <g stroke="url(#a15a)" stroke-width="1" stroke-opacity="0.8" stroke-linecap="round">
+    <path d="M300 156l10 10"/><path d="M310 156l-10 10"/>
+  </g>
+  <text x="330" y="152" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.88">NO MOISTURE</text>
+  <text x="330" y="161" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" text-anchor="middle" opacity="0.88">ON THE MEMBRANE</text>
+  <text x="330" y="176" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">THE CAPSULE LASTS LONGER</text>
+  <text x="330" y="188" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" text-anchor="middle" opacity="0.7">LESS DRIFT OVER THE YEARS</text>
+
+  <!-- WHERE IT GETS USED -->
+  <rect x="202" y="208" width="184" height="36" rx="5" fill="#0a0a12" stroke="url(#a15b)" stroke-width="1"/>
+  <text x="208" y="220" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="4.6" letter-spacing="0.5">FOR</text>
+  <g font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" fill="#8b5cf6" opacity="0.88">
+    <text x="234" y="220">STUDIO / HOME RECORDING</text>
+    <text x="234" y="229">PODCAST / STREAM</text>
+  </g>
+  <text x="208" y="238" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4" letter-spacing="0.3" opacity="0.75">ANY VOCAL TAKE WITH A CONDENSER</text>
+  <g fill="url(#a15a)" opacity="0.8">
+    <circle cx="346" cy="217" r="1.8"/><circle cx="346" cy="226" r="1.8"/>
+  </g>
+
+  <!-- SPEC PLATE -->
+  <rect x="14" y="252" width="146" height="38" rx="5" fill="#0a0a12" stroke="url(#a15b)" stroke-width="1"/>
+  <text x="20" y="264" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="5.4" letter-spacing="0.8">15 cm / DOUBLE NYLON</text>
+  <text x="20" y="274" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.85">GOOSENECK 30 cm / CLAMP 45 mm</text>
+  <text x="20" y="283" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" opacity="0.7">DEVINE / NL / 1 500 RUB</text>
+  <rect x="202" y="252" width="184" height="38" rx="5" fill="#0a0a12" stroke="url(#a15b)" stroke-width="1"/>
+  <text x="380" y="266" fill="#06b6d4" font-family="ui-monospace,monospace" font-size="6" letter-spacing="1.1" text-anchor="end">DEVINE</text>
+  <text x="380" y="278" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.5" text-anchor="end" opacity="0.8">POP FILTER</text>
+  <text x="208" y="266" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.8">PLASTIC HOOP / TWO MESH LAYERS</text>
+  <text x="208" y="278" fill="#8b5cf6" font-family="ui-monospace,monospace" font-size="4.3" letter-spacing="0.4" opacity="0.7">FLEXIBLE ARM / SCREW CLAMP</text>
+</svg>
